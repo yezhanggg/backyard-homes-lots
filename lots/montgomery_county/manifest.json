@@ -1,0 +1,438 @@
+{
+ "place": "montgomery_county",
+ "county_fips": "42091",
+ "crs_local": 2272,
+ "data_version": "montgomery_county-20261116-08642b411f",
+ "schema_version": "1.0",
+ "built_at": "2026-11-16T07:46:05",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-14"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-14"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-14"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-10",
+  "pa_montgomery_lower_merion": "2026-11-11",
+  "pa_montgomery_narberth": "2026-11-13",
+  "pa_montgomery_upper_dublin": "2026-11-13",
+  "sb1346": "2026-11-10"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_montgomery_lower_merion",
+   "municipality": "Lower Merion township",
+   "geoid": "4209144976",
+   "lots": 16261
+  },
+  {
+   "rule_file": "pa_montgomery_narberth",
+   "municipality": "Narberth borough",
+   "geoid": "4209152664",
+   "lots": 1296
+  },
+  {
+   "rule_file": "pa_montgomery_upper_dublin",
+   "municipality": "Upper Dublin township",
+   "geoid": "4209179008",
+   "lots": 8562
+  }
+ ],
+ "counts": {
+  "lots": 26119,
+  "tracts": 28,
+  "errors": 0,
+  "tracts_in_progress_log": 28,
+  "allowed_today": 20440,
+  "allowed_local_reform": 20440,
+  "allowed_state_reform": 26119,
+  "detached_fits_today": 6695,
+  "detached_fits_local_reform": 6695,
+  "detached_fits_state_reform": 22463
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 74779656,
+  "largest_detail_bytes": 1457550,
+  "largest_detail_file": "42091205100.json.gz",
+  "geometry_files_bytes": 13897470,
+  "largest_geometry_bytes": 1346965,
+  "largest_geometry_file": "42091204800.geom.json.gz",
+  "split_tracts": [
+   "42091201404",
+   "42091201406",
+   "42091201407",
+   "42091201408",
+   "42091201409",
+   "42091201410",
+   "42091201411",
+   "42091204300",
+   "42091204400",
+   "42091204500",
+   "42091204600",
+   "42091204701",
+   "42091204702",
+   "42091204800",
+   "42091204900",
+   "42091205000",
+   "42091205200",
+   "42091205401",
+   "42091205402",
+   "42091205501",
+   "42091205502",
+   "42091205503",
+   "42091205600"
+  ]
+ },
+ "tracts": {
+  "42091201302": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201302.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-16T07:38:26"
+  },
+  "42091201404": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201404.json.gz",
+    "42091201404.geom.json.gz",
+    "42091201404.p2.json.gz",
+    "42091201404.p3.json.gz",
+    "42091201404.p4.json.gz",
+    "42091201404.p5.json.gz"
+   ],
+   "lots": 1331,
+   "errors": 0,
+   "built_at": "2026-11-16T07:40:17"
+  },
+  "42091201406": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201406.json.gz",
+    "42091201406.geom.json.gz",
+    "42091201406.p2.json.gz",
+    "42091201406.p3.json.gz",
+    "42091201406.p4.json.gz",
+    "42091201406.p5.json.gz"
+   ],
+   "lots": 1583,
+   "errors": 0,
+   "built_at": "2026-11-16T07:40:35"
+  },
+  "42091201407": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201407.json.gz",
+    "42091201407.geom.json.gz",
+    "42091201407.p2.json.gz",
+    "42091201407.p3.json.gz"
+   ],
+   "lots": 827,
+   "errors": 0,
+   "built_at": "2026-11-16T07:39:35"
+  },
+  "42091201408": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201408.json.gz",
+    "42091201408.geom.json.gz",
+    "42091201408.p2.json.gz",
+    "42091201408.p3.json.gz",
+    "42091201408.p4.json.gz",
+    "42091201408.p5.json.gz"
+   ],
+   "lots": 1523,
+   "errors": 0,
+   "built_at": "2026-11-16T07:40:30"
+  },
+  "42091201409": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201409.json.gz",
+    "42091201409.geom.json.gz",
+    "42091201409.p2.json.gz",
+    "42091201409.p3.json.gz",
+    "42091201409.p4.json.gz",
+    "42091201409.p5.json.gz"
+   ],
+   "lots": 1519,
+   "errors": 0,
+   "built_at": "2026-11-16T07:41:38"
+  },
+  "42091201410": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201410.json.gz",
+    "42091201410.geom.json.gz",
+    "42091201410.p2.json.gz",
+    "42091201410.p3.json.gz"
+   ],
+   "lots": 873,
+   "errors": 0,
+   "built_at": "2026-11-16T07:41:21"
+  },
+  "42091201411": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201411.json.gz",
+    "42091201411.geom.json.gz",
+    "42091201411.p2.json.gz",
+    "42091201411.p3.json.gz"
+   ],
+   "lots": 903,
+   "errors": 0,
+   "built_at": "2026-11-16T07:45:46"
+  },
+  "42091201704": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091201704.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-16T07:40:30"
+  },
+  "42091204200": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204200.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-16T07:40:30"
+  },
+  "42091204300": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204300.json.gz",
+    "42091204300.geom.json.gz"
+   ],
+   "lots": 482,
+   "errors": 0,
+   "built_at": "2026-11-16T07:40:42"
+  },
+  "42091204400": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204400.json.gz",
+    "42091204400.geom.json.gz"
+   ],
+   "lots": 955,
+   "errors": 0,
+   "built_at": "2026-11-16T07:41:00"
+  },
+  "42091204500": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204500.json.gz",
+    "42091204500.geom.json.gz",
+    "42091204500.p2.json.gz"
+   ],
+   "lots": 1292,
+   "errors": 0,
+   "built_at": "2026-11-16T07:41:22"
+  },
+  "42091204600": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204600.json.gz",
+    "42091204600.geom.json.gz",
+    "42091204600.p2.json.gz"
+   ],
+   "lots": 1573,
+   "errors": 0,
+   "built_at": "2026-11-16T07:41:52"
+  },
+  "42091204701": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204701.json.gz",
+    "42091204701.geom.json.gz"
+   ],
+   "lots": 441,
+   "errors": 0,
+   "built_at": "2026-11-16T07:41:35"
+  },
+  "42091204702": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204702.json.gz",
+    "42091204702.geom.json.gz"
+   ],
+   "lots": 1219,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:01"
+  },
+  "42091204800": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204800.json.gz",
+    "42091204800.geom.json.gz",
+    "42091204800.p2.json.gz"
+   ],
+   "lots": 1796,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:37"
+  },
+  "42091204900": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091204900.json.gz",
+    "42091204900.geom.json.gz",
+    "42091204900.p2.json.gz"
+   ],
+   "lots": 1528,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:30"
+  },
+  "42091205000": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205000.json.gz",
+    "42091205000.geom.json.gz"
+   ],
+   "lots": 411,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:06"
+  },
+  "42091205100": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205100.json.gz"
+   ],
+   "lots": 364,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:13"
+  },
+  "42091205200": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205200.json.gz",
+    "42091205200.geom.json.gz"
+   ],
+   "lots": 789,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:32"
+  },
+  "42091205300": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205300.json.gz"
+   ],
+   "lots": 418,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:25"
+  },
+  "42091205401": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205401.json.gz",
+    "42091205401.geom.json.gz"
+   ],
+   "lots": 473,
+   "errors": 0,
+   "built_at": "2026-11-16T07:42:41"
+  },
+  "42091205402": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205402.json.gz",
+    "42091205402.geom.json.gz"
+   ],
+   "lots": 969,
+   "errors": 0,
+   "built_at": "2026-11-16T07:43:01"
+  },
+  "42091205501": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205501.json.gz",
+    "42091205501.geom.json.gz",
+    "42091205501.p2.json.gz"
+   ],
+   "lots": 987,
+   "errors": 0,
+   "built_at": "2026-11-16T07:43:05"
+  },
+  "42091205502": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205502.json.gz",
+    "42091205502.geom.json.gz"
+   ],
+   "lots": 1214,
+   "errors": 0,
+   "built_at": "2026-11-16T07:46:03"
+  },
+  "42091205503": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205503.json.gz",
+    "42091205503.geom.json.gz",
+    "42091205503.p2.json.gz"
+   ],
+   "lots": 1349,
+   "errors": 0,
+   "built_at": "2026-11-16T07:43:18"
+  },
+  "42091205600": {
+   "data_version": "montgomery_county-20261116-08642b411f",
+   "files": [
+    "42091205600.json.gz",
+    "42091205600.geom.json.gz",
+    "42091205600.p2.json.gz",
+    "42091205600.p3.json.gz",
+    "42091205600.p4.json.gz"
+   ],
+   "lots": 1296,
+   "errors": 0,
+   "built_at": "2026-11-16T07:44:22"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_17County_D24",
+  "title": "USGS 3DEP 1 m DEM, project PA_17County_D24",
+  "flown_from": "2024-04-14",
+  "flown_to": "2025-04-02",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "40014e0ab9",
+  "tracts_done": 28,
+  "backup_before_terrain": "lots-montgomery_county-pre-terrain-montgomery_county-20261114-ca5d5a31aa"
+ }
+}

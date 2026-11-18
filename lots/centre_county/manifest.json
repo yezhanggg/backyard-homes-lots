@@ -1,0 +1,134 @@
+{
+ "place": "centre_county",
+ "county_fips": "42027",
+ "crs_local": 2272,
+ "data_version": "centre_county-20261116-3f43ace3b4",
+ "schema_version": "1.0",
+ "built_at": "2026-11-16T07:38:22",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-13"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-13"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-13"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-10",
+  "pa_centre_college": "2026-11-13",
+  "sb1346": "2026-11-10"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_centre_college",
+   "municipality": "College township",
+   "geoid": "4202715136",
+   "lots": 3484
+  }
+ ],
+ "counts": {
+  "lots": 3484,
+  "tracts": 3,
+  "errors": 0,
+  "tracts_in_progress_log": 3,
+  "allowed_today": 1873,
+  "allowed_local_reform": 1873,
+  "allowed_state_reform": 3484,
+  "detached_fits_today": 1698,
+  "detached_fits_local_reform": 1698,
+  "detached_fits_state_reform": 2806
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 12730795,
+  "largest_detail_bytes": 1159172,
+  "largest_detail_file": "42027011702.json.gz",
+  "geometry_files_bytes": 1568508,
+  "largest_geometry_bytes": 968854,
+  "largest_geometry_file": "42027011702.geom.json.gz",
+  "split_tracts": [
+   "42027011600",
+   "42027011702"
+  ]
+ },
+ "tracts": {
+  "42027011600": {
+   "data_version": "centre_county-20261116-3f43ace3b4",
+   "files": [
+    "42027011600.json.gz",
+    "42027011600.geom.json.gz",
+    "42027011600.p2.json.gz",
+    "42027011600.p3.json.gz",
+    "42027011600.p4.json.gz"
+   ],
+   "lots": 1361,
+   "errors": 0,
+   "built_at": "2026-11-16T07:38:21"
+  },
+  "42027011702": {
+   "data_version": "centre_county-20261116-3f43ace3b4",
+   "files": [
+    "42027011702.json.gz",
+    "42027011702.geom.json.gz",
+    "42027011702.p2.json.gz",
+    "42027011702.p3.json.gz",
+    "42027011702.p4.json.gz",
+    "42027011702.p5.json.gz",
+    "42027011702.p6.json.gz"
+   ],
+   "lots": 2122,
+   "errors": 0,
+   "built_at": "2026-11-16T07:36:30"
+  },
+  "42027011800": {
+   "data_version": "centre_county-20261116-3f43ace3b4",
+   "files": [
+    "42027011800.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-16T07:35:11"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_Northcentral_2019_B19",
+  "title": "USGS 3DEP 1 m DEM, project PA_Northcentral_2019_B19",
+  "flown_from": "2019-03-20",
+  "flown_to": "2019-11-23",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "0c80bb0b9d",
+  "tracts_done": 3,
+  "backup_before_terrain": "lots-centre_county-pre-terrain-centre_county-20261113-59b65f5d84"
+ }
+}
