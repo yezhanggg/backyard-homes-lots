@@ -2,9 +2,9 @@
  "place": "montgomery_county",
  "county_fips": "42091",
  "crs_local": 2272,
- "data_version": "montgomery_county-20261116-08642b411f",
+ "data_version": "montgomery_county-20261118-e05e33d1ea",
  "schema_version": "1.0",
- "built_at": "2026-11-16T07:46:05",
+ "built_at": "2026-11-18T12:10:19",
  "inputs": {
   "lots": {
    "file": "lots.parquet",
@@ -67,11 +67,11 @@
   "app": "app/<GEOID>.json"
  },
  "sizes": {
-  "detail_total_bytes": 74779656,
-  "largest_detail_bytes": 1457550,
-  "largest_detail_file": "42091205100.json.gz",
-  "geometry_files_bytes": 13897470,
-  "largest_geometry_bytes": 1346965,
+  "detail_total_bytes": 78061700,
+  "largest_detail_bytes": 1484296,
+  "largest_detail_file": "42091204702.json.gz",
+  "geometry_files_bytes": 14229736,
+  "largest_geometry_bytes": 1346966,
   "largest_geometry_file": "42091204800.geom.json.gz",
   "split_tracts": [
    "42091201404",
@@ -90,7 +90,9 @@
    "42091204800",
    "42091204900",
    "42091205000",
+   "42091205100",
    "42091205200",
+   "42091205300",
    "42091205401",
    "42091205402",
    "42091205501",
@@ -101,16 +103,16 @@
  },
  "tracts": {
   "42091201302": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201302.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-16T07:38:26"
+   "built_at": "2026-11-18T12:00:44"
   },
   "42091201404": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201404.json.gz",
     "42091201404.geom.json.gz",
@@ -121,10 +123,10 @@
    ],
    "lots": 1331,
    "errors": 0,
-   "built_at": "2026-11-16T07:40:17"
+   "built_at": "2026-11-18T12:01:16"
   },
   "42091201406": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201406.json.gz",
     "42091201406.geom.json.gz",
@@ -135,10 +137,10 @@
    ],
    "lots": 1583,
    "errors": 0,
-   "built_at": "2026-11-16T07:40:35"
+   "built_at": "2026-11-18T12:02:04"
   },
   "42091201407": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201407.json.gz",
     "42091201407.geom.json.gz",
@@ -147,10 +149,10 @@
    ],
    "lots": 827,
    "errors": 0,
-   "built_at": "2026-11-16T07:39:35"
+   "built_at": "2026-11-18T12:02:14"
   },
   "42091201408": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201408.json.gz",
     "42091201408.geom.json.gz",
@@ -161,10 +163,10 @@
    ],
    "lots": 1523,
    "errors": 0,
-   "built_at": "2026-11-16T07:40:30"
+   "built_at": "2026-11-18T12:02:44"
   },
   "42091201409": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201409.json.gz",
     "42091201409.geom.json.gz",
@@ -175,10 +177,10 @@
    ],
    "lots": 1519,
    "errors": 0,
-   "built_at": "2026-11-16T07:41:38"
+   "built_at": "2026-11-18T12:03:10"
   },
   "42091201410": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201410.json.gz",
     "42091201410.geom.json.gz",
@@ -187,10 +189,10 @@
    ],
    "lots": 873,
    "errors": 0,
-   "built_at": "2026-11-16T07:41:21"
+   "built_at": "2026-11-18T12:03:25"
   },
   "42091201411": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201411.json.gz",
     "42091201411.geom.json.gz",
@@ -199,48 +201,48 @@
    ],
    "lots": 903,
    "errors": 0,
-   "built_at": "2026-11-16T07:45:46"
+   "built_at": "2026-11-18T12:03:43"
   },
   "42091201704": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091201704.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-16T07:40:30"
+   "built_at": "2026-11-18T12:03:43"
   },
   "42091204200": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204200.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-16T07:40:30"
+   "built_at": "2026-11-18T12:03:43"
   },
   "42091204300": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204300.json.gz",
     "42091204300.geom.json.gz"
    ],
    "lots": 482,
    "errors": 0,
-   "built_at": "2026-11-16T07:40:42"
+   "built_at": "2026-11-18T12:03:49"
   },
   "42091204400": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204400.json.gz",
     "42091204400.geom.json.gz"
    ],
    "lots": 955,
    "errors": 0,
-   "built_at": "2026-11-16T07:41:00"
+   "built_at": "2026-11-18T12:04:03"
   },
   "42091204500": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204500.json.gz",
     "42091204500.geom.json.gz",
@@ -248,10 +250,10 @@
    ],
    "lots": 1292,
    "errors": 0,
-   "built_at": "2026-11-16T07:41:22"
+   "built_at": "2026-11-18T12:04:29"
   },
   "42091204600": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204600.json.gz",
     "42091204600.geom.json.gz",
@@ -259,30 +261,30 @@
    ],
    "lots": 1573,
    "errors": 0,
-   "built_at": "2026-11-16T07:41:52"
+   "built_at": "2026-11-18T12:05:08"
   },
   "42091204701": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204701.json.gz",
     "42091204701.geom.json.gz"
    ],
    "lots": 441,
    "errors": 0,
-   "built_at": "2026-11-16T07:41:35"
+   "built_at": "2026-11-18T12:05:26"
   },
   "42091204702": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204702.json.gz",
     "42091204702.geom.json.gz"
    ],
    "lots": 1219,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:01"
+   "built_at": "2026-11-18T12:05:55"
   },
   "42091204800": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204800.json.gz",
     "42091204800.geom.json.gz",
@@ -290,10 +292,10 @@
    ],
    "lots": 1796,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:37"
+   "built_at": "2026-11-18T12:06:54"
   },
   "42091204900": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091204900.json.gz",
     "42091204900.geom.json.gz",
@@ -301,68 +303,70 @@
    ],
    "lots": 1528,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:30"
+   "built_at": "2026-11-18T12:07:45"
   },
   "42091205000": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205000.json.gz",
     "42091205000.geom.json.gz"
    ],
    "lots": 411,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:06"
+   "built_at": "2026-11-18T12:07:52"
   },
   "42091205100": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
-    "42091205100.json.gz"
+    "42091205100.json.gz",
+    "42091205100.geom.json.gz"
    ],
    "lots": 364,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:13"
+   "built_at": "2026-11-18T12:07:59"
   },
   "42091205200": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205200.json.gz",
     "42091205200.geom.json.gz"
    ],
    "lots": 789,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:32"
+   "built_at": "2026-11-18T12:08:22"
   },
   "42091205300": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
-    "42091205300.json.gz"
+    "42091205300.json.gz",
+    "42091205300.geom.json.gz"
    ],
    "lots": 418,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:25"
+   "built_at": "2026-11-18T12:08:25"
   },
   "42091205401": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205401.json.gz",
     "42091205401.geom.json.gz"
    ],
    "lots": 473,
    "errors": 0,
-   "built_at": "2026-11-16T07:42:41"
+   "built_at": "2026-11-18T12:08:35"
   },
   "42091205402": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205402.json.gz",
     "42091205402.geom.json.gz"
    ],
    "lots": 969,
    "errors": 0,
-   "built_at": "2026-11-16T07:43:01"
+   "built_at": "2026-11-18T12:08:58"
   },
   "42091205501": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205501.json.gz",
     "42091205501.geom.json.gz",
@@ -370,20 +374,20 @@
    ],
    "lots": 987,
    "errors": 0,
-   "built_at": "2026-11-16T07:43:05"
+   "built_at": "2026-11-18T12:09:07"
   },
   "42091205502": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205502.json.gz",
     "42091205502.geom.json.gz"
    ],
    "lots": 1214,
    "errors": 0,
-   "built_at": "2026-11-16T07:46:03"
+   "built_at": "2026-11-18T12:09:30"
   },
   "42091205503": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205503.json.gz",
     "42091205503.geom.json.gz",
@@ -391,10 +395,10 @@
    ],
    "lots": 1349,
    "errors": 0,
-   "built_at": "2026-11-16T07:43:18"
+   "built_at": "2026-11-18T12:09:57"
   },
   "42091205600": {
-   "data_version": "montgomery_county-20261116-08642b411f",
+   "data_version": "montgomery_county-20261118-e05e33d1ea",
    "files": [
     "42091205600.json.gz",
     "42091205600.geom.json.gz",
@@ -404,7 +408,7 @@
    ],
    "lots": 1296,
    "errors": 0,
-   "built_at": "2026-11-16T07:44:22"
+   "built_at": "2026-11-18T12:10:17"
   }
  },
  "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",

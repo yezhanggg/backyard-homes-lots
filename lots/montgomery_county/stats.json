@@ -16,9 +16,9 @@
  "all": {
   "lots": 26119,
   "allowed_today": 0.783,
-  "fit_400": 0.233,
+  "fit_400": 0.234,
   "fit_600": 0.208,
-  "fit_800": 0.181,
+  "fit_800": 0.157,
   "fit_1000": 0.135,
   "median_largest_sqft": 1063.0,
   "garage_candidate": 0.11,
@@ -27,9 +27,9 @@
   "top_limiting": {
    "type_not_allowed": 0.479,
    "not_allowed": 0.217,
-   "size_cap": 0.138,
+   "size_cap": 0.114,
    "building_coverage": 0.092,
-   "yard_space": 0.042
+   "yard_space": 0.037
   },
   "edge_confidence": {
    "high": 0.785,
@@ -287,18 +287,18 @@
   "semi_detached": {
    "lots": 2532,
    "allowed_today": 0.152,
-   "fit_400": 0.108,
+   "fit_400": 0.109,
    "fit_600": 0.079,
-   "fit_800": 0.056,
+   "fit_800": 0.0,
    "fit_1000": 0.0,
-   "median_largest_sqft": 738.0,
+   "median_largest_sqft": 600.0,
    "garage_candidate": 0.078,
    "two_units": 0.0,
    "fit_600_state_reform": 0.43,
    "top_limiting": {
     "not_allowed": 0.848,
-    "yard_space": 0.073,
-    "size_cap": 0.056,
+    "footprint_cap": 0.079,
+    "yard_space": 0.05,
     "no_room": 0.024
    },
    "edge_confidence": {
@@ -349,21 +349,21 @@
     "with_terrain": 1.0,
     "steep_site": 0.017,
     "slope_class": {
-     "ordinary": 0.921,
-     "moderate": 0.062,
+     "ordinary": 0.919,
+     "moderate": 0.064,
      "steep": 0.017
     },
     "today": {
      "fits": 0.128,
      "fits_spot_steep": 0.001,
-     "fits_spot_moderate": 0.005,
+     "fits_spot_moderate": 0.006,
      "fits_gentle": 0.126,
      "steep_among_fits": 0.006
     },
     "local_reform": {
      "fits": 0.128,
      "fits_spot_steep": 0.001,
-     "fits_spot_moderate": 0.005,
+     "fits_spot_moderate": 0.006,
      "fits_gentle": 0.126,
      "steep_among_fits": 0.006
     },
@@ -381,7 +381,7 @@
    "allowed_today": 0.962,
    "fit_400": 0.279,
    "fit_600": 0.252,
-   "fit_800": 0.22,
+   "fit_800": 0.196,
    "fit_1000": 0.169,
    "median_largest_sqft": 1116.0,
    "garage_candidate": 0.119,
@@ -389,9 +389,9 @@
    "fit_600_state_reform": 0.854,
    "top_limiting": {
     "type_not_allowed": 0.6,
-    "size_cap": 0.166,
+    "size_cap": 0.143,
     "building_coverage": 0.115,
-    "yard_space": 0.044,
+    "yard_space": 0.04,
     "not_allowed": 0.038
    },
    "edge_confidence": {
@@ -443,7 +443,7 @@
     "steep_site": 0.037,
     "slope_class": {
      "ordinary": 0.86,
-     "moderate": 0.103,
+     "moderate": 0.104,
      "steep": 0.037
     },
     "today": {
@@ -451,14 +451,14 @@
      "fits_spot_steep": 0.006,
      "fits_spot_moderate": 0.017,
      "fits_gentle": 0.305,
-     "steep_among_fits": 0.018
+     "steep_among_fits": 0.019
     },
     "local_reform": {
      "fits": 0.306,
      "fits_spot_steep": 0.006,
      "fits_spot_moderate": 0.017,
      "fits_gentle": 0.305,
-     "steep_among_fits": 0.018
+     "steep_among_fits": 0.019
     },
     "state_reform": {
      "fits": 0.935,
@@ -1380,15 +1380,15 @@
    "allowed_today": 0.918,
    "fit_400": 0.733,
    "fit_600": 0.618,
-   "fit_800": 0.499,
+   "fit_800": 0.0,
    "fit_1000": 0.0,
-   "median_largest_sqft": 800.0,
+   "median_largest_sqft": 600.0,
    "garage_candidate": 0.158,
    "two_units": 0.0,
    "fit_600_state_reform": 0.666,
    "top_limiting": {
-    "size_cap": 0.499,
-    "yard_space": 0.309,
+    "footprint_cap": 0.616,
+    "yard_space": 0.191,
     "no_room": 0.11,
     "not_allowed": 0.082
    },
@@ -1440,21 +1440,21 @@
     "with_terrain": 1.0,
     "steep_site": 0.016,
     "slope_class": {
-     "ordinary": 0.942,
-     "moderate": 0.042,
+     "ordinary": 0.934,
+     "moderate": 0.05,
      "steep": 0.016
     },
     "today": {
      "fits": 0.807,
      "fits_spot_steep": 0.007,
-     "fits_spot_moderate": 0.028,
+     "fits_spot_moderate": 0.036,
      "fits_gentle": 0.797,
      "steep_among_fits": 0.009
     },
     "local_reform": {
      "fits": 0.807,
      "fits_spot_steep": 0.007,
-     "fits_spot_moderate": 0.028,
+     "fits_spot_moderate": 0.036,
      "fits_gentle": 0.797,
      "steep_among_fits": 0.009
     },
@@ -1836,17 +1836,17 @@
   "Narberth borough": {
    "lots": 1296,
    "allowed_today": 0.861,
-   "fit_400": 0.696,
-   "fit_600": 0.591,
-   "fit_800": 0.485,
+   "fit_400": 0.698,
+   "fit_600": 0.592,
+   "fit_800": 0.0,
    "fit_1000": 0.0,
-   "median_largest_sqft": 800.0,
+   "median_largest_sqft": 600.0,
    "garage_candidate": 0.152,
    "two_units": 0.0,
    "fit_600_state_reform": 0.653,
    "top_limiting": {
-    "size_cap": 0.485,
-    "yard_space": 0.283,
+    "footprint_cap": 0.59,
+    "yard_space": 0.178,
     "not_allowed": 0.139,
     "no_room": 0.093
    },
@@ -1896,25 +1896,25 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.015,
+    "steep_site": 0.016,
     "slope_class": {
-     "ordinary": 0.938,
-     "moderate": 0.046,
-     "steep": 0.015
+     "ordinary": 0.929,
+     "moderate": 0.055,
+     "steep": 0.016
     },
     "today": {
      "fits": 0.769,
-     "fits_spot_steep": 0.008,
-     "fits_spot_moderate": 0.034,
+     "fits_spot_steep": 0.009,
+     "fits_spot_moderate": 0.042,
      "fits_gentle": 0.759,
-     "steep_among_fits": 0.011
+     "steep_among_fits": 0.012
     },
     "local_reform": {
      "fits": 0.769,
-     "fits_spot_steep": 0.008,
-     "fits_spot_moderate": 0.034,
+     "fits_spot_steep": 0.009,
+     "fits_spot_moderate": 0.042,
      "fits_gentle": 0.759,
-     "steep_among_fits": 0.011
+     "steep_among_fits": 0.012
     },
     "state_reform": {
      "fits": 0.868,

@@ -13,9 +13,9 @@ survey lines. Check every answer with the city before you build.
 | Allentown | `allentown-20261116-b1e77f74ac` | 2026-11-16 | 29,158 | 31 | lots 2026-11-12, buildings 2026-11-12, streets 2026-11-13 | 2026-11-10, 2026-11-11 | 118 MB |
 | Centre_County | `centre_county-20261116-3f43ace3b4` | 2026-11-16 | 3,484 | 3 | lots 2026-11-13, buildings 2026-11-13, streets 2026-11-13 | 2026-11-10, 2026-11-13 | 30 MB |
 | Chester_County | `chester_county-20261116-aa5d870e34` | 2026-11-16 | 14,847 | 15 | lots 2026-11-14, buildings 2026-11-14, streets 2026-11-14 | 2026-11-10, 2026-11-13 | 104 MB |
-| Montgomery_County | `montgomery_county-20261116-08642b411f` | 2026-11-16 | 26,119 | 28 | lots 2026-11-14, buildings 2026-11-14, streets 2026-11-14 | 2026-11-10, 2026-11-11, 2026-11-13 | 105 MB |
+| Montgomery_County | `montgomery_county-20261118-e05e33d1ea` | 2026-11-18 | 26,119 | 28 | lots 2026-11-14, buildings 2026-11-14, streets 2026-11-14 | 2026-11-10, 2026-11-11, 2026-11-13 | 108 MB |
 | Philadelphia | `philadelphia-20261114-2a67293eaa` | 2026-11-14 | 459,998 | 385 | lots 2026-11-11, buildings 2026-11-11, streets 2026-11-11 | 2026-11-10 | 448 MB |
-| Pittsburgh | `pittsburgh-20261114-7ae3f25d22` | 2026-11-14 | 92,081 | 128 | lots 2026-11-11, buildings 2026-11-11, streets 2026-11-11 | 2026-11-10 | 187 MB |
+| Pittsburgh | `pittsburgh-20261118-c11c62f00e` | 2026-11-18 | 92,081 | 128 | lots 2026-11-11, buildings 2026-11-11, streets 2026-11-11 | 2026-11-10 | 188 MB |
 
 ```
 lots/<place>/manifest.json            data version, build date, counts
