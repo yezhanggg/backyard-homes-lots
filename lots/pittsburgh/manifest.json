@@ -2,29 +2,37 @@
  "place": "pittsburgh",
  "county_fips": "42003",
  "crs_local": 2272,
- "data_version": "pittsburgh-20261118-c11c62f00e",
+ "data_version": "pittsburgh-20261126-d747c67f1d",
  "schema_version": "1.0",
- "built_at": "2026-11-18T13:17:02",
+ "built_at": "2026-11-26T16:13:01",
  "inputs": {
   "lots": {
    "file": "lots.parquet",
-   "modified": "2026-11-11"
+   "modified": "2026-11-26"
   },
   "buildings": {
    "file": "buildings.parquet",
-   "modified": "2026-11-11"
+   "modified": "2026-11-26"
   },
   "streets": {
    "file": "streets.parquet",
-   "modified": "2026-11-11"
+   "modified": "2026-11-26"
   }
  },
  "rule_files_verified_on": {
   "default": "2026-11-10",
   "hb2186": "2026-11-10",
   "pittsburgh": "2026-11-10",
-  "sb1346": "2026-11-10"
+  "sb1346": "2026-11-26"
  },
+ "towns": [
+  {
+   "rule_file": "pittsburgh",
+   "municipality": null,
+   "geoid": "4200361000",
+   "lots": 92081
+  }
+ ],
  "counts": {
   "lots": 92081,
   "tracts": 128,
@@ -33,9 +41,9 @@
   "allowed_today": 92081,
   "allowed_local_reform": 92081,
   "allowed_state_reform": 92081,
-  "detached_fits_today": 60559,
-  "detached_fits_local_reform": 60559,
-  "detached_fits_state_reform": 64432
+  "detached_fits_today": 60219,
+  "detached_fits_local_reform": 60219,
+  "detached_fits_state_reform": 64190
  },
  "files": {
   "detail": "detail/<GEOID>.json.gz",
@@ -45,11 +53,11 @@
   "app": "app/<GEOID>.json"
  },
  "sizes": {
-  "detail_total_bytes": 147647223,
-  "largest_detail_bytes": 1486934,
-  "largest_detail_file": "42003562901.json.gz",
-  "geometry_files_bytes": 26755744,
-  "largest_geometry_bytes": 815400,
+  "detail_total_bytes": 152764190,
+  "largest_detail_bytes": 1492405,
+  "largest_detail_file": "42003562600.json.gz",
+  "geometry_files_bytes": 27015686,
+  "largest_geometry_bytes": 813995,
   "largest_geometry_file": "42003191800.geom.json.gz",
   "split_tracts": [
    "42003040900",
@@ -120,6 +128,7 @@
    "42003562500",
    "42003562600",
    "42003562800",
+   "42003562901",
    "42003563000",
    "42003563100",
    "42003565100",
@@ -129,436 +138,436 @@
  },
  "tracts": {
   "42003010302": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003010302.json.gz"
    ],
    "lots": 244,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:08"
+   "built_at": "2026-11-26T16:04:19"
   },
   "42003020100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003020100.json.gz"
    ],
    "lots": 5,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:08"
+   "built_at": "2026-11-26T16:04:18"
   },
   "42003020300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003020300.json.gz"
    ],
    "lots": 100,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:08"
+   "built_at": "2026-11-26T16:04:19"
   },
   "42003030500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003030500.json.gz"
    ],
    "lots": 422,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:08"
+   "built_at": "2026-11-26T16:04:23"
   },
   "42003040200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003040200.json.gz"
    ],
    "lots": 381,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:08"
+   "built_at": "2026-11-26T16:04:22"
   },
   "42003040400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003040400.json.gz"
    ],
    "lots": 22,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:08"
+   "built_at": "2026-11-26T16:04:19"
   },
   "42003040500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003040500.json.gz"
    ],
    "lots": 415,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:09"
+   "built_at": "2026-11-26T16:04:22"
   },
   "42003040600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003040600.json.gz"
    ],
    "lots": 321,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:10"
+   "built_at": "2026-11-26T16:04:22"
   },
   "42003040900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003040900.json.gz",
     "42003040900.geom.json.gz"
    ],
    "lots": 872,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:16"
+   "built_at": "2026-11-26T16:04:31"
   },
   "42003050100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003050100.json.gz"
    ],
    "lots": 546,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:12"
+   "built_at": "2026-11-26T16:04:28"
   },
   "42003050600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003050600.json.gz",
     "42003050600.geom.json.gz"
    ],
    "lots": 827,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:17"
+   "built_at": "2026-11-26T16:04:36"
   },
   "42003050900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003050900.json.gz"
    ],
    "lots": 92,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:12"
+   "built_at": "2026-11-26T16:04:24"
   },
   "42003051000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003051000.json.gz"
    ],
    "lots": 87,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:13"
+   "built_at": "2026-11-26T16:04:26"
   },
   "42003060300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003060300.json.gz"
    ],
    "lots": 877,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:18"
+   "built_at": "2026-11-26T16:04:31"
   },
   "42003060500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003060500.json.gz"
    ],
    "lots": 504,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:20"
+   "built_at": "2026-11-26T16:04:36"
   },
   "42003070300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003070300.json.gz"
    ],
    "lots": 445,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:21"
+   "built_at": "2026-11-26T16:04:34"
   },
   "42003070500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003070500.json.gz"
    ],
    "lots": 483,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:21"
+   "built_at": "2026-11-26T16:04:33"
   },
   "42003070600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003070600.json.gz"
    ],
    "lots": 237,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:22"
+   "built_at": "2026-11-26T16:04:35"
   },
   "42003070800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003070800.json.gz"
    ],
    "lots": 314,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:22"
+   "built_at": "2026-11-26T16:04:35"
   },
   "42003070900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003070900.json.gz"
    ],
    "lots": 507,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:27"
+   "built_at": "2026-11-26T16:04:40"
   },
   "42003080200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003080200.json.gz"
    ],
    "lots": 700,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:25"
+   "built_at": "2026-11-26T16:04:39"
   },
   "42003080400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003080400.json.gz"
    ],
    "lots": 355,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:25"
+   "built_at": "2026-11-26T16:04:38"
   },
   "42003080600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003080600.json.gz"
    ],
    "lots": 468,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:29"
+   "built_at": "2026-11-26T16:04:39"
   },
   "42003080700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003080700.json.gz"
    ],
    "lots": 222,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:27"
+   "built_at": "2026-11-26T16:04:41"
   },
   "42003080900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003080900.json.gz"
    ],
    "lots": 435,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:29"
+   "built_at": "2026-11-26T16:04:41"
   },
   "42003090100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003090100.json.gz"
    ],
    "lots": 862,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:30"
+   "built_at": "2026-11-26T16:04:42"
   },
   "42003090200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003090200.json.gz",
     "42003090200.geom.json.gz"
    ],
    "lots": 1011,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:36"
+   "built_at": "2026-11-26T16:04:48"
   },
   "42003090300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003090300.json.gz"
    ],
    "lots": 617,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:32"
+   "built_at": "2026-11-26T16:04:43"
   },
   "42003100500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003100500.json.gz",
     "42003100500.geom.json.gz"
    ],
    "lots": 817,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:42"
+   "built_at": "2026-11-26T16:05:07"
   },
   "42003101100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003101100.json.gz",
     "42003101100.geom.json.gz"
    ],
    "lots": 1104,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:38"
+   "built_at": "2026-11-26T16:04:51"
   },
   "42003101400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003101400.json.gz",
     "42003101400.geom.json.gz"
    ],
    "lots": 1293,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:48"
+   "built_at": "2026-11-26T16:04:58"
   },
   "42003101800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003101800.json.gz",
     "42003101800.geom.json.gz"
    ],
    "lots": 1220,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:53"
+   "built_at": "2026-11-26T16:05:17"
   },
   "42003101900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003101900.json.gz",
     "42003101900.geom.json.gz"
    ],
    "lots": 851,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:49"
+   "built_at": "2026-11-26T16:05:03"
   },
   "42003110200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003110200.json.gz",
     "42003110200.geom.json.gz"
    ],
    "lots": 1029,
    "errors": 0,
-   "built_at": "2026-11-18T13:11:58"
+   "built_at": "2026-11-26T16:05:13"
   },
   "42003110600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003110600.json.gz",
     "42003110600.geom.json.gz"
    ],
    "lots": 910,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:01"
+   "built_at": "2026-11-26T16:05:25"
   },
   "42003111300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003111300.json.gz",
     "42003111300.geom.json.gz"
    ],
    "lots": 629,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:00"
+   "built_at": "2026-11-26T16:05:13"
   },
   "42003111400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003111400.json.gz"
    ],
    "lots": 405,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:03"
+   "built_at": "2026-11-26T16:05:21"
   },
   "42003111500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003111500.json.gz"
    ],
    "lots": 357,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:02"
+   "built_at": "2026-11-26T16:05:15"
   },
   "42003120300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003120300.json.gz"
    ],
    "lots": 641,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:06"
+   "built_at": "2026-11-26T16:05:23"
   },
   "42003120900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003120900.json.gz"
    ],
    "lots": 503,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:06"
+   "built_at": "2026-11-26T16:05:20"
   },
   "42003130200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003130200.json.gz"
    ],
    "lots": 509,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:06"
+   "built_at": "2026-11-26T16:05:23"
   },
   "42003130600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003130600.json.gz",
     "42003130600.geom.json.gz"
    ],
    "lots": 936,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:17"
+   "built_at": "2026-11-26T16:05:44"
   },
   "42003130700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003130700.json.gz",
     "42003130700.geom.json.gz"
    ],
    "lots": 847,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:14"
+   "built_at": "2026-11-26T16:05:35"
   },
   "42003130800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003130800.json.gz"
    ],
    "lots": 737,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:11"
+   "built_at": "2026-11-26T16:05:27"
   },
   "42003140100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003140100.json.gz",
     "42003140100.geom.json.gz"
    ],
    "lots": 861,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:24"
+   "built_at": "2026-11-26T16:05:51"
   },
   "42003140200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003140200.json.gz",
     "42003140200.geom.json.gz"
    ],
    "lots": 435,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:20"
+   "built_at": "2026-11-26T16:05:44"
   },
   "42003140300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003140300.json.gz",
     "42003140300.geom.json.gz",
@@ -566,29 +575,29 @@
    ],
    "lots": 983,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:30"
+   "built_at": "2026-11-26T16:05:53"
   },
   "42003140400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003140400.json.gz",
     "42003140400.geom.json.gz"
    ],
    "lots": 889,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:32"
+   "built_at": "2026-11-26T16:06:09"
   },
   "42003140500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003140500.json.gz"
    ],
    "lots": 514,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:29"
+   "built_at": "2026-11-26T16:05:50"
   },
   "42003140800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003140800.json.gz",
     "42003140800.geom.json.gz",
@@ -596,20 +605,20 @@
    ],
    "lots": 1224,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:46"
+   "built_at": "2026-11-26T16:06:21"
   },
   "42003141100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003141100.json.gz",
     "42003141100.geom.json.gz"
    ],
    "lots": 594,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:38"
+   "built_at": "2026-11-26T16:06:04"
   },
   "42003141200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003141200.json.gz",
     "42003141200.geom.json.gz",
@@ -617,20 +626,20 @@
    ],
    "lots": 1462,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:49"
+   "built_at": "2026-11-26T16:06:14"
   },
   "42003141300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003141300.json.gz",
     "42003141300.geom.json.gz"
    ],
    "lots": 893,
    "errors": 0,
-   "built_at": "2026-11-18T13:12:48"
+   "built_at": "2026-11-26T16:06:21"
   },
   "42003141400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003141400.json.gz",
     "42003141400.geom.json.gz",
@@ -638,20 +647,20 @@
    ],
    "lots": 1594,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:06"
+   "built_at": "2026-11-26T16:06:47"
   },
   "42003151600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003151600.json.gz",
     "42003151600.geom.json.gz"
    ],
    "lots": 1044,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:00"
+   "built_at": "2026-11-26T16:06:35"
   },
   "42003151700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003151700.json.gz",
     "42003151700.geom.json.gz",
@@ -659,119 +668,121 @@
    ],
    "lots": 1977,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:14"
+   "built_at": "2026-11-26T16:07:05"
   },
   "42003160800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003160800.json.gz",
-    "42003160800.geom.json.gz"
+    "42003160800.geom.json.gz",
+    "42003160800.p2.json.gz"
    ],
    "lots": 1209,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:11"
+   "built_at": "2026-11-26T16:06:45"
   },
   "42003160900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003160900.json.gz"
    ],
    "lots": 688,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:08"
+   "built_at": "2026-11-26T16:06:36"
   },
   "42003161000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003161000.json.gz",
-    "42003161000.geom.json.gz"
+    "42003161000.geom.json.gz",
+    "42003161000.p2.json.gz"
    ],
    "lots": 1059,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:22"
+   "built_at": "2026-11-26T16:07:06"
   },
   "42003170200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003170200.json.gz",
     "42003170200.geom.json.gz"
    ],
    "lots": 1488,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:17"
+   "built_at": "2026-11-26T16:06:51"
   },
   "42003170600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003170600.json.gz",
     "42003170600.geom.json.gz"
    ],
    "lots": 817,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:22"
+   "built_at": "2026-11-26T16:07:03"
   },
   "42003180300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003180300.json.gz",
     "42003180300.geom.json.gz"
    ],
    "lots": 969,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:26"
+   "built_at": "2026-11-26T16:07:06"
   },
   "42003180700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003180700.json.gz",
     "42003180700.geom.json.gz"
    ],
    "lots": 846,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:30"
+   "built_at": "2026-11-26T16:07:16"
   },
   "42003190300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003190300.json.gz",
     "42003190300.geom.json.gz"
    ],
    "lots": 699,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:30"
+   "built_at": "2026-11-26T16:07:20"
   },
   "42003191100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191100.json.gz",
     "42003191100.geom.json.gz"
    ],
    "lots": 1012,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:39"
+   "built_at": "2026-11-26T16:07:31"
   },
   "42003191400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191400.json.gz",
     "42003191400.geom.json.gz"
    ],
    "lots": 1031,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:42"
+   "built_at": "2026-11-26T16:07:28"
   },
   "42003191500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191500.json.gz",
     "42003191500.geom.json.gz"
    ],
    "lots": 837,
    "errors": 0,
-   "built_at": "2026-11-18T13:13:39"
+   "built_at": "2026-11-26T16:07:31"
   },
   "42003191600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191600.json.gz",
     "42003191600.geom.json.gz",
@@ -779,10 +790,10 @@
    ],
    "lots": 1704,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:04"
+   "built_at": "2026-11-26T16:08:04"
   },
   "42003191700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191700.json.gz",
     "42003191700.geom.json.gz",
@@ -790,10 +801,10 @@
    ],
    "lots": 1442,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:01"
+   "built_at": "2026-11-26T16:08:17"
   },
   "42003191800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191800.json.gz",
     "42003191800.geom.json.gz",
@@ -802,20 +813,20 @@
    ],
    "lots": 2176,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:12"
+   "built_at": "2026-11-26T16:08:40"
   },
   "42003191900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003191900.json.gz",
     "42003191900.geom.json.gz"
    ],
    "lots": 872,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:12"
+   "built_at": "2026-11-26T16:07:58"
   },
   "42003192000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003192000.json.gz",
     "42003192000.geom.json.gz",
@@ -823,30 +834,30 @@
    ],
    "lots": 1438,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:24"
+   "built_at": "2026-11-26T16:08:41"
   },
   "42003202200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003202200.json.gz",
     "42003202200.geom.json.gz"
    ],
    "lots": 900,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:24"
+   "built_at": "2026-11-26T16:08:28"
   },
   "42003202300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003202300.json.gz",
     "42003202300.geom.json.gz"
    ],
    "lots": 1201,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:34"
+   "built_at": "2026-11-26T16:09:13"
   },
   "42003241300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003241300.json.gz",
     "42003241300.geom.json.gz",
@@ -854,99 +865,99 @@
    ],
    "lots": 1385,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:38"
+   "built_at": "2026-11-26T16:08:47"
   },
   "42003250900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003250900.json.gz"
    ],
    "lots": 414,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:29"
+   "built_at": "2026-11-26T16:08:49"
   },
   "42003260200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003260200.json.gz",
     "42003260200.geom.json.gz"
    ],
    "lots": 867,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:41"
+   "built_at": "2026-11-26T16:09:08"
   },
   "42003260700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003260700.json.gz",
     "42003260700.geom.json.gz"
    ],
    "lots": 656,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:41"
+   "built_at": "2026-11-26T16:09:05"
   },
   "42003261300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003261300.json.gz",
     "42003261300.geom.json.gz"
    ],
    "lots": 498,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:46"
+   "built_at": "2026-11-26T16:09:09"
   },
   "42003261400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003261400.json.gz",
     "42003261400.geom.json.gz"
    ],
    "lots": 926,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:52"
+   "built_at": "2026-11-26T16:09:28"
   },
   "42003261500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003261500.json.gz",
     "42003261500.geom.json.gz"
    ],
    "lots": 571,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:48"
+   "built_at": "2026-11-26T16:09:23"
   },
   "42003262000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003262000.json.gz",
     "42003262000.geom.json.gz"
    ],
    "lots": 916,
    "errors": 0,
-   "built_at": "2026-11-18T13:14:59"
+   "built_at": "2026-11-26T16:09:38"
   },
   "42003270100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003270100.json.gz",
     "42003270100.geom.json.gz"
    ],
    "lots": 972,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:01"
+   "built_at": "2026-11-26T16:09:35"
   },
   "42003270300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003270300.json.gz",
     "42003270300.geom.json.gz"
    ],
    "lots": 649,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:01"
+   "built_at": "2026-11-26T16:09:38"
   },
   "42003270800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003270800.json.gz",
     "42003270800.geom.json.gz",
@@ -954,10 +965,10 @@
    ],
    "lots": 1115,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:17"
+   "built_at": "2026-11-26T16:10:05"
   },
   "42003271600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003271600.json.gz",
     "42003271600.geom.json.gz",
@@ -965,40 +976,40 @@
    ],
    "lots": 1832,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:23"
+   "built_at": "2026-11-26T16:10:12"
   },
   "42003281400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003281400.json.gz",
     "42003281400.geom.json.gz"
    ],
    "lots": 736,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:12"
+   "built_at": "2026-11-26T16:10:05"
   },
   "42003281500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003281500.json.gz",
     "42003281500.geom.json.gz"
    ],
    "lots": 633,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:21"
+   "built_at": "2026-11-26T16:10:00"
   },
   "42003290100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003290100.json.gz",
     "42003290100.geom.json.gz"
    ],
    "lots": 799,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:28"
+   "built_at": "2026-11-26T16:10:27"
   },
   "42003290200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003290200.json.gz",
     "42003290200.geom.json.gz",
@@ -1006,10 +1017,10 @@
    ],
    "lots": 1433,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:44"
+   "built_at": "2026-11-26T16:11:01"
   },
   "42003290400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003290400.json.gz",
     "42003290400.geom.json.gz",
@@ -1017,20 +1028,21 @@
    ],
    "lots": 1536,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:47"
+   "built_at": "2026-11-26T16:11:03"
   },
   "42003300100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003300100.json.gz",
-    "42003300100.geom.json.gz"
+    "42003300100.geom.json.gz",
+    "42003300100.p2.json.gz"
    ],
    "lots": 1377,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:41"
+   "built_at": "2026-11-26T16:10:37"
   },
   "42003310200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003310200.json.gz",
     "42003310200.geom.json.gz",
@@ -1038,227 +1050,228 @@
    ],
    "lots": 1476,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:07"
+   "built_at": "2026-11-26T16:11:34"
   },
   "42003320400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003320400.json.gz",
     "42003320400.geom.json.gz"
    ],
    "lots": 834,
    "errors": 0,
-   "built_at": "2026-11-18T13:15:56"
+   "built_at": "2026-11-26T16:11:03"
   },
   "42003320600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003320600.json.gz",
     "42003320600.geom.json.gz"
    ],
    "lots": 978,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:37"
   },
   "42003320700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003320700.json.gz",
     "42003320700.geom.json.gz"
    ],
    "lots": 728,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:08"
+   "built_at": "2026-11-26T16:11:35"
   },
   "42003428100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003428100.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003428200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003428200.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003469000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003469000.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003472100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003472100.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003473100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003473100.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003479000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003479000.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003480300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003480300.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:04"
   },
   "42003515401": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003515401.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:05"
   },
   "42003523100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003523100.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:05"
   },
   "42003560500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003560500.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:02"
+   "built_at": "2026-11-26T16:11:05"
   },
   "42003561900": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003561900.json.gz",
     "42003561900.geom.json.gz"
    ],
    "lots": 809,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:13"
+   "built_at": "2026-11-26T16:11:26"
   },
   "42003562000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562000.json.gz"
    ],
    "lots": 191,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:10"
+   "built_at": "2026-11-26T16:11:31"
   },
   "42003562300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562300.json.gz",
     "42003562300.geom.json.gz"
    ],
    "lots": 1121,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:20"
+   "built_at": "2026-11-26T16:11:52"
   },
   "42003562400": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562400.json.gz",
     "42003562400.geom.json.gz"
    ],
    "lots": 1238,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:25"
+   "built_at": "2026-11-26T16:12:05"
   },
   "42003562500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562500.json.gz",
     "42003562500.geom.json.gz"
    ],
    "lots": 1066,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:25"
+   "built_at": "2026-11-26T16:11:52"
   },
   "42003562600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562600.json.gz",
     "42003562600.geom.json.gz"
    ],
    "lots": 1080,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:33"
+   "built_at": "2026-11-26T16:12:10"
   },
   "42003562700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562700.json.gz"
    ],
    "lots": 118,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:25"
+   "built_at": "2026-11-26T16:11:53"
   },
   "42003562800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003562800.json.gz",
     "42003562800.geom.json.gz"
    ],
    "lots": 509,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:32"
+   "built_at": "2026-11-26T16:12:06"
   },
   "42003562901": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
-    "42003562901.json.gz"
+    "42003562901.json.gz",
+    "42003562901.geom.json.gz"
    ],
    "lots": 692,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:31"
+   "built_at": "2026-11-26T16:12:06"
   },
   "42003563000": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003563000.json.gz",
     "42003563000.geom.json.gz"
    ],
    "lots": 933,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:47"
+   "built_at": "2026-11-26T16:12:29"
   },
   "42003563100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003563100.json.gz",
     "42003563100.geom.json.gz",
@@ -1266,109 +1279,109 @@
    ],
    "lots": 1420,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:56"
+   "built_at": "2026-11-26T16:12:55"
   },
   "42003563201": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003563201.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:33"
+   "built_at": "2026-11-26T16:12:06"
   },
   "42003563202": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003563202.json.gz"
    ],
    "lots": 724,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:37"
+   "built_at": "2026-11-26T16:12:10"
   },
   "42003565100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003565100.json.gz",
     "42003565100.geom.json.gz"
    ],
    "lots": 1144,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:44"
+   "built_at": "2026-11-26T16:12:18"
   },
   "42003565200": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003565200.json.gz",
     "42003565200.geom.json.gz"
    ],
    "lots": 1081,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:53"
+   "built_at": "2026-11-26T16:12:18"
   },
   "42003565300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003565300.json.gz",
     "42003565300.geom.json.gz"
    ],
    "lots": 567,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:57"
+   "built_at": "2026-11-26T16:12:40"
   },
   "42003980100": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003980100.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:53"
+   "built_at": "2026-11-26T16:12:19"
   },
   "42003980300": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003980300.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:54"
+   "built_at": "2026-11-26T16:12:19"
   },
   "42003980500": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003980500.json.gz"
    ],
    "lots": 13,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:54"
+   "built_at": "2026-11-26T16:12:19"
   },
   "42003980600": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003980600.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:54"
+   "built_at": "2026-11-26T16:12:19"
   },
   "42003980700": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003980700.json.gz"
    ],
    "lots": 4,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:54"
+   "built_at": "2026-11-26T16:12:19"
   },
   "42003981800": {
-   "data_version": "pittsburgh-20261118-c11c62f00e",
+   "data_version": "pittsburgh-20261126-d747c67f1d",
    "files": [
     "42003981800.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-18T13:16:54"
+   "built_at": "2026-11-26T16:12:19"
   }
  },
  "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
@@ -1376,6 +1389,7 @@
  "assumptions": {
   "steep_slope_min_share": 0.25,
   "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
   "flood_min_share": 0.1,
   "historic_min_share": 0.5,
   "garage_min_sqft": 180.0,
@@ -1398,5 +1412,9 @@
   "version": "035054d2e0",
   "tracts_done": 128,
   "backup_before_terrain": "lots-pittsburgh-pre-terrain-pittsburgh-20261111-bdeb5697ae"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
  }
 }
