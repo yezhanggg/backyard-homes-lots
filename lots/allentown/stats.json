@@ -5,7 +5,8 @@
   "allowed_today": "an ADU of some type has a legal path today (by right, administrator or special exception)",
   "paths": "per scenario: share with a legal path (by right, administrator or special exception) by ADU type, by right only, through the historic path, and where a detached unit fits",
   "fit_N": "a detached unit of N sq ft fits the yard and today's size cap",
-  "median_largest_sqft": "median largest detached footprint where one fits",
+  "median_largest_sqft": "median largest detached footprint where one fits, each lot held to 2,000 sq ft (lots.largest_report_ceiling_sqft): with no size cap binding the unit the largest is the whole open yard",
+  "largest_over_ceiling": "a detached unit fits today and the largest is over 2,000 sq ft (no size cap holds it, so the yard is the limit)",
   "garage_candidate": "an accessory building of the garage size is on the lot",
   "two_units": "two detached units fit today",
   "top_limiting": "what stops the detached unit growing or fitting today"
@@ -19,6 +20,7 @@
   "fit_800": 0.159,
   "fit_1000": 0.0,
   "median_largest_sqft": 800.0,
+  "largest_over_ceiling": 0.0,
   "garage_candidate": 0.316,
   "two_units": 0.0,
   "fit_600_state_reform": 0.45,
@@ -75,11 +77,11 @@
   },
   "terrain": {
    "with_terrain": 1.0,
-   "steep_site": 0.017,
+   "steep_site": 0.02,
    "slope_class": {
-    "ordinary": 0.919,
-    "moderate": 0.064,
-    "steep": 0.017
+    "ordinary": 0.911,
+    "moderate": 0.069,
+    "steep": 0.02
    },
    "today": {
     "fits": 0.215,
@@ -113,6 +115,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.323,
    "two_units": 0.0,
    "fit_600_state_reform": 0.485,
@@ -165,11 +168,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.03,
+    "steep_site": 0.038,
     "slope_class": {
-     "ordinary": 0.881,
-     "moderate": 0.089,
-     "steep": 0.03
+     "ordinary": 0.868,
+     "moderate": 0.094,
+     "steep": 0.038
     },
     "today": {
      "fits": 0.0,
@@ -202,6 +205,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.277,
    "two_units": 0.0,
    "fit_600_state_reform": 0.2,
@@ -255,11 +259,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.02,
+    "steep_site": 0.024,
     "slope_class": {
-     "ordinary": 0.913,
-     "moderate": 0.067,
-     "steep": 0.02
+     "ordinary": 0.898,
+     "moderate": 0.077,
+     "steep": 0.024
     },
     "today": {
      "fits": 0.0,
@@ -292,6 +296,7 @@
    "fit_800": 0.135,
    "fit_1000": 0.0,
    "median_largest_sqft": 743.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.42,
    "two_units": 0.0,
    "fit_600_state_reform": 0.418,
@@ -348,11 +353,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.009,
+    "steep_site": 0.013,
     "slope_class": {
-     "ordinary": 0.945,
+     "ordinary": 0.94,
      "moderate": 0.047,
-     "steep": 0.009
+     "steep": 0.013
     },
     "today": {
      "fits": 0.312,
@@ -385,6 +390,7 @@
    "fit_800": 0.41,
    "fit_1000": 0.0,
    "median_largest_sqft": 800.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.294,
    "two_units": 0.0,
    "fit_600_state_reform": 0.818,
@@ -441,11 +447,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.018,
+    "steep_site": 0.019,
     "slope_class": {
-     "ordinary": 0.912,
-     "moderate": 0.07,
-     "steep": 0.018
+     "ordinary": 0.909,
+     "moderate": 0.072,
+     "steep": 0.019
     },
     "today": {
      "fits": 0.483,
@@ -478,6 +484,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.325,
    "two_units": 0.0,
    "fit_600_state_reform": 0.212,
@@ -530,11 +537,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.017,
+    "steep_site": 0.024,
     "slope_class": {
      "ordinary": 0.917,
-     "moderate": 0.066,
-     "steep": 0.017
+     "moderate": 0.059,
+     "steep": 0.024
     },
     "today": {
      "fits": 0.0,
@@ -567,6 +574,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.375,
    "two_units": 0.0,
    "fit_600_state_reform": 0.281,
@@ -619,11 +627,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.011,
+    "steep_site": 0.013,
     "slope_class": {
-     "ordinary": 0.922,
-     "moderate": 0.067,
-     "steep": 0.011
+     "ordinary": 0.918,
+     "moderate": 0.069,
+     "steep": 0.013
     },
     "today": {
      "fits": 0.0,
@@ -658,6 +666,7 @@
    "fit_800": 0.18,
    "fit_1000": 0.0,
    "median_largest_sqft": 800.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.301,
    "two_units": 0.0,
    "fit_600_state_reform": 0.614,
@@ -714,11 +723,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.019,
+    "steep_site": 0.024,
     "slope_class": {
-     "ordinary": 0.904,
-     "moderate": 0.076,
-     "steep": 0.019
+     "ordinary": 0.891,
+     "moderate": 0.085,
+     "steep": 0.024
     },
     "today": {
      "fits": 0.289,
@@ -751,6 +760,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.403,
    "two_units": 0.0,
    "fit_600_state_reform": 0.068,
@@ -804,11 +814,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.016,
+    "steep_site": 0.021,
     "slope_class": {
-     "ordinary": 0.925,
-     "moderate": 0.059,
-     "steep": 0.016
+     "ordinary": 0.914,
+     "moderate": 0.064,
+     "steep": 0.021
     },
     "today": {
      "fits": 0.0,
@@ -841,6 +851,7 @@
    "fit_800": 0.395,
    "fit_1000": 0.0,
    "median_largest_sqft": 800.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.256,
    "two_units": 0.0,
    "fit_600_state_reform": 0.869,
@@ -897,11 +908,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.02,
+    "steep_site": 0.021,
     "slope_class": {
-     "ordinary": 0.904,
-     "moderate": 0.076,
-     "steep": 0.02
+     "ordinary": 0.902,
+     "moderate": 0.077,
+     "steep": 0.021
     },
     "today": {
      "fits": 0.467,
@@ -934,6 +945,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.233,
    "two_units": 0.0,
    "fit_600_state_reform": 0.122,
@@ -989,8 +1001,8 @@
     "with_terrain": 1.0,
     "steep_site": 0.007,
     "slope_class": {
-     "ordinary": 0.949,
-     "moderate": 0.044,
+     "ordinary": 0.945,
+     "moderate": 0.049,
      "steep": 0.007
     },
     "today": {
@@ -1024,6 +1036,7 @@
    "fit_800": 0.035,
    "fit_1000": 0.0,
    "median_largest_sqft": 800.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.265,
    "two_units": 0.0,
    "fit_600_state_reform": 0.26,
@@ -1080,11 +1093,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.014,
+    "steep_site": 0.017,
     "slope_class": {
-     "ordinary": 0.945,
-     "moderate": 0.041,
-     "steep": 0.014
+     "ordinary": 0.94,
+     "moderate": 0.043,
+     "steep": 0.017
     },
     "today": {
      "fits": 0.067,
@@ -1117,6 +1130,7 @@
    "fit_800": 0.344,
    "fit_1000": 0.0,
    "median_largest_sqft": 800.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.633,
    "two_units": 0.0,
    "fit_600_state_reform": 0.491,
@@ -1175,8 +1189,8 @@
     "with_terrain": 1.0,
     "steep_site": 0.007,
     "slope_class": {
-     "ordinary": 0.963,
-     "moderate": 0.03,
+     "ordinary": 0.964,
+     "moderate": 0.029,
      "steep": 0.007
     },
     "today": {
@@ -1210,6 +1224,7 @@
    "fit_800": 0.066,
    "fit_1000": 0.0,
    "median_largest_sqft": 800.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.297,
    "two_units": 0.0,
    "fit_600_state_reform": 0.401,
@@ -1266,11 +1281,11 @@
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.023,
+    "steep_site": 0.024,
     "slope_class": {
-     "ordinary": 0.922,
-     "moderate": 0.056,
-     "steep": 0.023
+     "ordinary": 0.914,
+     "moderate": 0.062,
+     "steep": 0.024
     },
     "today": {
      "fits": 0.13,

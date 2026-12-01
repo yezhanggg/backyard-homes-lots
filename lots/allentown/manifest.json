@@ -2,28 +2,28 @@
  "place": "allentown",
  "county_fips": "42077",
  "crs_local": 2272,
- "data_version": "allentown-20261116-b1e77f74ac",
+ "data_version": "allentown-20261127-9be163090f",
  "schema_version": "1.0",
- "built_at": "2026-11-16T07:55:32",
+ "built_at": "2026-11-27T06:09:02",
  "inputs": {
   "lots": {
    "file": "lots.parquet",
-   "modified": "2026-11-12"
+   "modified": "2026-11-27"
   },
   "buildings": {
    "file": "buildings.parquet",
-   "modified": "2026-11-12"
+   "modified": "2026-11-27"
   },
   "streets": {
    "file": "streets.parquet",
-   "modified": "2026-11-13"
+   "modified": "2026-11-27"
   }
  },
  "rule_files_verified_on": {
   "default": "2026-11-10",
   "hb2186": "2026-11-10",
   "pa_lehigh_allentown": "2026-11-11",
-  "sb1346": "2026-11-10"
+  "sb1346": "2026-11-26"
  },
  "towns": [
   {
@@ -53,11 +53,11 @@
   "app": "app/<GEOID>.json"
  },
  "sizes": {
-  "detail_total_bytes": 101754615,
-  "largest_detail_bytes": 1386577,
+  "detail_total_bytes": 111649146,
+  "largest_detail_bytes": 1485479,
   "largest_detail_file": "42077002202.json.gz",
-  "geometry_files_bytes": 8006124,
-  "largest_geometry_bytes": 619443,
+  "geometry_files_bytes": 8590918,
+  "largest_geometry_bytes": 682334,
   "largest_geometry_file": "42077001502.geom.json.gz",
   "split_tracts": [
    "42077000101",
@@ -90,7 +90,7 @@
  },
  "tracts": {
   "42077000101": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000101.json.gz",
     "42077000101.geom.json.gz",
@@ -99,10 +99,10 @@
    ],
    "lots": 872,
    "errors": 0,
-   "built_at": "2026-11-16T07:47:57"
+   "built_at": "2026-11-27T06:07:44"
   },
   "42077000102": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000102.json.gz",
     "42077000102.geom.json.gz",
@@ -112,10 +112,10 @@
    ],
    "lots": 1387,
    "errors": 0,
-   "built_at": "2026-11-16T07:48:17"
+   "built_at": "2026-11-27T06:07:48"
   },
   "42077000400": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000400.json.gz",
     "42077000400.geom.json.gz",
@@ -124,10 +124,10 @@
    ],
    "lots": 966,
    "errors": 0,
-   "built_at": "2026-11-16T07:47:59"
+   "built_at": "2026-11-27T06:07:45"
   },
   "42077000500": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000500.json.gz",
     "42077000500.geom.json.gz",
@@ -135,10 +135,10 @@
    ],
    "lots": 583,
    "errors": 0,
-   "built_at": "2026-11-16T07:47:43"
+   "built_at": "2026-11-27T06:07:47"
   },
   "42077000600": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000600.json.gz",
     "42077000600.geom.json.gz",
@@ -149,10 +149,10 @@
    ],
    "lots": 1771,
    "errors": 0,
-   "built_at": "2026-11-16T07:54:56"
+   "built_at": "2026-11-27T06:08:02"
   },
   "42077000700": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000700.json.gz",
     "42077000700.geom.json.gz",
@@ -161,10 +161,10 @@
    ],
    "lots": 1004,
    "errors": 0,
-   "built_at": "2026-11-16T07:48:24"
+   "built_at": "2026-11-27T06:07:54"
   },
   "42077000800": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000800.json.gz",
     "42077000800.geom.json.gz",
@@ -173,20 +173,20 @@
    ],
    "lots": 935,
    "errors": 0,
-   "built_at": "2026-11-16T07:48:35"
+   "built_at": "2026-11-27T06:07:53"
   },
   "42077000900": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077000900.json.gz",
     "42077000900.geom.json.gz"
    ],
    "lots": 417,
    "errors": 0,
-   "built_at": "2026-11-16T07:48:15"
+   "built_at": "2026-11-27T06:07:56"
   },
   "42077001000": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001000.json.gz",
     "42077001000.geom.json.gz",
@@ -194,19 +194,19 @@
    ],
    "lots": 580,
    "errors": 0,
-   "built_at": "2026-11-16T07:48:39"
+   "built_at": "2026-11-27T06:07:57"
   },
   "42077001200": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001200.json.gz"
    ],
    "lots": 105,
    "errors": 0,
-   "built_at": "2026-11-16T07:48:21"
+   "built_at": "2026-11-27T06:07:57"
   },
   "42077001401": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001401.json.gz",
     "42077001401.geom.json.gz",
@@ -217,10 +217,10 @@
    ],
    "lots": 1766,
    "errors": 0,
-   "built_at": "2026-11-16T07:49:35"
+   "built_at": "2026-11-27T06:08:12"
   },
   "42077001402": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001402.json.gz",
     "42077001402.geom.json.gz",
@@ -229,23 +229,24 @@
    ],
    "lots": 896,
    "errors": 0,
-   "built_at": "2026-11-16T07:49:02"
+   "built_at": "2026-11-27T06:08:05"
   },
   "42077001501": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001501.json.gz",
     "42077001501.geom.json.gz",
     "42077001501.p2.json.gz",
     "42077001501.p3.json.gz",
-    "42077001501.p4.json.gz"
+    "42077001501.p4.json.gz",
+    "42077001501.p5.json.gz"
    ],
    "lots": 1565,
    "errors": 0,
-   "built_at": "2026-11-16T07:49:40"
+   "built_at": "2026-11-27T06:08:17"
   },
   "42077001502": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001502.json.gz",
     "42077001502.geom.json.gz",
@@ -256,10 +257,10 @@
    ],
    "lots": 1711,
    "errors": 0,
-   "built_at": "2026-11-16T07:55:18"
+   "built_at": "2026-11-27T06:08:28"
   },
   "42077001600": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001600.json.gz",
     "42077001600.geom.json.gz",
@@ -268,22 +269,23 @@
    ],
    "lots": 938,
    "errors": 0,
-   "built_at": "2026-11-16T07:49:17"
+   "built_at": "2026-11-27T06:08:17"
   },
   "42077001700": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001700.json.gz",
     "42077001700.geom.json.gz",
     "42077001700.p2.json.gz",
-    "42077001700.p3.json.gz"
+    "42077001700.p3.json.gz",
+    "42077001700.p4.json.gz"
    ],
    "lots": 1281,
    "errors": 0,
-   "built_at": "2026-11-16T07:49:55"
+   "built_at": "2026-11-27T06:08:23"
   },
   "42077001800": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001800.json.gz",
     "42077001800.geom.json.gz",
@@ -292,22 +294,23 @@
    ],
    "lots": 964,
    "errors": 0,
-   "built_at": "2026-11-16T07:49:57"
+   "built_at": "2026-11-27T06:08:22"
   },
   "42077001900": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077001900.json.gz",
     "42077001900.geom.json.gz",
     "42077001900.p2.json.gz",
-    "42077001900.p3.json.gz"
+    "42077001900.p3.json.gz",
+    "42077001900.p4.json.gz"
    ],
    "lots": 1140,
    "errors": 0,
-   "built_at": "2026-11-16T07:50:24"
+   "built_at": "2026-11-27T06:08:31"
   },
   "42077002000": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002000.json.gz",
     "42077002000.geom.json.gz",
@@ -317,23 +320,24 @@
    ],
    "lots": 1218,
    "errors": 0,
-   "built_at": "2026-11-16T07:50:31"
+   "built_at": "2026-11-27T06:08:30"
   },
   "42077002100": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002100.json.gz",
     "42077002100.geom.json.gz",
     "42077002100.p2.json.gz",
     "42077002100.p3.json.gz",
-    "42077002100.p4.json.gz"
+    "42077002100.p4.json.gz",
+    "42077002100.p5.json.gz"
    ],
    "lots": 1505,
    "errors": 0,
-   "built_at": "2026-11-16T07:55:29"
+   "built_at": "2026-11-27T06:08:39"
   },
   "42077002201": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002201.json.gz",
     "42077002201.geom.json.gz",
@@ -344,42 +348,43 @@
    ],
    "lots": 1658,
    "errors": 0,
-   "built_at": "2026-11-16T07:51:05"
+   "built_at": "2026-11-27T06:08:42"
   },
   "42077002202": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002202.json.gz",
     "42077002202.geom.json.gz"
    ],
    "lots": 416,
    "errors": 0,
-   "built_at": "2026-11-16T07:50:14"
+   "built_at": "2026-11-27T06:08:34"
   },
   "42077002302": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002302.json.gz",
     "42077002302.geom.json.gz",
     "42077002302.p2.json.gz",
-    "42077002302.p3.json.gz"
+    "42077002302.p3.json.gz",
+    "42077002302.p4.json.gz"
    ],
    "lots": 1097,
    "errors": 0,
-   "built_at": "2026-11-16T07:51:02"
+   "built_at": "2026-11-27T06:08:47"
   },
   "42077002303": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002303.json.gz",
     "42077002303.geom.json.gz"
    ],
    "lots": 397,
    "errors": 0,
-   "built_at": "2026-11-16T07:50:40"
+   "built_at": "2026-11-27T06:08:44"
   },
   "42077002304": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077002304.json.gz",
     "42077002304.geom.json.gz",
@@ -390,37 +395,37 @@
    ],
    "lots": 1769,
    "errors": 0,
-   "built_at": "2026-11-16T07:51:48"
+   "built_at": "2026-11-27T06:09:00"
   },
   "42077005704": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077005704.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-16T07:50:41"
+   "built_at": "2026-11-27T06:08:44"
   },
   "42077006701": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077006701.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-16T07:50:41"
+   "built_at": "2026-11-27T06:08:44"
   },
   "42077006702": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077006702.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-16T07:55:29"
+   "built_at": "2026-11-27T06:08:45"
   },
   "42077009601": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077009601.json.gz",
     "42077009601.geom.json.gz",
@@ -428,28 +433,29 @@
    ],
    "lots": 711,
    "errors": 0,
-   "built_at": "2026-11-16T07:51:11"
+   "built_at": "2026-11-27T06:08:53"
   },
   "42077009602": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077009602.json.gz",
     "42077009602.geom.json.gz",
     "42077009602.p2.json.gz",
-    "42077009602.p3.json.gz"
+    "42077009602.p3.json.gz",
+    "42077009602.p4.json.gz"
    ],
    "lots": 1163,
    "errors": 0,
-   "built_at": "2026-11-16T07:51:49"
+   "built_at": "2026-11-27T06:08:57"
   },
   "42077009700": {
-   "data_version": "allentown-20261116-b1e77f74ac",
+   "data_version": "allentown-20261127-9be163090f",
    "files": [
     "42077009700.json.gz"
    ],
    "lots": 336,
    "errors": 0,
-   "built_at": "2026-11-16T07:51:18"
+   "built_at": "2026-11-27T06:08:55"
   }
  },
  "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
@@ -457,6 +463,7 @@
  "assumptions": {
   "steep_slope_min_share": 0.25,
   "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
   "flood_min_share": 0.1,
   "historic_min_share": 0.5,
   "garage_min_sqft": 180.0,
@@ -479,5 +486,9 @@
   "version": "c8af534e83",
   "tracts_done": 31,
   "backup_before_terrain": "lots-allentown-pre-terrain-allentown-20261112-5825ca3817"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
  }
 }
