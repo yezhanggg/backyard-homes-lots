@@ -1,0 +1,528 @@
+{
+ "place": "cumberland_county",
+ "county_fips": "42041",
+ "crs_local": 2272,
+ "data_version": "cumberland_county-20261129-df6bd106ec",
+ "schema_version": "1.0",
+ "built_at": "2026-11-29T20:32:35",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-29"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-29"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-29"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-28",
+  "pa_cumberland_camp_hill": "2026-11-18",
+  "pa_cumberland_carlisle": "2026-11-14",
+  "pa_cumberland_hampden": "2026-11-29",
+  "pa_cumberland_lower_allen": "2026-11-26",
+  "pa_cumberland_upper_allen": "2026-11-26",
+  "sb1346": "2026-11-28"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_cumberland_camp_hill",
+   "municipality": "Camp Hill borough",
+   "geoid": "4204111000",
+   "lots": 2662
+  },
+  {
+   "rule_file": "pa_cumberland_carlisle",
+   "municipality": "Carlisle borough",
+   "geoid": "4204111272",
+   "lots": 4775
+  },
+  {
+   "rule_file": "pa_cumberland_hampden",
+   "municipality": "Hampden township",
+   "geoid": "4204132296",
+   "lots": 6610
+  },
+  {
+   "rule_file": "pa_cumberland_lower_allen",
+   "municipality": "Lower Allen township",
+   "geoid": "4204144832",
+   "lots": 3830
+  },
+  {
+   "rule_file": "pa_cumberland_upper_allen",
+   "municipality": "Upper Allen township",
+   "geoid": "4204178736",
+   "lots": 3767
+  }
+ ],
+ "counts": {
+  "lots": 21644,
+  "tracts": 34,
+  "errors": 0,
+  "tracts_in_progress_log": 34,
+  "allowed_today": 9701,
+  "allowed_local_reform": 9701,
+  "allowed_state_reform": 21644,
+  "detached_fits_today": 5442,
+  "detached_fits_local_reform": 5442,
+  "detached_fits_state_reform": 15875
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 97880747,
+  "largest_detail_bytes": 1357118,
+  "largest_detail_file": "42041011307.p4.json.gz",
+  "geometry_files_bytes": 10102923,
+  "largest_geometry_bytes": 800268,
+  "largest_geometry_file": "42041011602.geom.json.gz",
+  "split_tracts": [
+   "42041010400",
+   "42041010500",
+   "42041010900",
+   "42041011002",
+   "42041011101",
+   "42041011102",
+   "42041011301",
+   "42041011303",
+   "42041011304",
+   "42041011305",
+   "42041011306",
+   "42041011307",
+   "42041011602",
+   "42041011606",
+   "42041011607",
+   "42041011608",
+   "42041012000",
+   "42041012100",
+   "42041012300",
+   "42041012400"
+  ]
+ },
+ "tracts": {
+  "42041010201": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010201.json.gz"
+   ],
+   "lots": 2,
+   "errors": 0,
+   "built_at": "2026-11-29T20:28:50"
+  },
+  "42041010203": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010203.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:28:50"
+  },
+  "42041010204": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010204.json.gz"
+   ],
+   "lots": 8,
+   "errors": 0,
+   "built_at": "2026-11-29T20:28:50"
+  },
+  "42041010400": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010400.json.gz",
+    "42041010400.geom.json.gz",
+    "42041010400.p2.json.gz",
+    "42041010400.p3.json.gz",
+    "42041010400.p4.json.gz",
+    "42041010400.p5.json.gz",
+    "42041010400.p6.json.gz",
+    "42041010400.p7.json.gz",
+    "42041010400.p8.json.gz",
+    "42041010400.p9.json.gz"
+   ],
+   "lots": 1398,
+   "errors": 0,
+   "built_at": "2026-11-29T20:29:42"
+  },
+  "42041010500": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010500.json.gz",
+    "42041010500.geom.json.gz",
+    "42041010500.p2.json.gz",
+    "42041010500.p3.json.gz",
+    "42041010500.p4.json.gz",
+    "42041010500.p5.json.gz",
+    "42041010500.p6.json.gz",
+    "42041010500.p7.json.gz",
+    "42041010500.p8.json.gz"
+   ],
+   "lots": 1226,
+   "errors": 0,
+   "built_at": "2026-11-29T20:29:33"
+  },
+  "42041010600": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010600.json.gz"
+   ],
+   "lots": 46,
+   "errors": 0,
+   "built_at": "2026-11-29T20:28:50"
+  },
+  "42041010700": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010700.json.gz"
+   ],
+   "lots": 3,
+   "errors": 0,
+   "built_at": "2026-11-29T20:28:50"
+  },
+  "42041010800": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010800.json.gz"
+   ],
+   "lots": 24,
+   "errors": 0,
+   "built_at": "2026-11-29T20:28:50"
+  },
+  "42041010900": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041010900.json.gz",
+    "42041010900.geom.json.gz",
+    "42041010900.p2.json.gz",
+    "42041010900.p3.json.gz",
+    "42041010900.p4.json.gz"
+   ],
+   "lots": 1522,
+   "errors": 0,
+   "built_at": "2026-11-29T20:29:42"
+  },
+  "42041011002": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011002.json.gz",
+    "42041011002.geom.json.gz",
+    "42041011002.p2.json.gz"
+   ],
+   "lots": 553,
+   "errors": 0,
+   "built_at": "2026-11-29T20:29:43"
+  },
+  "42041011101": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011101.json.gz",
+    "42041011101.geom.json.gz",
+    "42041011101.p2.json.gz",
+    "42041011101.p3.json.gz"
+   ],
+   "lots": 1080,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:16"
+  },
+  "42041011102": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011102.json.gz",
+    "42041011102.geom.json.gz",
+    "42041011102.p2.json.gz"
+   ],
+   "lots": 639,
+   "errors": 0,
+   "built_at": "2026-11-29T20:29:52"
+  },
+  "42041011200": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011200.json.gz"
+   ],
+   "lots": 9,
+   "errors": 0,
+   "built_at": "2026-11-29T20:29:43"
+  },
+  "42041011301": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011301.json.gz",
+    "42041011301.geom.json.gz",
+    "42041011301.p2.json.gz",
+    "42041011301.p3.json.gz",
+    "42041011301.p4.json.gz"
+   ],
+   "lots": 1188,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:22"
+  },
+  "42041011303": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011303.json.gz",
+    "42041011303.geom.json.gz",
+    "42041011303.p2.json.gz",
+    "42041011303.p3.json.gz",
+    "42041011303.p4.json.gz",
+    "42041011303.p5.json.gz"
+   ],
+   "lots": 1541,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:38"
+  },
+  "42041011304": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011304.json.gz",
+    "42041011304.geom.json.gz",
+    "42041011304.p2.json.gz",
+    "42041011304.p3.json.gz"
+   ],
+   "lots": 877,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:28"
+  },
+  "42041011305": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011305.json.gz",
+    "42041011305.geom.json.gz",
+    "42041011305.p2.json.gz",
+    "42041011305.p3.json.gz",
+    "42041011305.p4.json.gz"
+   ],
+   "lots": 1045,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:47"
+  },
+  "42041011306": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011306.json.gz",
+    "42041011306.geom.json.gz",
+    "42041011306.p2.json.gz"
+   ],
+   "lots": 521,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:43"
+  },
+  "42041011307": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011307.json.gz",
+    "42041011307.geom.json.gz",
+    "42041011307.p2.json.gz",
+    "42041011307.p3.json.gz",
+    "42041011307.p4.json.gz"
+   ],
+   "lots": 1402,
+   "errors": 0,
+   "built_at": "2026-11-29T20:31:21"
+  },
+  "42041011400": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011400.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:43"
+  },
+  "42041011500": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011500.json.gz"
+   ],
+   "lots": 3,
+   "errors": 0,
+   "built_at": "2026-11-29T20:30:43"
+  },
+  "42041011602": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011602.json.gz",
+    "42041011602.geom.json.gz",
+    "42041011602.p2.json.gz",
+    "42041011602.p3.json.gz",
+    "42041011602.p4.json.gz"
+   ],
+   "lots": 1282,
+   "errors": 0,
+   "built_at": "2026-11-29T20:31:48"
+  },
+  "42041011606": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011606.json.gz",
+    "42041011606.geom.json.gz",
+    "42041011606.p2.json.gz",
+    "42041011606.p3.json.gz"
+   ],
+   "lots": 1101,
+   "errors": 0,
+   "built_at": "2026-11-29T20:31:52"
+  },
+  "42041011607": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011607.json.gz",
+    "42041011607.geom.json.gz",
+    "42041011607.p2.json.gz",
+    "42041011607.p3.json.gz"
+   ],
+   "lots": 833,
+   "errors": 0,
+   "built_at": "2026-11-29T20:31:59"
+  },
+  "42041011608": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011608.json.gz",
+    "42041011608.geom.json.gz",
+    "42041011608.p2.json.gz"
+   ],
+   "lots": 536,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:06"
+  },
+  "42041011700": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011700.json.gz"
+   ],
+   "lots": 6,
+   "errors": 0,
+   "built_at": "2026-11-29T20:31:53"
+  },
+  "42041011805": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041011805.json.gz"
+   ],
+   "lots": 16,
+   "errors": 0,
+   "built_at": "2026-11-29T20:31:53"
+  },
+  "42041012000": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041012000.json.gz",
+    "42041012000.geom.json.gz",
+    "42041012000.p2.json.gz",
+    "42041012000.p3.json.gz",
+    "42041012000.p4.json.gz"
+   ],
+   "lots": 1540,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:14"
+  },
+  "42041012100": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041012100.json.gz",
+    "42041012100.geom.json.gz",
+    "42041012100.p2.json.gz"
+   ],
+   "lots": 653,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:06"
+  },
+  "42041012200": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041012200.json.gz"
+   ],
+   "lots": 230,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:08"
+  },
+  "42041012300": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041012300.json.gz",
+    "42041012300.geom.json.gz"
+   ],
+   "lots": 404,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:10"
+  },
+  "42041012400": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041012400.json.gz",
+    "42041012400.geom.json.gz",
+    "42041012400.p2.json.gz",
+    "42041012400.p3.json.gz",
+    "42041012400.p4.json.gz",
+    "42041012400.p5.json.gz"
+   ],
+   "lots": 1947,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:32"
+  },
+  "42041012501": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041012501.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:10"
+  },
+  "42041981606": {
+   "data_version": "cumberland_county-20261129-df6bd106ec",
+   "files": [
+    "42041981606.json.gz"
+   ],
+   "lots": 6,
+   "errors": 0,
+   "built_at": "2026-11-29T20:32:11"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_17County_D24",
+  "title": "USGS 3DEP 1 m DEM, project PA_17County_D24",
+  "flown_from": "2024-04-14",
+  "flown_to": "2025-04-02",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "a331f37f7e",
+  "tracts_done": 34,
+  "backup_before_terrain": "lots-cumberland_county-pre-terrain-cumberland_county-20261129-e28f34f96b"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
+ }
+}
