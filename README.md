@@ -10,18 +10,19 @@ survey lines. Check every answer with the city before you build.
 
 | Place | Data version | Built | Lots | Tracts | Inputs (date) | Rules checked on | Size |
 |---|---|---|---|---|---|---|---|
-| Allentown | `allentown-20261116-b1e77f74ac` | 2026-11-16 | 29,158 | 31 | lots 2026-11-12, buildings 2026-11-12, streets 2026-11-13 | 2026-11-10, 2026-11-11 | 118 MB |
-| Centre_County | `centre_county-20261116-3f43ace3b4` | 2026-11-16 | 3,484 | 3 | lots 2026-11-13, buildings 2026-11-13, streets 2026-11-13 | 2026-11-10, 2026-11-13 | 30 MB |
-| Chester_County | `chester_county-20261116-aa5d870e34` | 2026-11-16 | 14,847 | 15 | lots 2026-11-14, buildings 2026-11-14, streets 2026-11-14 | 2026-11-10, 2026-11-13 | 104 MB |
-| Montgomery_County | `montgomery_county-20261118-e05e33d1ea` | 2026-11-18 | 26,119 | 28 | lots 2026-11-14, buildings 2026-11-14, streets 2026-11-14 | 2026-11-10, 2026-11-11, 2026-11-13 | 108 MB |
-| Philadelphia | `philadelphia-20261114-2a67293eaa` | 2026-11-14 | 459,998 | 385 | lots 2026-11-11, buildings 2026-11-11, streets 2026-11-11 | 2026-11-10 | 448 MB |
-| Pittsburgh | `pittsburgh-20261118-c11c62f00e` | 2026-11-18 | 92,081 | 128 | lots 2026-11-11, buildings 2026-11-11, streets 2026-11-11 | 2026-11-10 | 188 MB |
+| Philadelphia | `philadelphia-20261126-331f84072a` | 2026-11-26 | 459,998 | 385 | lots 2026-11-11, buildings 2026-11-11, streets 2026-11-11 | 2026-11-10, 2026-11-26 | 391 MB |
+| Pittsburgh | `pittsburgh-20261126-d747c67f1d` | 2026-11-26 | 92,081 | 128 | lots 2026-11-26, buildings 2026-11-26, streets 2026-11-26 | 2026-11-10, 2026-11-26 | 128 MB |
+| Allentown | `allentown-20261127-9be163090f` | 2026-11-27 | 29,158 | 31 | lots 2026-11-27, buildings 2026-11-27, streets 2026-11-27 | 2026-11-10, 2026-11-11, 2026-11-26 | 46 MB |
+| Erie_County | `erie_county-20261128-89125fe9da` | 2026-11-28 | 26,150 | 31 | lots 2026-11-28, buildings 2026-11-28, streets 2026-11-28 | 2026-11-10, 2026-11-26, 2026-11-28 | 36 MB |
+| Centre_County | `centre_county-20261129-062d90167b` | 2026-11-29 | 15,998 | 21 | lots 2026-11-29, buildings 2026-11-29, streets 2026-11-29 | 2026-11-10, 2026-11-13, 2026-11-26, 2026-11-28, 2026-11-29 | 40 MB |
+| Dauphin_County | `dauphin_county-20261129-a32fb9dc77` | 2026-11-29 | 43,086 | 40 | lots 2026-11-29, buildings 2026-11-29, streets 2026-11-29 | 2026-11-10, 2026-11-11, 2026-11-13, 2026-11-26, 2026-11-28 | 90 MB |
+| Cumberland_County | `cumberland_county-20261129-df6bd106ec` | 2026-11-29 | 21,644 | 34 | lots 2026-11-29, buildings 2026-11-29, streets 2026-11-29 | 2026-11-10, 2026-11-14, 2026-11-18, 2026-11-26, 2026-11-28, 2026-11-29 | 72 MB |
 
 ```
 lots/<place>/manifest.json            data version, build date, counts
 lots/<place>/stats.json               city-wide shares per scenario
-lots/<place>/lot_tract.json           lot id to census tract
-lots/<place>/detail/<GEOID>.json.gz   lot records of one census tract (gzip JSON)
+lots/<place>/lot_tract.json.gz        lot id to census tract (gzip JSON)
+lots/<place>/detail/<GEOID>.json.gz   lot records of one census tract (gzip JSON, packed: see below)
 lots/<place>/detail/<GEOID>.geom.json.gz   geometry of a large tract, split out
 lots/<place>/tiles/parcels.pmtiles    parcel outlines, read by byte range
 lots/<place>/tiles/lots.pmtiles       the same outlines with each lot's answer per scenario and unit type
@@ -32,6 +33,10 @@ lots/<place>/addresses/shards/<key>.json.gz   house number, lot id, tract and to
 ```
 
 The `.json.gz` files are served as plain gzip bytes. The app decompresses them in the browser.
+
+The tract files are packed (`"pack": "pack1"`): a scenario, or a part of one, that is the same as an earlier
+scenario is stored as `{"$same": "<scenario>"}`, and the long `quality` values are stored once per file in `shared`
+and referred to as `{"$ref": i}`. `tools/pack_lots.py` in the app repository packs and unpacks them.
 
 Each record holds the lot outline, the address, buildings, land cover, zoning, the rules per scenario, the fit
 result and a few public facts about the house (year built, living area, stories, ZIP code). No owner names. No
@@ -50,16 +55,34 @@ mailing addresses. No assessed values and no sale dates or prices: those stay ou
   Allentown zoning per parcel, zoning overlays, historic districts, building outlines, street centerlines with
   cartway widths, the A, B and C street designation of the zoning map). Microsoft Global ML Building Footprints for
   outlines the city layer misses. USGS 3DEP 1 m DEM.
-- Chester County (West Chester, Phoenixville, West Vincent, Malvern, East Brandywine): Chester County GIS layers on
+- Chester County (14 towns: West Chester, Phoenixville, West Vincent, Malvern, East Brandywine, North Coventry, East
+  Coventry, Honey Brook, Schuylkill, West Caln, West Goshen, East Goshen, Westtown, East Nottingham): Chester County GIS layers on
   ArcGIS Online (parcels with the land use code, the compiled municipal zoning, road centerlines, municipal
   boundaries). DVRPC 2015 building footprints with estimated heights. Microsoft Global ML Building Footprints for
   outlines the 2015 set misses. Census 2020 ZIP Code Tabulation Areas.
-- Centre County (College Township): Centre County GIS OpenData service (parcels with living area, address points,
+- Centre County (College Township, State College): Centre County GIS OpenData service (parcels with living area, address points,
   the unofficial combined zoning layer, buildings with heights, road centerlines). Microsoft Global ML Building
   Footprints for outlines the county layer misses.
-- Montgomery County (Narberth, Lower Merion, Upper Dublin): Montgomery County GIS (parcels, the Board of Assessment
-  land table for land use, living units and property ZIP, the aggregated municipal zoning, street centerlines).
-  Microsoft Global ML Building Footprints. Census 2020 ZIP Code Tabulation Areas.
+- Montgomery County (24 towns): Montgomery County GIS (parcels, the Board of Assessment land table for land use,
+  living units and property ZIP, the aggregated municipal zoning, street centerlines). Microsoft Global ML Building
+  Footprints with DVRPC 2015 heights. Census 2020 ZIP Code Tabulation Areas.
+- Dauphin County (Harrisburg, Lower Paxton, Swatara): Dauphin County open data (parcels, buildings, streets), City of
+  Harrisburg zoning and historic districts, Lower Paxton and Swatara zoning layers. Microsoft footprints.
+- Erie County (Erie city): Erie County GIS (parcels, address points, road centerlines), City of Erie zoning (2023).
+  Microsoft footprints, OpenStreetMap alleys.
+- Lancaster County (11 towns): Lancaster County GIS (parcels, compiled zoning and overlays, buildings, road
+  centerlines), City of Lancaster historic districts. Microsoft footprints.
+- Cumberland County (Upper Allen, Lower Allen, Camp Hill): Cumberland County GIS (parcels, zoning per town, road
+  centerlines). Microsoft footprints.
+- Northampton County (Bethlehem's Northampton part, Easton, Bethlehem Township, Lower Saucon, Wilson): county parcels
+  with the assessment table via City of Bethlehem GIS, Bethlehem and Easton zoning, LVPC regional zoning. Microsoft
+  footprints, OpenStreetMap alleys.
+- Bucks County (8 towns): Bucks County GIS (parcels, the Planning Commission's compiled zoning, address points, road
+  centerlines). Microsoft footprints with DVRPC 2015 heights, OpenStreetMap alleys.
+- York County (7 towns): York County Planning Commission open data (parcels, zoning, buildings, road centerlines).
+  Microsoft footprints, OpenStreetMap alleys.
+- Delaware County (19 towns): Delaware County GIS (parcels, compiled zoning, road centerlines, ZIP areas), DVRPC
+  Land Use 2023. Microsoft footprints with DVRPC 2015 heights, OpenStreetMap alleys. No assessor data.
 - Ground heights (all places): USGS 3DEP 1 m DEM, public domain. Used for the slope numbers and the terrain tiles.
 - All places: US Census TIGER 2020 tracts. HUD Small Area Fair Market Rents. FEMA National Flood Hazard Layer.
 - Rules: city zoning codes and state bills, each cited with its link and the date it was checked.
@@ -75,7 +98,14 @@ These notes repeat what the providers state. They are not legal advice.
   County, DVRPC and Centre County layers state no licence. Montgomery County says its zoning layer is "a free and open
   resource".
   Republishing these derived files may need the provider's permission. Ask the provider.
-- Microsoft building footprints and OpenStreetMap are under the ODbL. The Pittsburgh, Allentown, Chester County and
+- Dauphin County data is under the Dauphin County General Public License: use and derived works are allowed if they
+  carry the same terms, and discrepancies found must be reported to the county within 10 days.
+- Bucks County data: not for commercial use or resale. Cumberland County data: any resale is prohibited.
+- Lancaster County GIS states no licence and calls its data "educational/demonstration purposes only". York County
+  Planning Commission data is for reference only, not a survey. Erie, Delaware and Northampton (via City of Bethlehem)
+  layers state no licence.
+- Microsoft building footprints and OpenStreetMap are under the ODbL. The outlines of every place except Philadelphia
+  use Microsoft footprints in whole or in part. The Pittsburgh, Allentown, Chester County and
   Centre County building outlines mix county, city or regional and Microsoft outlines, the Montgomery County outlines
   are Microsoft's, and the Philadelphia alleys use OpenStreetMap. Data derived from them is shared under the ODbL:
   © Microsoft, © OpenStreetMap contributors.
