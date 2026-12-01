@@ -5,7 +5,8 @@
   "allowed_today": "an ADU of some type has a legal path today (by right, administrator or special exception)",
   "paths": "per scenario: share with a legal path (by right, administrator or special exception) by ADU type, by right only, through the historic path, and where a detached unit fits",
   "fit_N": "a detached unit of N sq ft fits the yard and today's size cap",
-  "median_largest_sqft": "median largest detached footprint where one fits",
+  "median_largest_sqft": "median largest detached footprint where one fits, each lot held to 2,000 sq ft (lots.largest_report_ceiling_sqft): with no size cap binding the unit the largest is the whole open yard",
+  "largest_over_ceiling": "a detached unit fits today and the largest is over 2,000 sq ft (no size cap holds it, so the yard is the limit)",
   "garage_candidate": "an accessory building of the garage size is on the lot",
   "two_units": "two detached units fit today",
   "top_limiting": "what stops the detached unit growing or fitting today"
@@ -19,22 +20,23 @@
   "fit_800": 0.0,
   "fit_1000": 0.0,
   "median_largest_sqft": 0.0,
-  "garage_candidate": 0.015,
+  "largest_over_ceiling": 0.0,
+  "garage_candidate": 0.017,
   "two_units": 0.0,
-  "fit_600_state_reform": 0.076,
+  "fit_600_state_reform": 0.077,
   "top_limiting": {
    "not_allowed": 0.988,
    "type_not_allowed": 0.012
   },
   "edge_confidence": {
-   "high": 0.917,
+   "high": 0.916,
    "low": 0.073,
-   "medium": 0.009
+   "medium": 0.011
   },
   "steep_slope": 0.041,
   "landslide": 0.0,
   "steep_or_landslide": 0.041,
-  "alley_rear": 0.1,
+  "alley_rear": 0.102,
   "paths": {
    "today": {
     "allowed": 0.012,
@@ -96,7 +98,7 @@
     "fits": 0.26,
     "fits_spot_steep": 0.007,
     "fits_spot_moderate": 0.013,
-    "fits_gentle": 0.25,
+    "fits_gentle": 0.251,
     "steep_among_fits": 0.026
    }
   }
@@ -110,22 +112,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.005,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.007,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.016,
+   "fit_600_state_reform": 0.017,
    "top_limiting": {
     "not_allowed": 0.993,
     "type_not_allowed": 0.007
    },
    "edge_confidence": {
-    "high": 0.935,
+    "high": 0.934,
     "low": 0.056,
-    "medium": 0.009
+    "medium": 0.01
    },
    "steep_slope": 0.017,
    "landslide": 0.0,
    "steep_or_landslide": 0.017,
-   "alley_rear": 0.11,
+   "alley_rear": 0.113,
    "paths": {
     "today": {
      "allowed": 0.007,
@@ -158,7 +161,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.007,
-     "detached_fits": 0.155
+     "detached_fits": 0.16
     }
    },
    "terrain": {
@@ -184,10 +187,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.155,
+     "fits": 0.16,
      "fits_spot_steep": 0.003,
      "fits_spot_moderate": 0.006,
-     "fits_gentle": 0.15,
+     "fits_gentle": 0.154,
      "steep_among_fits": 0.019
     }
    }
@@ -200,22 +203,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.039,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.042,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.18,
+   "fit_600_state_reform": 0.182,
    "top_limiting": {
     "not_allowed": 0.97,
     "type_not_allowed": 0.03
    },
    "edge_confidence": {
-    "high": 0.912,
-    "low": 0.08,
-    "medium": 0.007
+    "high": 0.911,
+    "low": 0.081,
+    "medium": 0.008
    },
    "steep_slope": 0.107,
    "landslide": 0.0,
    "steep_or_landslide": 0.107,
-   "alley_rear": 0.094,
+   "alley_rear": 0.096,
    "paths": {
     "today": {
      "allowed": 0.03,
@@ -248,16 +252,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.003,
-     "detached_fits": 0.545
+     "detached_fits": 0.528
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.015,
+    "steep_site": 0.014,
     "slope_class": {
-     "ordinary": 0.932,
-     "moderate": 0.054,
-     "steep": 0.015
+     "ordinary": 0.931,
+     "moderate": 0.055,
+     "steep": 0.014
     },
     "today": {
      "fits": 0.0,
@@ -274,10 +278,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.545,
-     "fits_spot_steep": 0.017,
-     "fits_spot_moderate": 0.032,
-     "fits_gentle": 0.518,
+     "fits": 0.528,
+     "fits_spot_steep": 0.016,
+     "fits_spot_moderate": 0.03,
+     "fits_gentle": 0.503,
      "steep_among_fits": 0.031
     }
    }
@@ -290,7 +294,8 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.081,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.084,
    "two_units": 0.0,
    "fit_600_state_reform": 0.536,
    "top_limiting": {
@@ -298,9 +303,9 @@
     "type_not_allowed": 0.023
    },
    "edge_confidence": {
-    "high": 0.824,
+    "high": 0.823,
     "low": 0.159,
-    "medium": 0.017
+    "medium": 0.018
    },
    "steep_slope": 0.182,
    "landslide": 0.0,
@@ -338,15 +343,15 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.007,
-     "detached_fits": 0.77
+     "detached_fits": 0.764
     }
    },
    "terrain": {
     "with_terrain": 1.0,
     "steep_site": 0.019,
     "slope_class": {
-     "ordinary": 0.936,
-     "moderate": 0.045,
+     "ordinary": 0.937,
+     "moderate": 0.044,
      "steep": 0.019
     },
     "today": {
@@ -364,11 +369,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.77,
+     "fits": 0.764,
      "fits_spot_steep": 0.027,
      "fits_spot_moderate": 0.052,
-     "fits_gentle": 0.761,
-     "steep_among_fits": 0.035
+     "fits_gentle": 0.755,
+     "steep_among_fits": 0.036
     }
    }
   },
@@ -380,22 +385,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.013,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.018,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.087,
+   "fit_600_state_reform": 0.088,
    "top_limiting": {
     "not_allowed": 0.987,
     "type_not_allowed": 0.013
    },
    "edge_confidence": {
-    "high": 0.84,
-    "low": 0.147,
-    "medium": 0.013
+    "high": 0.836,
+    "low": 0.148,
+    "medium": 0.016
    },
    "steep_slope": 0.031,
    "landslide": 0.0,
    "steep_or_landslide": 0.031,
-   "alley_rear": 0.075,
+   "alley_rear": 0.082,
    "paths": {
     "today": {
      "allowed": 0.013,
@@ -428,7 +434,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.013,
-     "detached_fits": 0.307
+     "detached_fits": 0.305
     }
    },
    "terrain": {
@@ -454,10 +460,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.307,
+     "fits": 0.305,
      "fits_spot_steep": 0.009,
      "fits_spot_moderate": 0.016,
-     "fits_gentle": 0.294,
+     "fits_gentle": 0.293,
      "steep_among_fits": 0.028
     }
    }
@@ -472,22 +478,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.007,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.009,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.018,
+   "fit_600_state_reform": 0.019,
    "top_limiting": {
     "not_allowed": 0.987,
     "type_not_allowed": 0.013
    },
    "edge_confidence": {
-    "high": 0.936,
+    "high": 0.935,
     "low": 0.058,
-    "medium": 0.006
+    "medium": 0.007
    },
    "steep_slope": 0.023,
    "landslide": 0.0,
    "steep_or_landslide": 0.023,
-   "alley_rear": 0.122,
+   "alley_rear": 0.124,
    "paths": {
     "today": {
      "allowed": 0.013,
@@ -520,7 +527,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.006,
-     "detached_fits": 0.157
+     "detached_fits": 0.162
     }
    },
    "terrain": {
@@ -546,10 +553,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.157,
+     "fits": 0.162,
      "fits_spot_steep": 0.003,
      "fits_spot_moderate": 0.006,
-     "fits_gentle": 0.151,
+     "fits_gentle": 0.156,
      "steep_among_fits": 0.02
     }
    }
@@ -562,22 +569,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.004,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.007,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.021,
+   "fit_600_state_reform": 0.022,
    "top_limiting": {
     "not_allowed": 0.982,
     "type_not_allowed": 0.018
    },
    "edge_confidence": {
     "high": 0.926,
-    "low": 0.064,
-    "medium": 0.01
+    "low": 0.062,
+    "medium": 0.012
    },
    "steep_slope": 0.003,
    "landslide": 0.0,
    "steep_or_landslide": 0.003,
-   "alley_rear": 0.062,
+   "alley_rear": 0.069,
    "paths": {
     "today": {
      "allowed": 0.018,
@@ -610,14 +618,14 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.018,
-     "detached_fits": 0.156
+     "detached_fits": 0.163
     }
    },
    "terrain": {
     "with_terrain": 1.0,
     "steep_site": 0.003,
     "slope_class": {
-     "ordinary": 0.979,
+     "ordinary": 0.98,
      "moderate": 0.017,
      "steep": 0.003
     },
@@ -636,10 +644,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.156,
+     "fits": 0.163,
      "fits_spot_steep": 0.002,
      "fits_spot_moderate": 0.005,
-     "fits_gentle": 0.151,
+     "fits_gentle": 0.159,
      "steep_among_fits": 0.011
     }
    }
@@ -652,9 +660,10 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.05,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.054,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.204,
+   "fit_600_state_reform": 0.202,
    "top_limiting": {
     "not_allowed": 0.997,
     "type_not_allowed": 0.003
@@ -700,16 +709,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.003,
-     "detached_fits": 0.569
+     "detached_fits": 0.542
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.012,
+    "steep_site": 0.011,
     "slope_class": {
      "ordinary": 0.937,
-     "moderate": 0.05,
-     "steep": 0.012
+     "moderate": 0.052,
+     "steep": 0.011
     },
     "today": {
      "fits": 0.0,
@@ -726,10 +735,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.569,
+     "fits": 0.542,
      "fits_spot_steep": 0.014,
-     "fits_spot_moderate": 0.028,
-     "fits_gentle": 0.544,
+     "fits_spot_moderate": 0.026,
+     "fits_gentle": 0.52,
      "steep_among_fits": 0.025
     }
    }
@@ -742,7 +751,8 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.063,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.064,
    "two_units": 0.0,
    "fit_600_state_reform": 0.434,
    "top_limiting": {
@@ -750,9 +760,9 @@
     "type_not_allowed": 0.003
    },
    "edge_confidence": {
-    "high": 0.847,
-    "low": 0.135,
-    "medium": 0.018
+    "high": 0.846,
+    "low": 0.134,
+    "medium": 0.02
    },
    "steep_slope": 0.207,
    "landslide": 0.0,
@@ -790,7 +800,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.003,
-     "detached_fits": 0.724
+     "detached_fits": 0.719
     }
    },
    "terrain": {
@@ -816,11 +826,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.724,
+     "fits": 0.719,
      "fits_spot_steep": 0.031,
      "fits_spot_moderate": 0.061,
-     "fits_gentle": 0.716,
-     "steep_among_fits": 0.043
+     "fits_gentle": 0.711,
+     "steep_among_fits": 0.044
     }
    }
   },
@@ -832,16 +842,17 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.003,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.123,
+   "fit_600_state_reform": 0.125,
    "top_limiting": {
     "not_allowed": 1.0
    },
    "edge_confidence": {
-    "high": 0.801,
-    "low": 0.169,
-    "medium": 0.03
+    "high": 0.798,
+    "low": 0.171,
+    "medium": 0.031
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
@@ -879,7 +890,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.556
+     "detached_fits": 0.548
     }
    },
    "terrain": {
@@ -905,11 +916,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.556,
+     "fits": 0.548,
      "fits_spot_steep": 0.019,
-     "fits_spot_moderate": 0.041,
-     "fits_gentle": 0.531,
-     "steep_among_fits": 0.034
+     "fits_spot_moderate": 0.04,
+     "fits_gentle": 0.523,
+     "steep_among_fits": 0.035
     }
    }
   },
@@ -921,7 +932,8 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.05,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.052,
    "two_units": 0.0,
    "fit_600_state_reform": 0.397,
    "top_limiting": {
@@ -929,14 +941,14 @@
     "type_not_allowed": 0.003
    },
    "edge_confidence": {
-    "high": 0.866,
-    "low": 0.118,
-    "medium": 0.016
+    "high": 0.863,
+    "low": 0.12,
+    "medium": 0.018
    },
    "steep_slope": 0.141,
    "landslide": 0.0,
    "steep_or_landslide": 0.141,
-   "alley_rear": 0.05,
+   "alley_rear": 0.051,
    "paths": {
     "today": {
      "allowed": 0.003,
@@ -969,7 +981,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.003,
-     "detached_fits": 0.69
+     "detached_fits": 0.675
     }
    },
    "terrain": {
@@ -995,11 +1007,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.69,
-     "fits_spot_steep": 0.028,
-     "fits_spot_moderate": 0.055,
-     "fits_gentle": 0.661,
-     "steep_among_fits": 0.04
+     "fits": 0.675,
+     "fits_spot_steep": 0.027,
+     "fits_spot_moderate": 0.053,
+     "fits_gentle": 0.648,
+     "steep_among_fits": 0.039
     }
    }
   },
@@ -1011,22 +1023,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.008,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.015,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.037,
+   "fit_600_state_reform": 0.055,
    "top_limiting": {
     "not_allowed": 0.995,
     "type_not_allowed": 0.005
    },
    "edge_confidence": {
-    "high": 0.805,
-    "low": 0.17,
-    "medium": 0.025
+    "high": 0.803,
+    "low": 0.166,
+    "medium": 0.031
    },
    "steep_slope": 0.004,
    "landslide": 0.0,
    "steep_or_landslide": 0.004,
-   "alley_rear": 0.014,
+   "alley_rear": 0.02,
    "paths": {
     "today": {
      "allowed": 0.005,
@@ -1059,16 +1072,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.005,
-     "detached_fits": 0.141
+     "detached_fits": 0.195
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.009,
+    "steep_site": 0.008,
     "slope_class": {
-     "ordinary": 0.968,
-     "moderate": 0.022,
-     "steep": 0.009
+     "ordinary": 0.972,
+     "moderate": 0.02,
+     "steep": 0.008
     },
     "today": {
      "fits": 0.0,
@@ -1085,11 +1098,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.141,
-     "fits_spot_steep": 0.001,
-     "fits_spot_moderate": 0.003,
-     "fits_gentle": 0.139,
-     "steep_among_fits": 0.01
+     "fits": 0.195,
+     "fits_spot_steep": 0.002,
+     "fits_spot_moderate": 0.005,
+     "fits_gentle": 0.191,
+     "steep_among_fits": 0.012
     }
    }
   },
@@ -1101,17 +1114,18 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.01,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.013,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.194,
+   "fit_600_state_reform": 0.189,
    "top_limiting": {
     "not_allowed": 0.985,
     "type_not_allowed": 0.015
    },
    "edge_confidence": {
-    "high": 0.842,
-    "low": 0.124,
-    "medium": 0.034
+    "high": 0.836,
+    "low": 0.126,
+    "medium": 0.037
    },
    "steep_slope": 0.078,
    "landslide": 0.0,
@@ -1149,16 +1163,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.015,
-     "detached_fits": 0.61
+     "detached_fits": 0.543
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.024,
+    "steep_site": 0.025,
     "slope_class": {
-     "ordinary": 0.929,
-     "moderate": 0.046,
-     "steep": 0.024
+     "ordinary": 0.927,
+     "moderate": 0.048,
+     "steep": 0.025
     },
     "today": {
      "fits": 0.0,
@@ -1175,11 +1189,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.61,
+     "fits": 0.543,
      "fits_spot_steep": 0.031,
-     "fits_spot_moderate": 0.045,
-     "fits_gentle": 0.569,
-     "steep_among_fits": 0.051
+     "fits_spot_moderate": 0.041,
+     "fits_gentle": 0.505,
+     "steep_among_fits": 0.057
     }
    }
   },
@@ -1191,17 +1205,18 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.075,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.076,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.905,
+   "fit_600_state_reform": 0.904,
    "top_limiting": {
     "not_allowed": 0.983,
     "type_not_allowed": 0.017
    },
    "edge_confidence": {
-    "high": 0.76,
-    "low": 0.213,
-    "medium": 0.026
+    "high": 0.758,
+    "low": 0.214,
+    "medium": 0.028
    },
    "steep_slope": 0.457,
    "landslide": 0.0,
@@ -1239,16 +1254,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.018,
-     "detached_fits": 0.967
+     "detached_fits": 0.965
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.047,
+    "steep_site": 0.049,
     "slope_class": {
-     "ordinary": 0.849,
-     "moderate": 0.104,
-     "steep": 0.047
+     "ordinary": 0.85,
+     "moderate": 0.101,
+     "steep": 0.049
     },
     "today": {
      "fits": 0.0,
@@ -1265,11 +1280,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.967,
-     "fits_spot_steep": 0.069,
-     "fits_spot_moderate": 0.11,
-     "fits_gentle": 0.959,
-     "steep_among_fits": 0.071
+     "fits": 0.965,
+     "fits_spot_steep": 0.07,
+     "fits_spot_moderate": 0.108,
+     "fits_gentle": 0.957,
+     "steep_among_fits": 0.072
     }
    }
   },
@@ -1281,22 +1296,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.013,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.021,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.041,
+   "fit_600_state_reform": 0.043,
    "top_limiting": {
     "not_allowed": 0.963,
     "type_not_allowed": 0.037
    },
    "edge_confidence": {
-    "high": 0.72,
-    "low": 0.266,
-    "medium": 0.014
+    "high": 0.704,
+    "low": 0.269,
+    "medium": 0.027
    },
    "steep_slope": 0.038,
    "landslide": 0.0,
    "steep_or_landslide": 0.038,
-   "alley_rear": 0.018,
+   "alley_rear": 0.023,
    "paths": {
     "today": {
      "allowed": 0.037,
@@ -1329,16 +1345,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.015,
-     "detached_fits": 0.141
+     "detached_fits": 0.146
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.005,
+    "steep_site": 0.004,
     "slope_class": {
-     "ordinary": 0.971,
-     "moderate": 0.024,
-     "steep": 0.005
+     "ordinary": 0.973,
+     "moderate": 0.023,
+     "steep": 0.004
     },
     "today": {
      "fits": 0.0,
@@ -1355,11 +1371,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.141,
+     "fits": 0.146,
      "fits_spot_steep": 0.001,
      "fits_spot_moderate": 0.006,
-     "fits_gentle": 0.136,
-     "steep_among_fits": 0.01
+     "fits_gentle": 0.142,
+     "steep_among_fits": 0.005
     }
    }
   },
@@ -1371,6 +1387,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.0,
    "two_units": 0.0,
    "fit_600_state_reform": 0.002,
@@ -1378,14 +1395,14 @@
     "not_allowed": 1.0
    },
    "edge_confidence": {
-    "high": 0.951,
-    "low": 0.048,
+    "high": 0.952,
+    "low": 0.047,
     "medium": 0.001
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.0,
+   "alley_rear": 0.001,
    "paths": {
     "today": {
      "allowed": 0.0,
@@ -1458,6 +1475,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.026,
    "two_units": 0.0,
    "fit_600_state_reform": 0.546,
@@ -1467,7 +1485,7 @@
    "edge_confidence": {
     "high": 0.791,
     "low": 0.158,
-    "medium": 0.051
+    "medium": 0.052
    },
    "steep_slope": 0.016,
    "landslide": 0.0,
@@ -1505,16 +1523,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.68
+     "detached_fits": 0.677
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.005,
+    "steep_site": 0.006,
     "slope_class": {
      "ordinary": 0.974,
-     "moderate": 0.021,
-     "steep": 0.005
+     "moderate": 0.02,
+     "steep": 0.006
     },
     "today": {
      "fits": 0.0,
@@ -1531,10 +1549,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.68,
+     "fits": 0.677,
      "fits_spot_steep": 0.002,
      "fits_spot_moderate": 0.029,
-     "fits_gentle": 0.68,
+     "fits_gentle": 0.677,
      "steep_among_fits": 0.002
     }
    }
@@ -1547,17 +1565,18 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.067,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.07,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.45,
+   "fit_600_state_reform": 0.453,
    "top_limiting": {
     "not_allowed": 0.975,
     "type_not_allowed": 0.025
    },
    "edge_confidence": {
-    "high": 0.785,
-    "low": 0.172,
-    "medium": 0.043
+    "high": 0.783,
+    "low": 0.171,
+    "medium": 0.046
    },
    "steep_slope": 0.417,
    "landslide": 0.0,
@@ -1595,16 +1614,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.025,
-     "detached_fits": 0.703
+     "detached_fits": 0.689
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.027,
+    "steep_site": 0.028,
     "slope_class": {
-     "ordinary": 0.908,
-     "moderate": 0.065,
-     "steep": 0.027
+     "ordinary": 0.909,
+     "moderate": 0.063,
+     "steep": 0.028
     },
     "today": {
      "fits": 0.0,
@@ -1621,11 +1640,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.703,
-     "fits_spot_steep": 0.042,
-     "fits_spot_moderate": 0.076,
-     "fits_gentle": 0.693,
-     "steep_among_fits": 0.059
+     "fits": 0.689,
+     "fits_spot_steep": 0.044,
+     "fits_spot_moderate": 0.074,
+     "fits_gentle": 0.68,
+     "steep_among_fits": 0.064
     }
    }
   },
@@ -1637,22 +1656,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.001,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.008,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.01,
+   "fit_600_state_reform": 0.026,
    "top_limiting": {
     "not_allowed": 0.918,
     "type_not_allowed": 0.082
    },
    "edge_confidence": {
-    "high": 0.796,
-    "low": 0.115,
-    "medium": 0.089
+    "high": 0.786,
+    "low": 0.108,
+    "medium": 0.106
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.057,
+   "alley_rear": 0.054,
    "paths": {
     "today": {
      "allowed": 0.082,
@@ -1685,16 +1705,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.082,
-     "detached_fits": 0.061
+     "detached_fits": 0.11
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.004,
+    "steep_site": 0.006,
     "slope_class": {
-     "ordinary": 0.962,
-     "moderate": 0.034,
-     "steep": 0.004
+     "ordinary": 0.954,
+     "moderate": 0.04,
+     "steep": 0.006
     },
     "today": {
      "fits": 0.0,
@@ -1711,10 +1731,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.061,
+     "fits": 0.11,
      "fits_spot_steep": 0.0,
-     "fits_spot_moderate": 0.001,
-     "fits_gentle": 0.059,
+     "fits_spot_moderate": 0.004,
+     "fits_gentle": 0.107,
      "steep_among_fits": 0.0
     }
    }
@@ -1727,15 +1747,16 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.034,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.037,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.095,
+   "fit_600_state_reform": 0.191,
    "top_limiting": {
     "not_allowed": 1.0
    },
    "edge_confidence": {
-    "high": 0.84,
-    "low": 0.083,
+    "high": 0.842,
+    "low": 0.082,
     "medium": 0.077
    },
    "steep_slope": 0.031,
@@ -1774,16 +1795,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.237
+     "detached_fits": 0.385
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.014,
+    "steep_site": 0.029,
     "slope_class": {
-     "ordinary": 0.968,
-     "moderate": 0.018,
-     "steep": 0.014
+     "ordinary": 0.935,
+     "moderate": 0.035,
+     "steep": 0.029
     },
     "today": {
      "fits": 0.0,
@@ -1800,11 +1821,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.237,
-     "fits_spot_steep": 0.0,
-     "fits_spot_moderate": 0.002,
-     "fits_gentle": 0.237,
-     "steep_among_fits": 0.0
+     "fits": 0.385,
+     "fits_spot_steep": 0.005,
+     "fits_spot_moderate": 0.005,
+     "fits_gentle": 0.38,
+     "steep_among_fits": 0.012
     }
    }
   },
@@ -1816,21 +1837,22 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.005,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.007,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.067,
+   "fit_600_state_reform": 0.154,
    "top_limiting": {
     "not_allowed": 1.0
    },
    "edge_confidence": {
-    "high": 0.892,
-    "low": 0.057,
+    "high": 0.89,
+    "low": 0.058,
     "medium": 0.051
    },
    "steep_slope": 0.023,
    "landslide": 0.0,
    "steep_or_landslide": 0.023,
-   "alley_rear": 0.076,
+   "alley_rear": 0.078,
    "paths": {
     "today": {
      "allowed": 0.0,
@@ -1863,16 +1885,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.279
+     "detached_fits": 0.443
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.018,
+    "steep_site": 0.032,
     "slope_class": {
-     "ordinary": 0.956,
-     "moderate": 0.027,
-     "steep": 0.018
+     "ordinary": 0.931,
+     "moderate": 0.037,
+     "steep": 0.032
     },
     "today": {
      "fits": 0.0,
@@ -1889,11 +1911,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.279,
-     "fits_spot_steep": 0.004,
-     "fits_spot_moderate": 0.002,
-     "fits_gentle": 0.269,
-     "steep_among_fits": 0.013
+     "fits": 0.443,
+     "fits_spot_steep": 0.005,
+     "fits_spot_moderate": 0.018,
+     "fits_gentle": 0.417,
+     "steep_among_fits": 0.012
     }
    }
   },
@@ -1905,6 +1927,7 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
+   "largest_over_ceiling": 0.0,
    "garage_candidate": 0.005,
    "two_units": 0.0,
    "fit_600_state_reform": 0.169,
@@ -1912,14 +1935,14 @@
     "not_allowed": 1.0
    },
    "edge_confidence": {
-    "high": 0.697,
-    "medium": 0.2,
-    "low": 0.103
+    "high": 0.69,
+    "medium": 0.205,
+    "low": 0.105
    },
    "steep_slope": 0.16,
    "landslide": 0.0,
    "steep_or_landslide": 0.16,
-   "alley_rear": 0.142,
+   "alley_rear": 0.146,
    "paths": {
     "today": {
      "allowed": 0.0,
@@ -1952,7 +1975,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.002,
-     "detached_fits": 0.404
+     "detached_fits": 0.407
     }
    },
    "terrain": {
@@ -1978,10 +2001,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.404,
+     "fits": 0.407,
      "fits_spot_steep": 0.025,
      "fits_spot_moderate": 0.014,
-     "fits_gentle": 0.389,
+     "fits_gentle": 0.393,
      "steep_among_fits": 0.062
     }
    }
@@ -1994,22 +2017,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.015,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.029,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.052,
+   "fit_600_state_reform": 0.069,
    "top_limiting": {
     "not_allowed": 0.981,
     "type_not_allowed": 0.019
    },
    "edge_confidence": {
     "high": 0.808,
-    "low": 0.14,
-    "medium": 0.052
+    "low": 0.125,
+    "medium": 0.067
    },
    "steep_slope": 0.013,
    "landslide": 0.0,
    "steep_or_landslide": 0.013,
-   "alley_rear": 0.065,
+   "alley_rear": 0.081,
    "paths": {
     "today": {
      "allowed": 0.019,
@@ -2042,16 +2066,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.019,
-     "detached_fits": 0.167
+     "detached_fits": 0.235
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.029,
+    "steep_site": 0.01,
     "slope_class": {
-     "ordinary": 0.923,
+     "ordinary": 0.942,
      "moderate": 0.048,
-     "steep": 0.029
+     "steep": 0.01
     },
     "today": {
      "fits": 0.0,
@@ -2068,11 +2092,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.167,
-     "fits_spot_steep": 0.004,
-     "fits_spot_moderate": 0.008,
-     "fits_gentle": 0.152,
-     "steep_among_fits": 0.025
+     "fits": 0.235,
+     "fits_spot_steep": 0.006,
+     "fits_spot_moderate": 0.013,
+     "fits_gentle": 0.217,
+     "steep_among_fits": 0.027
     }
    }
   }
@@ -2086,22 +2110,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.003,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.007,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.004,
+   "fit_600_state_reform": 0.006,
    "top_limiting": {
     "not_allowed": 0.958,
     "type_not_allowed": 0.042
    },
    "edge_confidence": {
-    "high": 0.909,
-    "low": 0.075,
-    "medium": 0.015
+    "high": 0.904,
+    "low": 0.077,
+    "medium": 0.019
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.014,
+   "alley_rear": 0.018,
    "paths": {
     "today": {
      "allowed": 0.042,
@@ -2134,7 +2159,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.038,
-     "detached_fits": 0.043
+     "detached_fits": 0.052
     }
    },
    "terrain": {
@@ -2160,11 +2185,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.043,
+     "fits": 0.052,
      "fits_spot_steep": 0.0,
-     "fits_spot_moderate": 0.0,
-     "fits_gentle": 0.042,
-     "steep_among_fits": 0.004
+     "fits_spot_moderate": 0.001,
+     "fits_gentle": 0.051,
+     "steep_among_fits": 0.003
     }
    }
   },
@@ -2176,16 +2201,17 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.028,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.029,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.272,
+   "fit_600_state_reform": 0.273,
    "top_limiting": {
     "not_allowed": 1.0
    },
    "edge_confidence": {
-    "high": 0.85,
-    "low": 0.128,
-    "medium": 0.022
+    "high": 0.847,
+    "low": 0.13,
+    "medium": 0.023
    },
    "steep_slope": 0.016,
    "landslide": 0.0,
@@ -2223,7 +2249,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.67
+     "detached_fits": 0.65
     }
    },
    "terrain": {
@@ -2231,7 +2257,7 @@
     "steep_site": 0.009,
     "slope_class": {
      "ordinary": 0.95,
-     "moderate": 0.041,
+     "moderate": 0.042,
      "steep": 0.009
     },
     "today": {
@@ -2249,10 +2275,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.67,
-     "fits_spot_steep": 0.017,
-     "fits_spot_moderate": 0.042,
-     "fits_gentle": 0.647,
+     "fits": 0.65,
+     "fits_spot_steep": 0.016,
+     "fits_spot_moderate": 0.041,
+     "fits_gentle": 0.629,
      "steep_among_fits": 0.025
     }
    }
@@ -2265,22 +2291,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.003,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.005,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.014,
+   "fit_600_state_reform": 0.016,
    "top_limiting": {
     "not_allowed": 0.988,
     "type_not_allowed": 0.012
    },
    "edge_confidence": {
-    "high": 0.932,
-    "low": 0.062,
-    "medium": 0.006
+    "high": 0.931,
+    "low": 0.061,
+    "medium": 0.007
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.05,
+   "alley_rear": 0.058,
    "paths": {
     "today": {
      "allowed": 0.012,
@@ -2313,7 +2340,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.006,
-     "detached_fits": 0.097
+     "detached_fits": 0.102
     }
    },
    "terrain": {
@@ -2339,10 +2366,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.097,
-     "fits_spot_steep": 0.001,
+     "fits": 0.102,
+     "fits_spot_steep": 0.0,
      "fits_spot_moderate": 0.002,
-     "fits_gentle": 0.095,
+     "fits_gentle": 0.1,
      "steep_among_fits": 0.005
     }
    }
@@ -2355,22 +2382,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.003,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.005,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.01,
+   "fit_600_state_reform": 0.012,
    "top_limiting": {
     "not_allowed": 0.983,
     "type_not_allowed": 0.017
    },
    "edge_confidence": {
-    "high": 0.945,
-    "low": 0.053,
+    "high": 0.946,
+    "low": 0.052,
     "medium": 0.002
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.04,
+   "alley_rear": 0.044,
    "paths": {
     "today": {
      "allowed": 0.017,
@@ -2403,15 +2431,15 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.005,
-     "detached_fits": 0.101
+     "detached_fits": 0.107
     }
    },
    "terrain": {
     "with_terrain": 1.0,
     "steep_site": 0.005,
     "slope_class": {
-     "ordinary": 0.977,
-     "moderate": 0.018,
+     "ordinary": 0.978,
+     "moderate": 0.017,
      "steep": 0.005
     },
     "today": {
@@ -2429,11 +2457,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.101,
+     "fits": 0.107,
      "fits_spot_steep": 0.002,
      "fits_spot_moderate": 0.003,
-     "fits_gentle": 0.096,
-     "steep_among_fits": 0.023
+     "fits_gentle": 0.102,
+     "steep_among_fits": 0.021
     }
    }
   },
@@ -2445,15 +2473,16 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.019,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.021,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.121,
+   "fit_600_state_reform": 0.122,
    "top_limiting": {
     "not_allowed": 0.999,
     "type_not_allowed": 0.001
    },
    "edge_confidence": {
-    "high": 0.91,
+    "high": 0.909,
     "low": 0.08,
     "medium": 0.011
    },
@@ -2493,7 +2522,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.001,
-     "detached_fits": 0.323
+     "detached_fits": 0.325
     }
    },
    "terrain": {
@@ -2519,11 +2548,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.323,
-     "fits_spot_steep": 0.031,
-     "fits_spot_moderate": 0.036,
-     "fits_gentle": 0.293,
-     "steep_among_fits": 0.096
+     "fits": 0.325,
+     "fits_spot_steep": 0.032,
+     "fits_spot_moderate": 0.037,
+     "fits_gentle": 0.295,
+     "steep_among_fits": 0.097
     }
    }
   },
@@ -2535,22 +2564,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.002,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.004,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.011,
+   "fit_600_state_reform": 0.014,
    "top_limiting": {
     "not_allowed": 0.983,
     "type_not_allowed": 0.017
    },
    "edge_confidence": {
-    "high": 0.929,
-    "low": 0.061,
-    "medium": 0.01
+    "high": 0.928,
+    "low": 0.06,
+    "medium": 0.012
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.01,
+   "alley_rear": 0.017,
    "paths": {
     "today": {
      "allowed": 0.017,
@@ -2583,14 +2613,14 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.017,
-     "detached_fits": 0.094
+     "detached_fits": 0.105
     }
    },
    "terrain": {
     "with_terrain": 1.0,
     "steep_site": 0.002,
     "slope_class": {
-     "ordinary": 0.99,
+     "ordinary": 0.991,
      "moderate": 0.008,
      "steep": 0.002
     },
@@ -2609,11 +2639,11 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.094,
+     "fits": 0.105,
      "fits_spot_steep": 0.0,
      "fits_spot_moderate": 0.001,
-     "fits_gentle": 0.092,
-     "steep_among_fits": 0.005
+     "fits_gentle": 0.104,
+     "steep_among_fits": 0.004
     }
    }
   },
@@ -2625,21 +2655,22 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.018,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.023,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.102,
+   "fit_600_state_reform": 0.104,
    "top_limiting": {
     "not_allowed": 1.0
    },
    "edge_confidence": {
     "high": 0.921,
     "low": 0.072,
-    "medium": 0.006
+    "medium": 0.007
    },
    "steep_slope": 0.003,
    "landslide": 0.0,
    "steep_or_landslide": 0.003,
-   "alley_rear": 0.161,
+   "alley_rear": 0.162,
    "paths": {
     "today": {
      "allowed": 0.0,
@@ -2672,16 +2703,16 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.418
+     "detached_fits": 0.412
     }
    },
    "terrain": {
     "with_terrain": 1.0,
-    "steep_site": 0.003,
+    "steep_site": 0.002,
     "slope_class": {
-     "ordinary": 0.975,
-     "moderate": 0.022,
-     "steep": 0.003
+     "ordinary": 0.977,
+     "moderate": 0.021,
+     "steep": 0.002
     },
     "today": {
      "fits": 0.0,
@@ -2698,10 +2729,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.418,
+     "fits": 0.412,
      "fits_spot_steep": 0.003,
-     "fits_spot_moderate": 0.013,
-     "fits_gentle": 0.409,
+     "fits_spot_moderate": 0.012,
+     "fits_gentle": 0.404,
      "steep_among_fits": 0.007
     }
    }
@@ -2714,22 +2745,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.014,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.018,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.02,
+   "fit_600_state_reform": 0.021,
    "top_limiting": {
     "not_allowed": 0.974,
     "type_not_allowed": 0.026
    },
    "edge_confidence": {
     "high": 0.939,
-    "low": 0.055,
-    "medium": 0.006
+    "low": 0.054,
+    "medium": 0.007
    },
    "steep_slope": 0.0,
    "landslide": 0.0,
    "steep_or_landslide": 0.0,
-   "alley_rear": 0.119,
+   "alley_rear": 0.12,
    "paths": {
     "today": {
      "allowed": 0.026,
@@ -2762,7 +2794,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.168
+     "detached_fits": 0.174
     }
    },
    "terrain": {
@@ -2788,10 +2820,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.168,
+     "fits": 0.174,
      "fits_spot_steep": 0.001,
      "fits_spot_moderate": 0.003,
-     "fits_gentle": 0.165,
+     "fits_gentle": 0.171,
      "steep_among_fits": 0.005
     }
    }
@@ -2804,7 +2836,8 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.026,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.028,
    "two_units": 0.0,
    "fit_600_state_reform": 0.113,
    "top_limiting": {
@@ -2812,14 +2845,14 @@
     "type_not_allowed": 0.007
    },
    "edge_confidence": {
-    "high": 0.917,
-    "low": 0.075,
-    "medium": 0.009
+    "high": 0.918,
+    "low": 0.073,
+    "medium": 0.01
    },
    "steep_slope": 0.146,
    "landslide": 0.0,
    "steep_or_landslide": 0.146,
-   "alley_rear": 0.12,
+   "alley_rear": 0.121,
    "paths": {
     "today": {
      "allowed": 0.007,
@@ -2852,7 +2885,7 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.007,
-     "detached_fits": 0.28
+     "detached_fits": 0.279
     }
    },
    "terrain": {
@@ -2878,10 +2911,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.28,
+     "fits": 0.279,
      "fits_spot_steep": 0.009,
      "fits_spot_moderate": 0.017,
-     "fits_gentle": 0.27,
+     "fits_gentle": 0.269,
      "steep_among_fits": 0.032
     }
    }
@@ -2894,22 +2927,23 @@
    "fit_800": 0.0,
    "fit_1000": 0.0,
    "median_largest_sqft": 0.0,
-   "garage_candidate": 0.028,
+   "largest_over_ceiling": 0.0,
+   "garage_candidate": 0.029,
    "two_units": 0.0,
-   "fit_600_state_reform": 0.077,
+   "fit_600_state_reform": 0.078,
    "top_limiting": {
     "not_allowed": 1.0,
     "type_not_allowed": 0.0
    },
    "edge_confidence": {
     "high": 0.922,
-    "low": 0.072,
-    "medium": 0.006
+    "low": 0.071,
+    "medium": 0.007
    },
    "steep_slope": 0.013,
    "landslide": 0.0,
    "steep_or_landslide": 0.013,
-   "alley_rear": 0.277,
+   "alley_rear": 0.278,
    "paths": {
     "today": {
      "allowed": 0.0,
@@ -2942,15 +2976,15 @@
      "garage_legal": 1.0,
      "garage_by_right": 1.0,
      "historic_path": 0.0,
-     "detached_fits": 0.361
+     "detached_fits": 0.354
     }
    },
    "terrain": {
     "with_terrain": 1.0,
     "steep_site": 0.006,
     "slope_class": {
-     "ordinary": 0.958,
-     "moderate": 0.036,
+     "ordinary": 0.956,
+     "moderate": 0.038,
      "steep": 0.006
     },
     "today": {
@@ -2968,10 +3002,10 @@
      "steep_among_fits": 0.0
     },
     "state_reform": {
-     "fits": 0.361,
+     "fits": 0.354,
      "fits_spot_steep": 0.003,
      "fits_spot_moderate": 0.01,
-     "fits_gentle": 0.351,
+     "fits_gentle": 0.344,
      "steep_among_fits": 0.009
     }
    }

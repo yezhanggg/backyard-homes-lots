@@ -2,9 +2,9 @@
  "place": "philadelphia",
  "county_fips": "42101",
  "crs_local": 2272,
- "data_version": "philadelphia-20261114-2a67293eaa",
+ "data_version": "philadelphia-20261126-331f84072a",
  "schema_version": "1.0",
- "built_at": "2026-11-14T10:11:58",
+ "built_at": "2026-11-26T18:17:51",
  "inputs": {
   "lots": {
    "file": "lots.parquet",
@@ -24,8 +24,16 @@
   "default": "2026-11-10",
   "hb2186": "2026-11-10",
   "philadelphia": "2026-11-10",
-  "sb1346": "2026-11-10"
+  "sb1346": "2026-11-26"
  },
+ "towns": [
+  {
+   "rule_file": "philadelphia",
+   "municipality": null,
+   "geoid": "4210160000",
+   "lots": 459998
+  }
+ ],
  "counts": {
   "lots": 459998,
   "tracts": 385,
@@ -36,7 +44,7 @@
   "allowed_state_reform": 459998,
   "detached_fits_today": 0,
   "detached_fits_local_reform": 0,
-  "detached_fits_state_reform": 119401
+  "detached_fits_state_reform": 119565
  },
  "files": {
   "detail": "detail/<GEOID>.json.gz",
@@ -46,11 +54,11 @@
   "app": "app/<GEOID>.json"
  },
  "sizes": {
-  "detail_total_bytes": 357632218,
-  "largest_detail_bytes": 1498307,
+  "detail_total_bytes": 358567552,
+  "largest_detail_bytes": 1498710,
   "largest_detail_file": "42101003701.json.gz",
-  "geometry_files_bytes": 27933321,
-  "largest_geometry_bytes": 1152258,
+  "geometry_files_bytes": 28682238,
+  "largest_geometry_bytes": 1145300,
   "largest_geometry_file": "42101034400.geom.json.gz",
   "split_tracts": [
    "42101003300",
@@ -73,6 +81,7 @@
    "42101026400",
    "42101026600",
    "42101026700",
+   "42101027402",
    "42101030000",
    "42101030200",
    "42101030502",
@@ -102,2985 +111,2987 @@
    "42101036202",
    "42101036203",
    "42101036303",
-   "42101036502"
+   "42101036502",
+   "42101037900"
   ]
  },
  "tracts": {
   "42101000101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000101.json.gz"
    ],
    "lots": 31,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000102.json.gz"
    ],
    "lots": 169,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000200.json.gz"
    ],
    "lots": 89,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000300.json.gz"
    ],
    "lots": 314,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000401": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000401.json.gz"
    ],
    "lots": 7,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000404": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000404.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000600.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:38"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000701.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:39"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000702.json.gz"
    ],
    "lots": 56,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:39"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000801": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000801.json.gz"
    ],
    "lots": 201,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:40"
+   "built_at": "2026-11-26T18:10:54"
   },
   "42101000803": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000803.json.gz"
    ],
    "lots": 211,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:40"
+   "built_at": "2026-11-26T18:10:54"
   },
   "42101000805": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000805.json.gz"
    ],
    "lots": 16,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:40"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000806": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000806.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:40"
+   "built_at": "2026-11-26T18:10:53"
   },
   "42101000901": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000901.json.gz"
    ],
    "lots": 61,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:40"
+   "built_at": "2026-11-26T18:10:54"
   },
   "42101000902": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101000902.json.gz"
    ],
    "lots": 189,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:41"
+   "built_at": "2026-11-26T18:10:54"
   },
   "42101001001": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001001.json.gz"
    ],
    "lots": 334,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:41"
+   "built_at": "2026-11-26T18:10:54"
   },
   "42101001002": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001002.json.gz"
    ],
    "lots": 701,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:42"
+   "built_at": "2026-11-26T18:10:55"
   },
   "42101001101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001101.json.gz"
    ],
    "lots": 532,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:42"
+   "built_at": "2026-11-26T18:10:55"
   },
   "42101001102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001102.json.gz"
    ],
    "lots": 449,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:43"
+   "built_at": "2026-11-26T18:10:55"
   },
   "42101001201": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001201.json.gz"
    ],
    "lots": 1147,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:45"
+   "built_at": "2026-11-26T18:10:56"
   },
   "42101001203": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001203.json.gz"
    ],
    "lots": 287,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:43"
+   "built_at": "2026-11-26T18:10:55"
   },
   "42101001204": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001204.json.gz"
    ],
    "lots": 578,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:44"
+   "built_at": "2026-11-26T18:10:56"
   },
   "42101001301": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001301.json.gz"
    ],
    "lots": 759,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:49"
+   "built_at": "2026-11-26T18:10:57"
   },
   "42101001302": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001302.json.gz"
    ],
    "lots": 1265,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:49"
+   "built_at": "2026-11-26T18:10:57"
   },
   "42101001400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001400.json.gz"
    ],
    "lots": 1433,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:52"
+   "built_at": "2026-11-26T18:10:58"
   },
   "42101001500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001500.json.gz"
    ],
    "lots": 776,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:50"
+   "built_at": "2026-11-26T18:10:58"
   },
   "42101001600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001600.json.gz"
    ],
    "lots": 610,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:52"
+   "built_at": "2026-11-26T18:10:58"
   },
   "42101001700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001700.json.gz"
    ],
    "lots": 846,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:53"
+   "built_at": "2026-11-26T18:10:59"
   },
   "42101001800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001800.json.gz"
    ],
    "lots": 1021,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:53"
+   "built_at": "2026-11-26T18:10:59"
   },
   "42101001900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101001900.json.gz"
    ],
    "lots": 1199,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:56"
+   "built_at": "2026-11-26T18:11:00"
   },
   "42101002000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002000.json.gz"
    ],
    "lots": 1089,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:56"
+   "built_at": "2026-11-26T18:11:00"
   },
   "42101002100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002100.json.gz"
    ],
    "lots": 1109,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:58"
+   "built_at": "2026-11-26T18:11:01"
   },
   "42101002200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002200.json.gz"
    ],
    "lots": 872,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:58"
+   "built_at": "2026-11-26T18:11:01"
   },
   "42101002300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002300.json.gz"
    ],
    "lots": 983,
    "errors": 0,
-   "built_at": "2026-11-14T09:57:59"
+   "built_at": "2026-11-26T18:11:02"
   },
   "42101002400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002400.json.gz"
    ],
    "lots": 1806,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:02"
+   "built_at": "2026-11-26T18:11:03"
   },
   "42101002500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002500.json.gz"
    ],
    "lots": 1223,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:02"
+   "built_at": "2026-11-26T18:11:03"
   },
   "42101002701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002701.json.gz"
    ],
    "lots": 1391,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:04"
+   "built_at": "2026-11-26T18:11:03"
   },
   "42101002702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002702.json.gz"
    ],
    "lots": 1770,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:05"
+   "built_at": "2026-11-26T18:11:05"
   },
   "42101002801": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002801.json.gz"
    ],
    "lots": 1456,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:07"
+   "built_at": "2026-11-26T18:11:05"
   },
   "42101002802": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002802.json.gz"
    ],
    "lots": 2045,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:10"
+   "built_at": "2026-11-26T18:11:06"
   },
   "42101002900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101002900.json.gz"
    ],
    "lots": 1608,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:10"
+   "built_at": "2026-11-26T18:11:06"
   },
   "42101003001": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003001.json.gz"
    ],
    "lots": 1507,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:12"
+   "built_at": "2026-11-26T18:11:07"
   },
   "42101003002": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003002.json.gz"
    ],
    "lots": 1328,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:12"
+   "built_at": "2026-11-26T18:11:07"
   },
   "42101003100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003100.json.gz"
    ],
    "lots": 2367,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:17"
+   "built_at": "2026-11-26T18:11:09"
   },
   "42101003200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003200.json.gz"
    ],
    "lots": 2220,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:17"
+   "built_at": "2026-11-26T18:11:10"
   },
   "42101003300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003300.json.gz",
     "42101003300.geom.json.gz"
    ],
    "lots": 2574,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:27"
+   "built_at": "2026-11-26T18:11:14"
   },
   "42101003600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003600.json.gz"
    ],
    "lots": 1528,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:21"
+   "built_at": "2026-11-26T18:11:10"
   },
   "42101003701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003701.json.gz"
    ],
    "lots": 2489,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:26"
+   "built_at": "2026-11-26T18:11:13"
   },
   "42101003702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003702.json.gz"
    ],
    "lots": 1387,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:28"
+   "built_at": "2026-11-26T18:11:12"
   },
   "42101003800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003800.json.gz"
    ],
    "lots": 1550,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:30"
+   "built_at": "2026-11-26T18:11:13"
   },
   "42101003901": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003901.json.gz"
    ],
    "lots": 2170,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:32"
+   "built_at": "2026-11-26T18:11:15"
   },
   "42101003902": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101003902.json.gz"
    ],
    "lots": 2291,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:34"
+   "built_at": "2026-11-26T18:11:16"
   },
   "42101004001": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004001.json.gz"
    ],
    "lots": 1759,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:35"
+   "built_at": "2026-11-26T18:11:16"
   },
   "42101004002": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004002.json.gz"
    ],
    "lots": 2088,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:37"
+   "built_at": "2026-11-26T18:11:17"
   },
   "42101004101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004101.json.gz"
    ],
    "lots": 2125,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:39"
+   "built_at": "2026-11-26T18:11:18"
   },
   "42101004103": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004103.json.gz"
    ],
    "lots": 1267,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:39"
+   "built_at": "2026-11-26T18:11:18"
   },
   "42101004104": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004104.json.gz"
    ],
    "lots": 1455,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:41"
+   "built_at": "2026-11-26T18:11:19"
   },
   "42101004201": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004201.json.gz"
    ],
    "lots": 2179,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:43"
+   "built_at": "2026-11-26T18:11:20"
   },
   "42101004202": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101004202.json.gz"
    ],
    "lots": 1861,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:45"
+   "built_at": "2026-11-26T18:11:20"
   },
   "42101005400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101005400.json.gz"
    ],
    "lots": 275,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:44"
+   "built_at": "2026-11-26T18:11:19"
   },
   "42101005500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101005500.json.gz",
     "42101005500.geom.json.gz"
    ],
    "lots": 1911,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:53"
+   "built_at": "2026-11-26T18:11:26"
   },
   "42101005600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101005600.json.gz"
    ],
    "lots": 113,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:45"
+   "built_at": "2026-11-26T18:11:20"
   },
   "42101006000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006000.json.gz",
     "42101006000.geom.json.gz"
    ],
    "lots": 2218,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:54"
+   "built_at": "2026-11-26T18:11:28"
   },
   "42101006100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006100.json.gz"
    ],
    "lots": 1141,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:56"
+   "built_at": "2026-11-26T18:11:23"
   },
   "42101006200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006200.json.gz"
    ],
    "lots": 1492,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:58"
+   "built_at": "2026-11-26T18:11:24"
   },
   "42101006300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006300.json.gz"
    ],
    "lots": 1281,
    "errors": 0,
-   "built_at": "2026-11-14T09:58:59"
+   "built_at": "2026-11-26T18:11:26"
   },
   "42101006400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006400.json.gz"
    ],
    "lots": 1450,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:02"
+   "built_at": "2026-11-26T18:11:27"
   },
   "42101006500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006500.json.gz"
    ],
    "lots": 1727,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:03"
+   "built_at": "2026-11-26T18:11:30"
   },
   "42101006600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006600.json.gz"
    ],
    "lots": 1113,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:04"
+   "built_at": "2026-11-26T18:11:29"
   },
   "42101006700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101006700.json.gz",
     "42101006700.geom.json.gz"
    ],
    "lots": 2528,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:13"
+   "built_at": "2026-11-26T18:11:36"
   },
   "42101007000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007000.json.gz"
    ],
    "lots": 1607,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:07"
+   "built_at": "2026-11-26T18:11:31"
   },
   "42101007101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007101.json.gz"
    ],
    "lots": 873,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:08"
+   "built_at": "2026-11-26T18:11:31"
   },
   "42101007102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007102.json.gz"
    ],
    "lots": 1955,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:13"
+   "built_at": "2026-11-26T18:11:33"
   },
   "42101007200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007200.json.gz"
    ],
    "lots": 1800,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:16"
+   "built_at": "2026-11-26T18:11:34"
   },
   "42101007300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007300.json.gz"
    ],
    "lots": 1052,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:15"
+   "built_at": "2026-11-26T18:11:33"
   },
   "42101007400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007400.json.gz"
    ],
    "lots": 1559,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:18"
+   "built_at": "2026-11-26T18:11:36"
   },
   "42101007700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007700.json.gz"
    ],
    "lots": 292,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:17"
+   "built_at": "2026-11-26T18:11:34"
   },
   "42101007800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007800.json.gz"
    ],
    "lots": 779,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:19"
+   "built_at": "2026-11-26T18:11:35"
   },
   "42101007900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101007900.json.gz"
    ],
    "lots": 1018,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:20"
+   "built_at": "2026-11-26T18:11:37"
   },
   "42101008000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008000.json.gz"
    ],
    "lots": 1371,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:21"
+   "built_at": "2026-11-26T18:11:38"
   },
   "42101008101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008101.json.gz"
    ],
    "lots": 1066,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:22"
+   "built_at": "2026-11-26T18:11:37"
   },
   "42101008102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008102.json.gz"
    ],
    "lots": 1949,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:25"
+   "built_at": "2026-11-26T18:11:39"
   },
   "42101008200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008200.json.gz",
     "42101008200.geom.json.gz"
    ],
    "lots": 2608,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:32"
+   "built_at": "2026-11-26T18:11:46"
   },
   "42101008301": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008301.json.gz"
    ],
    "lots": 1400,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:28"
+   "built_at": "2026-11-26T18:11:40"
   },
   "42101008302": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008302.json.gz"
    ],
    "lots": 1677,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:31"
+   "built_at": "2026-11-26T18:11:41"
   },
   "42101008400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008400.json.gz"
    ],
    "lots": 1638,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:34"
+   "built_at": "2026-11-26T18:11:42"
   },
   "42101008500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008500.json.gz"
    ],
    "lots": 2115,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:36"
+   "built_at": "2026-11-26T18:11:44"
   },
   "42101008601": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008601.json.gz"
    ],
    "lots": 365,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:35"
+   "built_at": "2026-11-26T18:11:42"
   },
   "42101008602": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008602.json.gz"
    ],
    "lots": 510,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:36"
+   "built_at": "2026-11-26T18:11:43"
   },
   "42101008701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008701.json.gz"
    ],
    "lots": 479,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:37"
+   "built_at": "2026-11-26T18:11:43"
   },
   "42101008702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008702.json.gz"
    ],
    "lots": 233,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:37"
+   "built_at": "2026-11-26T18:11:43"
   },
   "42101008801": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008801.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:37"
+   "built_at": "2026-11-26T18:11:43"
   },
   "42101008802": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101008802.json.gz"
    ],
    "lots": 243,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:38"
+   "built_at": "2026-11-26T18:11:44"
   },
   "42101009000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009000.json.gz"
    ],
    "lots": 340,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:38"
+   "built_at": "2026-11-26T18:11:44"
   },
   "42101009100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009100.json.gz"
    ],
    "lots": 437,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:39"
+   "built_at": "2026-11-26T18:11:45"
   },
   "42101009200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009200.json.gz"
    ],
    "lots": 777,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:40"
+   "built_at": "2026-11-26T18:11:46"
   },
   "42101009300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009300.json.gz"
    ],
    "lots": 1610,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:41"
+   "built_at": "2026-11-26T18:11:47"
   },
   "42101009400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009400.json.gz"
    ],
    "lots": 1264,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:42"
+   "built_at": "2026-11-26T18:11:47"
   },
   "42101009500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009500.json.gz"
    ],
    "lots": 1383,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:44"
+   "built_at": "2026-11-26T18:11:48"
   },
   "42101009600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009600.json.gz"
    ],
    "lots": 1678,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:45"
+   "built_at": "2026-11-26T18:11:49"
   },
   "42101009801": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009801.json.gz"
    ],
    "lots": 711,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:45"
+   "built_at": "2026-11-26T18:11:48"
   },
   "42101009802": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101009802.json.gz"
    ],
    "lots": 2010,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:51"
+   "built_at": "2026-11-26T18:11:54"
   },
   "42101010000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010000.json.gz"
    ],
    "lots": 1414,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:49"
+   "built_at": "2026-11-26T18:11:52"
   },
   "42101010100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010100.json.gz"
    ],
    "lots": 2084,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:54"
+   "built_at": "2026-11-26T18:11:53"
   },
   "42101010200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010200.json.gz"
    ],
    "lots": 1053,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:53"
+   "built_at": "2026-11-26T18:11:51"
   },
   "42101010300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010300.json.gz"
    ],
    "lots": 935,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:55"
+   "built_at": "2026-11-26T18:11:53"
   },
   "42101010400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010400.json.gz"
    ],
    "lots": 1212,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:56"
+   "built_at": "2026-11-26T18:11:54"
   },
   "42101010500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010500.json.gz"
    ],
    "lots": 867,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:57"
+   "built_at": "2026-11-26T18:11:55"
   },
   "42101010600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010600.json.gz"
    ],
    "lots": 441,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:57"
+   "built_at": "2026-11-26T18:11:54"
   },
   "42101010700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010700.json.gz"
    ],
    "lots": 1059,
    "errors": 0,
-   "built_at": "2026-11-14T09:59:59"
+   "built_at": "2026-11-26T18:11:56"
   },
   "42101010800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010800.json.gz"
    ],
    "lots": 1310,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:00"
+   "built_at": "2026-11-26T18:11:57"
   },
   "42101010900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101010900.json.gz"
    ],
    "lots": 606,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:01"
+   "built_at": "2026-11-26T18:11:56"
   },
   "42101011000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011000.json.gz"
    ],
    "lots": 1017,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:02"
+   "built_at": "2026-11-26T18:11:57"
   },
   "42101011100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011100.json.gz"
    ],
    "lots": 1371,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:04"
+   "built_at": "2026-11-26T18:11:59"
   },
   "42101011200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011200.json.gz"
    ],
    "lots": 2231,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:06"
+   "built_at": "2026-11-26T18:12:00"
   },
   "42101011300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011300.json.gz"
    ],
    "lots": 1178,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:06"
+   "built_at": "2026-11-26T18:11:59"
   },
   "42101011400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011400.json.gz",
     "42101011400.geom.json.gz"
    ],
    "lots": 1988,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:15"
+   "built_at": "2026-11-26T18:12:06"
   },
   "42101011500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011500.json.gz"
    ],
    "lots": 1543,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:09"
+   "built_at": "2026-11-26T18:12:02"
   },
   "42101011700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011700.json.gz"
    ],
    "lots": 322,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:13"
+   "built_at": "2026-11-26T18:12:03"
   },
   "42101011800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011800.json.gz",
     "42101011800.geom.json.gz"
    ],
    "lots": 2119,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:23"
+   "built_at": "2026-11-26T18:12:09"
   },
   "42101011900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101011900.json.gz"
    ],
    "lots": 1627,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:19"
+   "built_at": "2026-11-26T18:12:06"
   },
   "42101012000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101012000.json.gz"
    ],
    "lots": 384,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:24"
+   "built_at": "2026-11-26T18:12:07"
   },
   "42101012100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101012100.json.gz"
    ],
    "lots": 547,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:26"
+   "built_at": "2026-11-26T18:12:09"
   },
   "42101012204": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101012204.json.gz"
    ],
    "lots": 716,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:28"
+   "built_at": "2026-11-26T18:12:10"
   },
   "42101012502": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101012502.json.gz"
    ],
    "lots": 98,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:26"
+   "built_at": "2026-11-26T18:12:07"
   },
   "42101013100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013100.json.gz"
    ],
    "lots": 163,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:27"
+   "built_at": "2026-11-26T18:12:08"
   },
   "42101013200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013200.json.gz"
    ],
    "lots": 352,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:27"
+   "built_at": "2026-11-26T18:12:09"
   },
   "42101013300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013300.json.gz"
    ],
    "lots": 478,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:28"
+   "built_at": "2026-11-26T18:12:10"
   },
   "42101013401": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013401.json.gz"
    ],
    "lots": 369,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:28"
+   "built_at": "2026-11-26T18:12:10"
   },
   "42101013402": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013402.json.gz"
    ],
    "lots": 483,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:29"
+   "built_at": "2026-11-26T18:12:10"
   },
   "42101013500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013500.json.gz"
    ],
    "lots": 1246,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:31"
+   "built_at": "2026-11-26T18:12:12"
   },
   "42101013601": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013601.json.gz"
    ],
    "lots": 894,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:31"
+   "built_at": "2026-11-26T18:12:11"
   },
   "42101013602": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013602.json.gz"
    ],
    "lots": 1413,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:33"
+   "built_at": "2026-11-26T18:12:12"
   },
   "42101013701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013701.json.gz"
    ],
    "lots": 438,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:32"
+   "built_at": "2026-11-26T18:12:11"
   },
   "42101013702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013702.json.gz"
    ],
    "lots": 1676,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:34"
+   "built_at": "2026-11-26T18:12:14"
   },
   "42101013800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013800.json.gz"
    ],
    "lots": 862,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:34"
+   "built_at": "2026-11-26T18:12:13"
   },
   "42101013900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101013900.json.gz"
    ],
    "lots": 381,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:35"
+   "built_at": "2026-11-26T18:12:13"
   },
   "42101014000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014000.json.gz"
    ],
    "lots": 711,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:36"
+   "built_at": "2026-11-26T18:12:14"
   },
   "42101014100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014100.json.gz"
    ],
    "lots": 297,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:36"
+   "built_at": "2026-11-26T18:12:13"
   },
   "42101014201": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014201.json.gz"
    ],
    "lots": 938,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:37"
+   "built_at": "2026-11-26T18:12:15"
   },
   "42101014202": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014202.json.gz"
    ],
    "lots": 326,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:37"
+   "built_at": "2026-11-26T18:12:14"
   },
   "42101014300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014300.json.gz"
    ],
    "lots": 701,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:38"
+   "built_at": "2026-11-26T18:12:15"
   },
   "42101014400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014400.json.gz"
    ],
    "lots": 1160,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:40"
+   "built_at": "2026-11-26T18:12:16"
   },
   "42101014500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014500.json.gz"
    ],
    "lots": 404,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:39"
+   "built_at": "2026-11-26T18:12:15"
   },
   "42101014600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014600.json.gz"
    ],
    "lots": 618,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:41"
+   "built_at": "2026-11-26T18:12:16"
   },
   "42101014700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014700.json.gz"
    ],
    "lots": 520,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:41"
+   "built_at": "2026-11-26T18:12:16"
   },
   "42101014800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014800.json.gz"
    ],
    "lots": 229,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:41"
+   "built_at": "2026-11-26T18:12:16"
   },
   "42101014900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101014900.json.gz"
    ],
    "lots": 1592,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:44"
+   "built_at": "2026-11-26T18:12:18"
   },
   "42101015101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015101.json.gz"
    ],
    "lots": 776,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:43"
+   "built_at": "2026-11-26T18:12:17"
   },
   "42101015102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015102.json.gz"
    ],
    "lots": 1377,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:45"
+   "built_at": "2026-11-26T18:12:18"
   },
   "42101015200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015200.json.gz"
    ],
    "lots": 1170,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:46"
+   "built_at": "2026-11-26T18:12:18"
   },
   "42101015300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015300.json.gz"
    ],
    "lots": 1217,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:47"
+   "built_at": "2026-11-26T18:12:19"
   },
   "42101015600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015600.json.gz"
    ],
    "lots": 548,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:47"
+   "built_at": "2026-11-26T18:12:19"
   },
   "42101015700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015700.json.gz"
    ],
    "lots": 1022,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:49"
+   "built_at": "2026-11-26T18:12:20"
   },
   "42101015800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101015800.json.gz",
     "42101015800.geom.json.gz"
    ],
    "lots": 2469,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:55"
+   "built_at": "2026-11-26T18:12:27"
   },
   "42101016001": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016001.json.gz"
    ],
    "lots": 1229,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:51"
+   "built_at": "2026-11-26T18:12:22"
   },
   "42101016002": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016002.json.gz"
    ],
    "lots": 1805,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:54"
+   "built_at": "2026-11-26T18:12:23"
   },
   "42101016100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016100.json.gz",
     "42101016100.geom.json.gz"
    ],
    "lots": 2215,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:02"
+   "built_at": "2026-11-26T18:12:27"
   },
   "42101016200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016200.json.gz"
    ],
    "lots": 605,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:57"
+   "built_at": "2026-11-26T18:12:23"
   },
   "42101016300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016300.json.gz"
    ],
    "lots": 938,
    "errors": 0,
-   "built_at": "2026-11-14T10:00:58"
+   "built_at": "2026-11-26T18:12:24"
   },
   "42101016400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016400.json.gz"
    ],
    "lots": 1296,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:00"
+   "built_at": "2026-11-26T18:12:25"
   },
   "42101016500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016500.json.gz"
    ],
    "lots": 828,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:02"
+   "built_at": "2026-11-26T18:12:26"
   },
   "42101016600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016600.json.gz"
    ],
    "lots": 439,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:03"
+   "built_at": "2026-11-26T18:12:26"
   },
   "42101016701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016701.json.gz"
    ],
    "lots": 1432,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:04"
+   "built_at": "2026-11-26T18:12:28"
   },
   "42101016702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016702.json.gz"
    ],
    "lots": 1224,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:05"
+   "built_at": "2026-11-26T18:12:28"
   },
   "42101016800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016800.json.gz"
    ],
    "lots": 1581,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:07"
+   "built_at": "2026-11-26T18:12:29"
   },
   "42101016901": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016901.json.gz"
    ],
    "lots": 1505,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:07"
+   "built_at": "2026-11-26T18:12:30"
   },
   "42101016902": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101016902.json.gz"
    ],
    "lots": 2352,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:10"
+   "built_at": "2026-11-26T18:12:32"
   },
   "42101017000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017000.json.gz"
    ],
    "lots": 630,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:09"
+   "built_at": "2026-11-26T18:12:29"
   },
   "42101017100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017100.json.gz"
    ],
    "lots": 1706,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:12"
+   "built_at": "2026-11-26T18:12:32"
   },
   "42101017201": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017201.json.gz"
    ],
    "lots": 1370,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:12"
+   "built_at": "2026-11-26T18:12:32"
   },
   "42101017202": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017202.json.gz"
    ],
    "lots": 1841,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:14"
+   "built_at": "2026-11-26T18:12:32"
   },
   "42101017300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017300.json.gz"
    ],
    "lots": 1103,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:14"
+   "built_at": "2026-11-26T18:12:33"
   },
   "42101017400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017400.json.gz"
    ],
    "lots": 839,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:16"
+   "built_at": "2026-11-26T18:12:33"
   },
   "42101017500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017500.json.gz"
    ],
    "lots": 2237,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:19"
+   "built_at": "2026-11-26T18:12:36"
   },
   "42101017601": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017601.json.gz"
    ],
    "lots": 1764,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:19"
+   "built_at": "2026-11-26T18:12:35"
   },
   "42101017602": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017602.json.gz"
    ],
    "lots": 1219,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:20"
+   "built_at": "2026-11-26T18:12:35"
   },
   "42101017701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017701.json.gz"
    ],
    "lots": 1190,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:21"
+   "built_at": "2026-11-26T18:12:35"
   },
   "42101017702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017702.json.gz"
    ],
    "lots": 1661,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:23"
+   "built_at": "2026-11-26T18:12:38"
   },
   "42101017800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017800.json.gz"
    ],
    "lots": 2005,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:24"
+   "built_at": "2026-11-26T18:12:39"
   },
   "42101017900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101017900.json.gz"
    ],
    "lots": 2305,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:28"
+   "built_at": "2026-11-26T18:12:39"
   },
   "42101018001": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101018001.json.gz"
    ],
    "lots": 1060,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:26"
+   "built_at": "2026-11-26T18:12:38"
   },
   "42101018002": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101018002.json.gz",
     "42101018002.geom.json.gz"
    ],
    "lots": 2328,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:35"
+   "built_at": "2026-11-26T18:12:45"
   },
   "42101018300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101018300.json.gz"
    ],
    "lots": 1681,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:32"
+   "built_at": "2026-11-26T18:12:41"
   },
   "42101018400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101018400.json.gz"
    ],
    "lots": 801,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:34"
+   "built_at": "2026-11-26T18:12:41"
   },
   "42101018801": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101018801.json.gz"
    ],
    "lots": 1314,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:36"
+   "built_at": "2026-11-26T18:12:41"
   },
   "42101018802": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101018802.json.gz"
    ],
    "lots": 1146,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:36"
+   "built_at": "2026-11-26T18:12:43"
   },
   "42101019000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019000.json.gz"
    ],
    "lots": 2145,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:41"
+   "built_at": "2026-11-26T18:12:46"
   },
   "42101019100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019100.json.gz",
     "42101019100.geom.json.gz"
    ],
    "lots": 2633,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:47"
+   "built_at": "2026-11-26T18:12:51"
   },
   "42101019200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019200.json.gz",
     "42101019200.geom.json.gz"
    ],
    "lots": 2524,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:50"
+   "built_at": "2026-11-26T18:12:51"
   },
   "42101019501": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019501.json.gz"
    ],
    "lots": 1466,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:50"
+   "built_at": "2026-11-26T18:12:47"
   },
   "42101019502": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019502.json.gz"
    ],
    "lots": 1163,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:52"
+   "built_at": "2026-11-26T18:12:48"
   },
   "42101019700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019700.json.gz"
    ],
    "lots": 2187,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:54"
+   "built_at": "2026-11-26T18:12:51"
   },
   "42101019800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019800.json.gz"
    ],
    "lots": 1942,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:56"
+   "built_at": "2026-11-26T18:12:51"
   },
   "42101019900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101019900.json.gz"
    ],
    "lots": 1467,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:58"
+   "built_at": "2026-11-26T18:12:54"
   },
   "42101020000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020000.json.gz"
    ],
    "lots": 412,
    "errors": 0,
-   "built_at": "2026-11-14T10:01:57"
+   "built_at": "2026-11-26T18:12:52"
   },
   "42101020101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020101.json.gz"
    ],
    "lots": 1112,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:00"
+   "built_at": "2026-11-26T18:12:54"
   },
   "42101020102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020102.json.gz"
    ],
    "lots": 1234,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:01"
+   "built_at": "2026-11-26T18:12:54"
   },
   "42101020200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020200.json.gz"
    ],
    "lots": 1642,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:03"
+   "built_at": "2026-11-26T18:12:55"
   },
   "42101020300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020300.json.gz"
    ],
    "lots": 959,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:03"
+   "built_at": "2026-11-26T18:12:56"
   },
   "42101020400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020400.json.gz"
    ],
    "lots": 1164,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:05"
+   "built_at": "2026-11-26T18:12:56"
   },
   "42101020500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020500.json.gz"
    ],
    "lots": 1060,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:05"
+   "built_at": "2026-11-26T18:12:56"
   },
   "42101020600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020600.json.gz"
    ],
    "lots": 275,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:08"
+   "built_at": "2026-11-26T18:12:58"
   },
   "42101020701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020701.json.gz"
    ],
    "lots": 1636,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:13"
+   "built_at": "2026-11-26T18:13:03"
   },
   "42101020702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020702.json.gz"
    ],
    "lots": 545,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:12"
+   "built_at": "2026-11-26T18:13:00"
   },
   "42101020800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020800.json.gz"
    ],
    "lots": 96,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:14"
+   "built_at": "2026-11-26T18:12:58"
   },
   "42101020900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101020900.json.gz"
    ],
    "lots": 1023,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:19"
+   "built_at": "2026-11-26T18:13:04"
   },
   "42101021000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021000.json.gz",
     "42101021000.geom.json.gz"
    ],
    "lots": 1999,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:27"
+   "built_at": "2026-11-26T18:13:11"
   },
   "42101021100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021100.json.gz"
    ],
    "lots": 952,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:25"
+   "built_at": "2026-11-26T18:13:06"
   },
   "42101021200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021200.json.gz"
    ],
    "lots": 814,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:31"
+   "built_at": "2026-11-26T18:13:09"
   },
   "42101021300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021300.json.gz"
    ],
    "lots": 1286,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:34"
+   "built_at": "2026-11-26T18:13:11"
   },
   "42101021400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021400.json.gz"
    ],
    "lots": 1530,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:38"
+   "built_at": "2026-11-26T18:13:13"
   },
   "42101021500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021500.json.gz",
     "42101021500.geom.json.gz"
    ],
    "lots": 1623,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:48"
+   "built_at": "2026-11-26T18:13:22"
   },
   "42101021600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021600.json.gz"
    ],
    "lots": 523,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:46"
+   "built_at": "2026-11-26T18:13:18"
   },
   "42101021700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021700.json.gz",
     "42101021700.geom.json.gz"
    ],
    "lots": 2170,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:18"
+   "built_at": "2026-11-26T18:13:41"
   },
   "42101021800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021800.json.gz"
    ],
    "lots": 604,
    "errors": 0,
-   "built_at": "2026-11-14T10:02:57"
+   "built_at": "2026-11-26T18:13:21"
   },
   "42101021900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101021900.json.gz"
    ],
    "lots": 433,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:03"
+   "built_at": "2026-11-26T18:13:24"
   },
   "42101022000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101022000.json.gz"
    ],
    "lots": 431,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:10"
+   "built_at": "2026-11-26T18:13:28"
   },
   "42101023100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101023100.json.gz"
    ],
    "lots": 439,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:17"
+   "built_at": "2026-11-26T18:13:28"
   },
   "42101023500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101023500.json.gz"
    ],
    "lots": 415,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:25"
+   "built_at": "2026-11-26T18:13:32"
   },
   "42101023600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101023600.json.gz"
    ],
    "lots": 711,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:27"
+   "built_at": "2026-11-26T18:13:37"
   },
   "42101023700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101023700.json.gz"
    ],
    "lots": 1000,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:34"
+   "built_at": "2026-11-26T18:13:37"
   },
   "42101023800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101023800.json.gz"
    ],
    "lots": 1013,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:33"
+   "built_at": "2026-11-26T18:13:38"
   },
   "42101023900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101023900.json.gz"
    ],
    "lots": 113,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:34"
+   "built_at": "2026-11-26T18:13:38"
   },
   "42101024000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024000.json.gz"
    ],
    "lots": 806,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:37"
+   "built_at": "2026-11-26T18:13:40"
   },
   "42101024100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024100.json.gz"
    ],
    "lots": 161,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:35"
+   "built_at": "2026-11-26T18:13:38"
   },
   "42101024200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024200.json.gz"
    ],
    "lots": 1183,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:38"
+   "built_at": "2026-11-26T18:13:41"
   },
   "42101024300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024300.json.gz"
    ],
    "lots": 1112,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:43"
+   "built_at": "2026-11-26T18:13:43"
   },
   "42101024400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024400.json.gz"
    ],
    "lots": 982,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:41"
+   "built_at": "2026-11-26T18:13:43"
   },
   "42101024500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024500.json.gz"
    ],
    "lots": 1234,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:46"
+   "built_at": "2026-11-26T18:13:45"
   },
   "42101024600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024600.json.gz"
    ],
    "lots": 681,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:46"
+   "built_at": "2026-11-26T18:13:45"
   },
   "42101024700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024700.json.gz"
    ],
    "lots": 1474,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:51"
+   "built_at": "2026-11-26T18:13:49"
   },
   "42101024800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024800.json.gz"
    ],
    "lots": 723,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:49"
+   "built_at": "2026-11-26T18:13:46"
   },
   "42101024900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101024900.json.gz"
    ],
    "lots": 1288,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:52"
+   "built_at": "2026-11-26T18:13:48"
   },
   "42101025200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025200.json.gz",
     "42101025200.geom.json.gz"
    ],
    "lots": 2171,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:03"
+   "built_at": "2026-11-26T18:13:57"
   },
   "42101025300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025300.json.gz"
    ],
    "lots": 1569,
    "errors": 0,
-   "built_at": "2026-11-14T10:03:57"
+   "built_at": "2026-11-26T18:13:51"
   },
   "42101025400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025400.json.gz"
    ],
    "lots": 1423,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:05"
+   "built_at": "2026-11-26T18:13:57"
   },
   "42101025500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025500.json.gz"
    ],
    "lots": 897,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:11"
+   "built_at": "2026-11-26T18:13:57"
   },
   "42101025600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025600.json.gz"
    ],
    "lots": 828,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:11"
+   "built_at": "2026-11-26T18:13:57"
   },
   "42101025700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025700.json.gz"
    ],
    "lots": 554,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:15"
+   "built_at": "2026-11-26T18:14:01"
   },
   "42101025800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025800.json.gz"
    ],
    "lots": 653,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:15"
+   "built_at": "2026-11-26T18:14:00"
   },
   "42101025900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101025900.json.gz"
    ],
    "lots": 1696,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:19"
+   "built_at": "2026-11-26T18:14:01"
   },
   "42101026000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026000.json.gz"
    ],
    "lots": 1119,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:19"
+   "built_at": "2026-11-26T18:14:01"
   },
   "42101026100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026100.json.gz"
    ],
    "lots": 1144,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:25"
+   "built_at": "2026-11-26T18:14:06"
   },
   "42101026200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026200.json.gz"
    ],
    "lots": 1651,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:26"
+   "built_at": "2026-11-26T18:14:07"
   },
   "42101026301": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026301.json.gz"
    ],
    "lots": 1526,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:29"
+   "built_at": "2026-11-26T18:14:04"
   },
   "42101026302": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026302.json.gz",
     "42101026302.geom.json.gz"
    ],
    "lots": 1910,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:35"
+   "built_at": "2026-11-26T18:14:10"
   },
   "42101026400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026400.json.gz",
     "42101026400.geom.json.gz"
    ],
    "lots": 2094,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:38"
+   "built_at": "2026-11-26T18:14:13"
   },
   "42101026500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026500.json.gz"
    ],
    "lots": 1686,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:40"
+   "built_at": "2026-11-26T18:14:10"
   },
   "42101026600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026600.json.gz",
     "42101026600.geom.json.gz"
    ],
    "lots": 2468,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:48"
+   "built_at": "2026-11-26T18:14:16"
   },
   "42101026700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026700.json.gz",
     "42101026700.geom.json.gz"
    ],
    "lots": 2402,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:48"
+   "built_at": "2026-11-26T18:14:18"
   },
   "42101026800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026800.json.gz"
    ],
    "lots": 834,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:52"
+   "built_at": "2026-11-26T18:14:14"
   },
   "42101026900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101026900.json.gz"
    ],
    "lots": 468,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:53"
+   "built_at": "2026-11-26T18:14:18"
   },
   "42101027000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027000.json.gz"
    ],
    "lots": 588,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:58"
+   "built_at": "2026-11-26T18:14:21"
   },
   "42101027100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027100.json.gz"
    ],
    "lots": 811,
    "errors": 0,
-   "built_at": "2026-11-14T10:04:55"
+   "built_at": "2026-11-26T18:14:18"
   },
   "42101027200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027200.json.gz"
    ],
    "lots": 1307,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:00"
+   "built_at": "2026-11-26T18:14:23"
   },
   "42101027300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027300.json.gz"
    ],
    "lots": 1796,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:02"
+   "built_at": "2026-11-26T18:14:22"
   },
   "42101027401": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027401.json.gz"
    ],
    "lots": 946,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:02"
+   "built_at": "2026-11-26T18:14:21"
   },
   "42101027402": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
-    "42101027402.json.gz"
+    "42101027402.json.gz",
+    "42101027402.geom.json.gz"
    ],
    "lots": 2077,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:06"
+   "built_at": "2026-11-26T18:14:27"
   },
   "42101027500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027500.json.gz"
    ],
    "lots": 1490,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:05"
+   "built_at": "2026-11-26T18:14:24"
   },
   "42101027600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027600.json.gz"
    ],
    "lots": 1068,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:09"
+   "built_at": "2026-11-26T18:14:25"
   },
   "42101027700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027700.json.gz"
    ],
    "lots": 1557,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:10"
+   "built_at": "2026-11-26T18:14:26"
   },
   "42101027800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027800.json.gz"
    ],
    "lots": 1368,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:12"
+   "built_at": "2026-11-26T18:14:28"
   },
   "42101027901": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027901.json.gz"
    ],
    "lots": 1418,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:13"
+   "built_at": "2026-11-26T18:14:29"
   },
   "42101027902": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101027902.json.gz"
    ],
    "lots": 768,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:15"
+   "built_at": "2026-11-26T18:14:28"
   },
   "42101028000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028000.json.gz"
    ],
    "lots": 1510,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:17"
+   "built_at": "2026-11-26T18:14:30"
   },
   "42101028100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028100.json.gz"
    ],
    "lots": 1186,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:18"
+   "built_at": "2026-11-26T18:14:31"
   },
   "42101028200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028200.json.gz"
    ],
    "lots": 1401,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:20"
+   "built_at": "2026-11-26T18:14:32"
   },
   "42101028300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028300.json.gz"
    ],
    "lots": 1725,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:21"
+   "built_at": "2026-11-26T18:14:32"
   },
   "42101028400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028400.json.gz"
    ],
    "lots": 1264,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:23"
+   "built_at": "2026-11-26T18:14:33"
   },
   "42101028500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028500.json.gz"
    ],
    "lots": 610,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:22"
+   "built_at": "2026-11-26T18:14:32"
   },
   "42101028600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028600.json.gz"
    ],
    "lots": 2060,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:27"
+   "built_at": "2026-11-26T18:14:36"
   },
   "42101028700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028700.json.gz"
    ],
    "lots": 700,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:24"
+   "built_at": "2026-11-26T18:14:33"
   },
   "42101028800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028800.json.gz"
    ],
    "lots": 1254,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:27"
+   "built_at": "2026-11-26T18:14:35"
   },
   "42101028901": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028901.json.gz"
    ],
    "lots": 1243,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:29"
+   "built_at": "2026-11-26T18:14:35"
   },
   "42101028902": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101028902.json.gz"
    ],
    "lots": 1717,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:31"
+   "built_at": "2026-11-26T18:14:37"
   },
   "42101029000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029000.json.gz"
    ],
    "lots": 1745,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:34"
+   "built_at": "2026-11-26T18:14:40"
   },
   "42101029100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029100.json.gz"
    ],
    "lots": 1166,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:33"
+   "built_at": "2026-11-26T18:14:38"
   },
   "42101029200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029200.json.gz"
    ],
    "lots": 1175,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:38"
+   "built_at": "2026-11-26T18:14:41"
   },
   "42101029300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029300.json.gz"
    ],
    "lots": 912,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:37"
+   "built_at": "2026-11-26T18:14:40"
   },
   "42101029400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029400.json.gz"
    ],
    "lots": 1001,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:41"
+   "built_at": "2026-11-26T18:14:41"
   },
   "42101029800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029800.json.gz"
    ],
    "lots": 1751,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:42"
+   "built_at": "2026-11-26T18:14:43"
   },
   "42101029900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101029900.json.gz"
    ],
    "lots": 1389,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:43"
+   "built_at": "2026-11-26T18:14:43"
   },
   "42101030000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030000.json.gz",
     "42101030000.geom.json.gz"
    ],
    "lots": 2196,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:51"
+   "built_at": "2026-11-26T18:14:49"
   },
   "42101030100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030100.json.gz"
    ],
    "lots": 1350,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:48"
+   "built_at": "2026-11-26T18:14:45"
   },
   "42101030200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030200.json.gz",
     "42101030200.geom.json.gz"
    ],
    "lots": 2104,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:57"
+   "built_at": "2026-11-26T18:14:52"
   },
   "42101030501": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030501.json.gz"
    ],
    "lots": 1622,
    "errors": 0,
-   "built_at": "2026-11-14T10:05:54"
+   "built_at": "2026-11-26T18:14:47"
   },
   "42101030502": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030502.json.gz",
     "42101030502.geom.json.gz"
    ],
    "lots": 1862,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:03"
+   "built_at": "2026-11-26T18:14:54"
   },
   "42101030600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030600.json.gz",
     "42101030600.geom.json.gz"
    ],
    "lots": 1872,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:08"
+   "built_at": "2026-11-26T18:14:57"
   },
   "42101030700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030700.json.gz"
    ],
    "lots": 649,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:07"
+   "built_at": "2026-11-26T18:14:52"
   },
   "42101030800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030800.json.gz",
     "42101030800.geom.json.gz"
    ],
    "lots": 1526,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:17"
+   "built_at": "2026-11-26T18:15:02"
   },
   "42101030900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101030900.json.gz"
    ],
    "lots": 1020,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:12"
+   "built_at": "2026-11-26T18:14:56"
   },
   "42101031000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031000.json.gz",
     "42101031000.geom.json.gz"
    ],
    "lots": 1965,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:23"
+   "built_at": "2026-11-26T18:15:04"
   },
   "42101031101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031101.json.gz"
    ],
    "lots": 1490,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:20"
+   "built_at": "2026-11-26T18:14:59"
   },
   "42101031102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031102.json.gz"
    ],
    "lots": 1435,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:23"
+   "built_at": "2026-11-26T18:15:00"
   },
   "42101031200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031200.json.gz"
    ],
    "lots": 1347,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:26"
+   "built_at": "2026-11-26T18:15:02"
   },
   "42101031300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031300.json.gz",
     "42101031300.geom.json.gz"
    ],
    "lots": 1938,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:31"
+   "built_at": "2026-11-26T18:15:07"
   },
   "42101031401": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031401.json.gz",
     "42101031401.geom.json.gz"
    ],
    "lots": 2015,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:34"
+   "built_at": "2026-11-26T18:15:09"
   },
   "42101031402": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031402.json.gz"
    ],
    "lots": 1842,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:36"
+   "built_at": "2026-11-26T18:15:06"
   },
   "42101031501": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031501.json.gz",
     "42101031501.geom.json.gz"
    ],
    "lots": 2105,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:42"
+   "built_at": "2026-11-26T18:15:13"
   },
   "42101031502": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031502.json.gz"
    ],
    "lots": 1303,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:39"
+   "built_at": "2026-11-26T18:15:10"
   },
   "42101031600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031600.json.gz",
     "42101031600.geom.json.gz"
    ],
    "lots": 2112,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:48"
+   "built_at": "2026-11-26T18:15:16"
   },
   "42101031700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031700.json.gz",
     "42101031700.geom.json.gz"
    ],
    "lots": 2132,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:51"
+   "built_at": "2026-11-26T18:15:17"
   },
   "42101031800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031800.json.gz"
    ],
    "lots": 1302,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:52"
+   "built_at": "2026-11-26T18:15:13"
   },
   "42101031900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101031900.json.gz"
    ],
    "lots": 1632,
    "errors": 0,
-   "built_at": "2026-11-14T10:06:56"
+   "built_at": "2026-11-26T18:15:17"
   },
   "42101032000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101032000.json.gz",
     "42101032000.geom.json.gz"
    ],
    "lots": 2385,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:00"
+   "built_at": "2026-11-26T18:15:22"
   },
   "42101032100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101032100.json.gz"
    ],
    "lots": 1227,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:00"
+   "built_at": "2026-11-26T18:15:19"
   },
   "42101032300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101032300.json.gz"
    ],
    "lots": 1329,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:03"
+   "built_at": "2026-11-26T18:15:20"
   },
   "42101032500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101032500.json.gz",
     "42101032500.geom.json.gz"
    ],
    "lots": 1823,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:09"
+   "built_at": "2026-11-26T18:15:26"
   },
   "42101032600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101032600.json.gz",
     "42101032600.geom.json.gz"
    ],
    "lots": 2323,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:13"
+   "built_at": "2026-11-26T18:15:28"
   },
   "42101032900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101032900.json.gz"
    ],
    "lots": 1199,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:13"
+   "built_at": "2026-11-26T18:15:24"
   },
   "42101033000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033000.json.gz",
     "42101033000.geom.json.gz"
    ],
    "lots": 2720,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:22"
+   "built_at": "2026-11-26T18:15:31"
   },
   "42101033101": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033101.json.gz"
    ],
    "lots": 1708,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:17"
+   "built_at": "2026-11-26T18:15:28"
   },
   "42101033102": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033102.json.gz"
    ],
    "lots": 1298,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:22"
+   "built_at": "2026-11-26T18:15:31"
   },
   "42101033200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033200.json.gz"
    ],
    "lots": 960,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:28"
+   "built_at": "2026-11-26T18:15:33"
   },
   "42101033300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033300.json.gz"
    ],
    "lots": 1129,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:29"
+   "built_at": "2026-11-26T18:15:36"
   },
   "42101033400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033400.json.gz"
    ],
    "lots": 1309,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:35"
+   "built_at": "2026-11-26T18:15:38"
   },
   "42101033500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033500.json.gz"
    ],
    "lots": 1154,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:35"
+   "built_at": "2026-11-26T18:15:37"
   },
   "42101033600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033600.json.gz",
     "42101033600.geom.json.gz"
    ],
    "lots": 1784,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:45"
+   "built_at": "2026-11-26T18:15:43"
   },
   "42101033701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033701.json.gz"
    ],
    "lots": 1204,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:41"
+   "built_at": "2026-11-26T18:15:41"
   },
   "42101033702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033702.json.gz",
     "42101033702.geom.json.gz"
    ],
    "lots": 1735,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:54"
+   "built_at": "2026-11-26T18:15:47"
   },
   "42101033800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033800.json.gz",
     "42101033800.geom.json.gz"
    ],
    "lots": 1699,
    "errors": 0,
-   "built_at": "2026-11-14T10:07:57"
+   "built_at": "2026-11-26T18:15:48"
   },
   "42101033900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101033900.json.gz"
    ],
    "lots": 951,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:01"
+   "built_at": "2026-11-26T18:15:48"
   },
   "42101034000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034000.json.gz"
    ],
    "lots": 1011,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:04"
+   "built_at": "2026-11-26T18:15:50"
   },
   "42101034100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034100.json.gz",
     "42101034100.geom.json.gz"
    ],
    "lots": 1608,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:13"
+   "built_at": "2026-11-26T18:15:58"
   },
   "42101034200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034200.json.gz"
    ],
    "lots": 873,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:13"
+   "built_at": "2026-11-26T18:15:56"
   },
   "42101034400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034400.json.gz",
     "42101034400.geom.json.gz",
@@ -3088,539 +3099,540 @@
    ],
    "lots": 2538,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:52"
+   "built_at": "2026-11-26T18:16:28"
   },
   "42101034501": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034501.json.gz"
    ],
    "lots": 336,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:16"
+   "built_at": "2026-11-26T18:15:52"
   },
   "42101034502": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034502.json.gz"
    ],
    "lots": 529,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:19"
+   "built_at": "2026-11-26T18:15:55"
   },
   "42101034600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034600.json.gz"
    ],
    "lots": 110,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:20"
+   "built_at": "2026-11-26T18:15:56"
   },
   "42101034701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034701.json.gz",
     "42101034701.geom.json.gz"
    ],
    "lots": 2021,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:36"
+   "built_at": "2026-11-26T18:16:09"
   },
   "42101034702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034702.json.gz"
    ],
    "lots": 1322,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:45"
+   "built_at": "2026-11-26T18:16:05"
   },
   "42101034801": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034801.json.gz"
    ],
    "lots": 771,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:50"
+   "built_at": "2026-11-26T18:16:03"
   },
   "42101034802": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034802.json.gz"
    ],
    "lots": 1450,
    "errors": 0,
-   "built_at": "2026-11-14T10:08:59"
+   "built_at": "2026-11-26T18:16:12"
   },
   "42101034803": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034803.json.gz",
     "42101034803.geom.json.gz"
    ],
    "lots": 1559,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:07"
+   "built_at": "2026-11-26T18:16:20"
   },
   "42101034900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101034900.json.gz"
    ],
    "lots": 1651,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:04"
+   "built_at": "2026-11-26T18:16:15"
   },
   "42101035100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035100.json.gz"
    ],
    "lots": 353,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:06"
+   "built_at": "2026-11-26T18:16:14"
   },
   "42101035200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035200.json.gz"
    ],
    "lots": 1546,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:13"
+   "built_at": "2026-11-26T18:16:21"
   },
   "42101035301": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035301.json.gz"
    ],
    "lots": 1689,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:16"
+   "built_at": "2026-11-26T18:16:24"
   },
   "42101035302": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035302.json.gz"
    ],
    "lots": 1396,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:20"
+   "built_at": "2026-11-26T18:16:27"
   },
   "42101035500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035500.json.gz",
     "42101035500.geom.json.gz"
    ],
    "lots": 2140,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:28"
+   "built_at": "2026-11-26T18:16:34"
   },
   "42101035601": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035601.json.gz",
     "42101035601.geom.json.gz"
    ],
    "lots": 1365,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:35"
+   "built_at": "2026-11-26T18:16:38"
   },
   "42101035602": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035602.json.gz"
    ],
    "lots": 1064,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:39"
+   "built_at": "2026-11-26T18:16:39"
   },
   "42101035701": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035701.json.gz"
    ],
    "lots": 923,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:40"
+   "built_at": "2026-11-26T18:16:33"
   },
   "42101035702": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035702.json.gz"
    ],
    "lots": 1090,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:47"
+   "built_at": "2026-11-26T18:16:41"
   },
   "42101035800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035800.json.gz",
     "42101035800.geom.json.gz"
    ],
    "lots": 1809,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:58"
+   "built_at": "2026-11-26T18:16:51"
   },
   "42101035900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101035900.json.gz",
     "42101035900.geom.json.gz"
    ],
    "lots": 1557,
    "errors": 0,
-   "built_at": "2026-11-14T10:09:59"
+   "built_at": "2026-11-26T18:16:50"
   },
   "42101036000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036000.json.gz"
    ],
    "lots": 769,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:02"
+   "built_at": "2026-11-26T18:16:43"
   },
   "42101036100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036100.json.gz"
    ],
    "lots": 1067,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:04"
+   "built_at": "2026-11-26T18:16:46"
   },
   "42101036201": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036201.json.gz"
    ],
    "lots": 1541,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:07"
+   "built_at": "2026-11-26T18:16:49"
   },
   "42101036202": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036202.json.gz",
     "42101036202.geom.json.gz"
    ],
    "lots": 1859,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:20"
+   "built_at": "2026-11-26T18:17:01"
   },
   "42101036203": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036203.json.gz",
     "42101036203.geom.json.gz"
    ],
    "lots": 1800,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:25"
+   "built_at": "2026-11-26T18:17:07"
   },
   "42101036301": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036301.json.gz"
    ],
    "lots": 1283,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:26"
+   "built_at": "2026-11-26T18:16:56"
   },
   "42101036302": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036302.json.gz"
    ],
    "lots": 971,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:28"
+   "built_at": "2026-11-26T18:16:55"
   },
   "42101036303": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036303.json.gz",
     "42101036303.geom.json.gz"
    ],
    "lots": 2342,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:39"
+   "built_at": "2026-11-26T18:17:08"
   },
   "42101036400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036400.json.gz"
    ],
    "lots": 314,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:29"
+   "built_at": "2026-11-26T18:16:57"
   },
   "42101036501": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036501.json.gz"
    ],
    "lots": 1107,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:43"
+   "built_at": "2026-11-26T18:17:11"
   },
   "42101036502": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036502.json.gz",
     "42101036502.geom.json.gz"
    ],
    "lots": 1435,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:54"
+   "built_at": "2026-11-26T18:17:16"
   },
   "42101036600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036600.json.gz"
    ],
    "lots": 188,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:44"
+   "built_at": "2026-11-26T18:17:07"
   },
   "42101036700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036700.json.gz"
    ],
    "lots": 990,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:46"
+   "built_at": "2026-11-26T18:17:09"
   },
   "42101036902": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101036902.json.gz"
    ],
    "lots": 2,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:46"
+   "built_at": "2026-11-26T18:17:08"
   },
   "42101037200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101037200.json.gz"
    ],
    "lots": 1792,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:49"
+   "built_at": "2026-11-26T18:17:12"
   },
   "42101037300": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101037300.json.gz"
    ],
    "lots": 1606,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:53"
+   "built_at": "2026-11-26T18:17:13"
   },
   "42101037500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101037500.json.gz"
    ],
    "lots": 798,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:01"
+   "built_at": "2026-11-26T18:17:19"
   },
   "42101037600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101037600.json.gz"
    ],
    "lots": 187,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:54"
+   "built_at": "2026-11-26T18:17:12"
   },
   "42101037700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101037700.json.gz"
    ],
    "lots": 717,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:56"
+   "built_at": "2026-11-26T18:17:14"
   },
   "42101037800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101037800.json.gz"
    ],
    "lots": 1060,
    "errors": 0,
-   "built_at": "2026-11-14T10:10:58"
+   "built_at": "2026-11-26T18:17:15"
   },
   "42101037900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
-    "42101037900.json.gz"
+    "42101037900.json.gz",
+    "42101037900.geom.json.gz"
    ],
    "lots": 2301,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:02"
+   "built_at": "2026-11-26T18:17:22"
   },
   "42101038000": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038000.json.gz"
    ],
    "lots": 804,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:03"
+   "built_at": "2026-11-26T18:17:18"
   },
   "42101038100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038100.json.gz"
    ],
    "lots": 296,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:03"
+   "built_at": "2026-11-26T18:17:17"
   },
   "42101038200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038200.json.gz"
    ],
    "lots": 998,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:06"
+   "built_at": "2026-11-26T18:17:20"
   },
   "42101038301": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038301.json.gz"
    ],
    "lots": 846,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:05"
+   "built_at": "2026-11-26T18:17:20"
   },
   "42101038400": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038400.json.gz"
    ],
    "lots": 855,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:19"
+   "built_at": "2026-11-26T18:17:33"
   },
   "42101038500": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038500.json.gz"
    ],
    "lots": 555,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:13"
+   "built_at": "2026-11-26T18:17:28"
   },
   "42101038600": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038600.json.gz"
    ],
    "lots": 444,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:25"
+   "built_at": "2026-11-26T18:17:33"
   },
   "42101038700": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038700.json.gz"
    ],
    "lots": 606,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:27"
+   "built_at": "2026-11-26T18:17:31"
   },
   "42101038800": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038800.json.gz"
    ],
    "lots": 1265,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:33"
+   "built_at": "2026-11-26T18:17:36"
   },
   "42101038900": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101038900.json.gz"
    ],
    "lots": 872,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:33"
+   "built_at": "2026-11-26T18:17:37"
   },
   "42101039001": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101039001.json.gz"
    ],
    "lots": 1120,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:35"
+   "built_at": "2026-11-26T18:17:35"
   },
   "42101039002": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101039002.json.gz"
    ],
    "lots": 1210,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:36"
+   "built_at": "2026-11-26T18:17:36"
   },
   "42101039100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101039100.json.gz"
    ],
    "lots": 595,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:37"
+   "built_at": "2026-11-26T18:17:37"
   },
   "42101980100": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101980100.json.gz"
    ],
    "lots": 9,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:37"
+   "built_at": "2026-11-26T18:17:36"
   },
   "42101980200": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101980200.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:37"
+   "built_at": "2026-11-26T18:17:37"
   },
   "42101980903": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101980903.json.gz"
    ],
    "lots": 3,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:37"
+   "built_at": "2026-11-26T18:17:37"
   },
   "42101980904": {
-   "data_version": "philadelphia-20261114-2a67293eaa",
+   "data_version": "philadelphia-20261126-331f84072a",
    "files": [
     "42101980904.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-14T10:11:37"
+   "built_at": "2026-11-26T18:17:37"
   }
  },
  "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
@@ -3628,6 +3640,7 @@
  "assumptions": {
   "steep_slope_min_share": 0.25,
   "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
   "flood_min_share": 0.1,
   "historic_min_share": 0.5,
   "garage_min_sqft": 180.0,
@@ -3650,5 +3663,9 @@
   "version": "2c9fb05426",
   "tracts_done": 385,
   "backup_before_terrain": "lots-philadelphia-pre-terrain-philadelphia-20261111-b7fa7bda07"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
  }
 }
