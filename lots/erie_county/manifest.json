@@ -1,0 +1,469 @@
+{
+ "place": "erie_county",
+ "county_fips": "42049",
+ "crs_local": 2271,
+ "data_version": "erie_county-20261128-89125fe9da",
+ "schema_version": "1.0",
+ "built_at": "2026-11-28T07:51:32",
+ "inputs": {
+  "lots": {
+   "file": "lots.parquet",
+   "modified": "2026-11-28"
+  },
+  "buildings": {
+   "file": "buildings.parquet",
+   "modified": "2026-11-28"
+  },
+  "streets": {
+   "file": "streets.parquet",
+   "modified": "2026-11-28"
+  }
+ },
+ "rule_files_verified_on": {
+  "default": "2026-11-10",
+  "hb2186": "2026-11-28",
+  "pa_erie_erie": "2026-11-26",
+  "sb1346": "2026-11-28"
+ },
+ "towns": [
+  {
+   "rule_file": "pa_erie_erie",
+   "municipality": "Erie city",
+   "geoid": "4204924000",
+   "lots": 26150
+  }
+ ],
+ "counts": {
+  "lots": 26150,
+  "tracts": 31,
+  "errors": 0,
+  "tracts_in_progress_log": 31,
+  "allowed_today": 26047,
+  "allowed_local_reform": 26047,
+  "allowed_state_reform": 26150,
+  "detached_fits_today": 23756,
+  "detached_fits_local_reform": 23756,
+  "detached_fits_state_reform": 23564
+ },
+ "files": {
+  "detail": "detail/<GEOID>.json.gz",
+  "detail_geometry_when_split": "detail/<GEOID>.geom.json.gz",
+  "detail_format": "each file has 'lots' and a 'citations' table. A lot's rules.<scenario>.citations is {'$cite': i}, meaning citations[i]. Big tracts list more files in 'more' and keep geometry in the file named by 'geometry'. build_lots.read_tract rebuilds full records",
+  "index": "index.parquet",
+  "app": "app/<GEOID>.json"
+ },
+ "sizes": {
+  "detail_total_bytes": 82429477,
+  "largest_detail_bytes": 1396794,
+  "largest_detail_file": "42049000800.json.gz",
+  "geometry_files_bytes": 7148272,
+  "largest_geometry_bytes": 582621,
+  "largest_geometry_file": "42049002800.geom.json.gz",
+  "split_tracts": [
+   "42049000200",
+   "42049000300",
+   "42049000400",
+   "42049000500",
+   "42049000600",
+   "42049000700",
+   "42049000800",
+   "42049000901",
+   "42049001000",
+   "42049001100",
+   "42049001200",
+   "42049001600",
+   "42049001700",
+   "42049001800",
+   "42049002000",
+   "42049002100",
+   "42049002200",
+   "42049002300",
+   "42049002400",
+   "42049002500",
+   "42049002600",
+   "42049002700",
+   "42049002800",
+   "42049002900",
+   "42049003000"
+  ]
+ },
+ "tracts": {
+  "42049000100": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000100.json.gz"
+   ],
+   "lots": 1,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:04"
+  },
+  "42049000200": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000200.json.gz",
+    "42049000200.geom.json.gz",
+    "42049000200.p2.json.gz",
+    "42049000200.p3.json.gz"
+   ],
+   "lots": 1353,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:15"
+  },
+  "42049000300": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000300.json.gz",
+    "42049000300.geom.json.gz",
+    "42049000300.p2.json.gz"
+   ],
+   "lots": 736,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:10"
+  },
+  "42049000400": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000400.json.gz",
+    "42049000400.geom.json.gz",
+    "42049000400.p2.json.gz"
+   ],
+   "lots": 544,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:09"
+  },
+  "42049000500": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000500.json.gz",
+    "42049000500.geom.json.gz",
+    "42049000500.p2.json.gz"
+   ],
+   "lots": 896,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:15"
+  },
+  "42049000600": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000600.json.gz",
+    "42049000600.geom.json.gz",
+    "42049000600.p2.json.gz"
+   ],
+   "lots": 861,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:17"
+  },
+  "42049000700": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000700.json.gz",
+    "42049000700.geom.json.gz",
+    "42049000700.p2.json.gz"
+   ],
+   "lots": 665,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:19"
+  },
+  "42049000800": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000800.json.gz",
+    "42049000800.geom.json.gz"
+   ],
+   "lots": 492,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:18"
+  },
+  "42049000901": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000901.json.gz",
+    "42049000901.geom.json.gz",
+    "42049000901.p2.json.gz"
+   ],
+   "lots": 667,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:21"
+  },
+  "42049000902": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049000902.json.gz"
+   ],
+   "lots": 216,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:19"
+  },
+  "42049001000": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001000.json.gz",
+    "42049001000.geom.json.gz",
+    "42049001000.p2.json.gz"
+   ],
+   "lots": 813,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:23"
+  },
+  "42049001100": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001100.json.gz",
+    "42049001100.geom.json.gz",
+    "42049001100.p2.json.gz",
+    "42049001100.p3.json.gz"
+   ],
+   "lots": 940,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:26"
+  },
+  "42049001200": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001200.json.gz",
+    "42049001200.geom.json.gz"
+   ],
+   "lots": 461,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:24"
+  },
+  "42049001300": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001300.json.gz"
+   ],
+   "lots": 264,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:25"
+  },
+  "42049001400": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001400.json.gz"
+   ],
+   "lots": 222,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:24"
+  },
+  "42049001500": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001500.json.gz"
+   ],
+   "lots": 362,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:26"
+  },
+  "42049001600": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001600.json.gz",
+    "42049001600.geom.json.gz",
+    "42049001600.p2.json.gz"
+   ],
+   "lots": 893,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:31"
+  },
+  "42049001700": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001700.json.gz",
+    "42049001700.geom.json.gz",
+    "42049001700.p2.json.gz"
+   ],
+   "lots": 752,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:31"
+  },
+  "42049001800": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001800.json.gz",
+    "42049001800.geom.json.gz",
+    "42049001800.p2.json.gz"
+   ],
+   "lots": 593,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:30"
+  },
+  "42049001900": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049001900.json.gz"
+   ],
+   "lots": 256,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:32"
+  },
+  "42049002000": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002000.json.gz",
+    "42049002000.geom.json.gz",
+    "42049002000.p2.json.gz",
+    "42049002000.p3.json.gz"
+   ],
+   "lots": 1008,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:40"
+  },
+  "42049002100": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002100.json.gz",
+    "42049002100.geom.json.gz",
+    "42049002100.p2.json.gz",
+    "42049002100.p3.json.gz",
+    "42049002100.p4.json.gz"
+   ],
+   "lots": 1566,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:45"
+  },
+  "42049002200": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002200.json.gz",
+    "42049002200.geom.json.gz",
+    "42049002200.p2.json.gz",
+    "42049002200.p3.json.gz",
+    "42049002200.p4.json.gz"
+   ],
+   "lots": 1487,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:42"
+  },
+  "42049002300": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002300.json.gz",
+    "42049002300.geom.json.gz",
+    "42049002300.p2.json.gz",
+    "42049002300.p3.json.gz"
+   ],
+   "lots": 963,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:45"
+  },
+  "42049002400": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002400.json.gz",
+    "42049002400.geom.json.gz",
+    "42049002400.p2.json.gz",
+    "42049002400.p3.json.gz"
+   ],
+   "lots": 976,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:52"
+  },
+  "42049002500": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002500.json.gz",
+    "42049002500.geom.json.gz",
+    "42049002500.p2.json.gz"
+   ],
+   "lots": 772,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:51"
+  },
+  "42049002600": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002600.json.gz",
+    "42049002600.geom.json.gz",
+    "42049002600.p2.json.gz",
+    "42049002600.p3.json.gz"
+   ],
+   "lots": 1335,
+   "errors": 0,
+   "built_at": "2026-11-28T07:50:58"
+  },
+  "42049002700": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002700.json.gz",
+    "42049002700.geom.json.gz",
+    "42049002700.p2.json.gz",
+    "42049002700.p3.json.gz",
+    "42049002700.p4.json.gz"
+   ],
+   "lots": 1713,
+   "errors": 0,
+   "built_at": "2026-11-28T07:51:13"
+  },
+  "42049002800": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002800.json.gz",
+    "42049002800.geom.json.gz",
+    "42049002800.p2.json.gz",
+    "42049002800.p3.json.gz",
+    "42049002800.p4.json.gz",
+    "42049002800.p5.json.gz"
+   ],
+   "lots": 1960,
+   "errors": 0,
+   "built_at": "2026-11-28T07:51:17"
+  },
+  "42049002900": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049002900.json.gz",
+    "42049002900.geom.json.gz",
+    "42049002900.p2.json.gz",
+    "42049002900.p3.json.gz"
+   ],
+   "lots": 1168,
+   "errors": 0,
+   "built_at": "2026-11-28T07:51:19"
+  },
+  "42049003000": {
+   "data_version": "erie_county-20261128-89125fe9da",
+   "files": [
+    "42049003000.json.gz",
+    "42049003000.geom.json.gz",
+    "42049003000.p2.json.gz",
+    "42049003000.p3.json.gz"
+   ],
+   "lots": 1215,
+   "errors": 0,
+   "built_at": "2026-11-28T07:51:30"
+  }
+ },
+ "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
+ "stale_tracts": [],
+ "assumptions": {
+  "steep_slope_min_share": 0.25,
+  "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
+  "flood_min_share": 0.1,
+  "historic_min_share": 0.5,
+  "garage_min_sqft": 180.0,
+  "fallback_setbacks_ft": {
+   "setback_front_ft": 25.0,
+   "setback_side_ft": 5.0,
+   "setback_rear_ft": 5.0,
+   "separation_ft": 10.0
+  },
+  "app_fit_sqft": 600,
+  "terrain_moderate_slope_pct": 15.0,
+  "terrain_steep_slope_pct": 25.0
+ },
+ "terrain": {
+  "source": "usgs_3dep_1m:PA_WesternPA_2019_D20",
+  "title": "USGS 3DEP 1 m DEM, project PA_WesternPA_2019_D20",
+  "flown_from": "2019-11-18",
+  "flown_to": "2020-05-02",
+  "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
+  "version": "5ef0a45ceb",
+  "tracts_done": 31,
+  "backup_before_terrain": "lots-erie_county-pre-terrain-erie_county-20261127-f52668ba10"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
+ }
+}
