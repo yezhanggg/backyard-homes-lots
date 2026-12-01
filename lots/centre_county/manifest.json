@@ -2,28 +2,31 @@
  "place": "centre_county",
  "county_fips": "42027",
  "crs_local": 2272,
- "data_version": "centre_county-20261116-3f43ace3b4",
+ "data_version": "centre_county-20261129-062d90167b",
  "schema_version": "1.0",
- "built_at": "2026-11-16T07:38:22",
+ "built_at": "2026-11-29T19:18:07",
  "inputs": {
   "lots": {
    "file": "lots.parquet",
-   "modified": "2026-11-13"
+   "modified": "2026-11-29"
   },
   "buildings": {
    "file": "buildings.parquet",
-   "modified": "2026-11-13"
+   "modified": "2026-11-29"
   },
   "streets": {
    "file": "streets.parquet",
-   "modified": "2026-11-13"
+   "modified": "2026-11-29"
   }
  },
  "rule_files_verified_on": {
   "default": "2026-11-10",
-  "hb2186": "2026-11-10",
+  "hb2186": "2026-11-28",
   "pa_centre_college": "2026-11-13",
-  "sb1346": "2026-11-10"
+  "pa_centre_ferguson": "2026-11-29",
+  "pa_centre_patton": "2026-11-29",
+  "pa_centre_state_college": "2026-11-26",
+  "sb1346": "2026-11-28"
  },
  "towns": [
   {
@@ -31,19 +34,37 @@
    "municipality": "College township",
    "geoid": "4202715136",
    "lots": 3484
+  },
+  {
+   "rule_file": "pa_centre_ferguson",
+   "municipality": "Ferguson township",
+   "geoid": "4202725624",
+   "lots": 5074
+  },
+  {
+   "rule_file": "pa_centre_patton",
+   "municipality": "Patton township",
+   "geoid": "4202758440",
+   "lots": 4097
+  },
+  {
+   "rule_file": "pa_centre_state_college",
+   "municipality": "State College borough",
+   "geoid": "4202773808",
+   "lots": 3343
   }
  ],
  "counts": {
-  "lots": 3484,
-  "tracts": 3,
+  "lots": 15998,
+  "tracts": 21,
   "errors": 0,
-  "tracts_in_progress_log": 3,
-  "allowed_today": 1873,
-  "allowed_local_reform": 1873,
-  "allowed_state_reform": 3484,
-  "detached_fits_today": 1698,
-  "detached_fits_local_reform": 1698,
-  "detached_fits_state_reform": 2806
+  "tracts_in_progress_log": 21,
+  "allowed_today": 7115,
+  "allowed_local_reform": 7115,
+  "allowed_state_reform": 15998,
+  "detached_fits_today": 3760,
+  "detached_fits_local_reform": 3760,
+  "detached_fits_state_reform": 11472
  },
  "files": {
   "detail": "detail/<GEOID>.json.gz",
@@ -53,20 +74,128 @@
   "app": "app/<GEOID>.json"
  },
  "sizes": {
-  "detail_total_bytes": 12730795,
-  "largest_detail_bytes": 1159172,
-  "largest_detail_file": "42027011702.json.gz",
-  "geometry_files_bytes": 1568508,
-  "largest_geometry_bytes": 968854,
+  "detail_total_bytes": 57076583,
+  "largest_detail_bytes": 1463304,
+  "largest_detail_file": "42027012000.json.gz",
+  "geometry_files_bytes": 6305370,
+  "largest_geometry_bytes": 929089,
   "largest_geometry_file": "42027011702.geom.json.gz",
   "split_tracts": [
+   "42027011302",
+   "42027011303",
+   "42027011401",
+   "42027011402",
+   "42027011501",
+   "42027011503",
+   "42027011504",
    "42027011600",
-   "42027011702"
+   "42027011702",
+   "42027011903",
+   "42027011904",
+   "42027011905",
+   "42027012300",
+   "42027012400",
+   "42027012700",
+   "42027012800"
   ]
  },
  "tracts": {
+  "42027011301": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011301.json.gz"
+   ],
+   "lots": 155,
+   "errors": 0,
+   "built_at": "2026-11-29T19:07:29"
+  },
+  "42027011302": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011302.json.gz",
+    "42027011302.geom.json.gz",
+    "42027011302.p2.json.gz"
+   ],
+   "lots": 535,
+   "errors": 0,
+   "built_at": "2026-11-29T19:07:39"
+  },
+  "42027011303": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011303.json.gz",
+    "42027011303.geom.json.gz",
+    "42027011303.p2.json.gz",
+    "42027011303.p3.json.gz"
+   ],
+   "lots": 869,
+   "errors": 0,
+   "built_at": "2026-11-29T19:08:31"
+  },
+  "42027011401": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011401.json.gz",
+    "42027011401.geom.json.gz",
+    "42027011401.p2.json.gz",
+    "42027011401.p3.json.gz",
+    "42027011401.p4.json.gz"
+   ],
+   "lots": 1379,
+   "errors": 0,
+   "built_at": "2026-11-29T19:09:23"
+  },
+  "42027011402": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011402.json.gz",
+    "42027011402.geom.json.gz",
+    "42027011402.p2.json.gz",
+    "42027011402.p3.json.gz",
+    "42027011402.p4.json.gz"
+   ],
+   "lots": 1199,
+   "errors": 0,
+   "built_at": "2026-11-29T19:10:32"
+  },
+  "42027011501": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011501.json.gz",
+    "42027011501.geom.json.gz",
+    "42027011501.p2.json.gz",
+    "42027011501.p3.json.gz",
+    "42027011501.p4.json.gz"
+   ],
+   "lots": 1240,
+   "errors": 0,
+   "built_at": "2026-11-29T19:10:55"
+  },
+  "42027011503": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011503.json.gz",
+    "42027011503.geom.json.gz",
+    "42027011503.p2.json.gz"
+   ],
+   "lots": 440,
+   "errors": 0,
+   "built_at": "2026-11-29T19:11:05"
+  },
+  "42027011504": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011504.json.gz",
+    "42027011504.geom.json.gz",
+    "42027011504.p2.json.gz",
+    "42027011504.p3.json.gz"
+   ],
+   "lots": 837,
+   "errors": 0,
+   "built_at": "2026-11-29T19:11:39"
+  },
   "42027011600": {
-   "data_version": "centre_county-20261116-3f43ace3b4",
+   "data_version": "centre_county-20261129-062d90167b",
    "files": [
     "42027011600.json.gz",
     "42027011600.geom.json.gz",
@@ -76,10 +205,10 @@
    ],
    "lots": 1361,
    "errors": 0,
-   "built_at": "2026-11-16T07:38:21"
+   "built_at": "2026-11-29T19:12:42"
   },
   "42027011702": {
-   "data_version": "centre_county-20261116-3f43ace3b4",
+   "data_version": "centre_county-20261129-062d90167b",
    "files": [
     "42027011702.json.gz",
     "42027011702.geom.json.gz",
@@ -89,18 +218,121 @@
     "42027011702.p5.json.gz",
     "42027011702.p6.json.gz"
    ],
-   "lots": 2122,
+   "lots": 2124,
    "errors": 0,
-   "built_at": "2026-11-16T07:36:30"
+   "built_at": "2026-11-29T19:14:55"
   },
   "42027011800": {
-   "data_version": "centre_county-20261116-3f43ace3b4",
+   "data_version": "centre_county-20261129-062d90167b",
    "files": [
     "42027011800.json.gz"
    ],
    "lots": 1,
    "errors": 0,
-   "built_at": "2026-11-16T07:35:11"
+   "built_at": "2026-11-29T19:14:55"
+  },
+  "42027011903": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011903.json.gz",
+    "42027011903.geom.json.gz",
+    "42027011903.p2.json.gz"
+   ],
+   "lots": 568,
+   "errors": 0,
+   "built_at": "2026-11-29T19:15:18"
+  },
+  "42027011904": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011904.json.gz",
+    "42027011904.geom.json.gz",
+    "42027011904.p2.json.gz",
+    "42027011904.p3.json.gz",
+    "42027011904.p4.json.gz"
+   ],
+   "lots": 1188,
+   "errors": 0,
+   "built_at": "2026-11-29T19:16:11"
+  },
+  "42027011905": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027011905.json.gz",
+    "42027011905.geom.json.gz",
+    "42027011905.p2.json.gz",
+    "42027011905.p3.json.gz"
+   ],
+   "lots": 761,
+   "errors": 0,
+   "built_at": "2026-11-29T19:16:28"
+  },
+  "42027012000": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012000.json.gz"
+   ],
+   "lots": 379,
+   "errors": 0,
+   "built_at": "2026-11-29T19:16:40"
+  },
+  "42027012300": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012300.json.gz",
+    "42027012300.geom.json.gz"
+   ],
+   "lots": 669,
+   "errors": 0,
+   "built_at": "2026-11-29T19:17:04"
+  },
+  "42027012400": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012400.json.gz",
+    "42027012400.geom.json.gz"
+   ],
+   "lots": 446,
+   "errors": 0,
+   "built_at": "2026-11-29T19:17:20"
+  },
+  "42027012500": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012500.json.gz"
+   ],
+   "lots": 6,
+   "errors": 0,
+   "built_at": "2026-11-29T19:17:20"
+  },
+  "42027012600": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012600.json.gz"
+   ],
+   "lots": 280,
+   "errors": 0,
+   "built_at": "2026-11-29T19:17:27"
+  },
+  "42027012700": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012700.json.gz",
+    "42027012700.geom.json.gz"
+   ],
+   "lots": 806,
+   "errors": 0,
+   "built_at": "2026-11-29T19:17:50"
+  },
+  "42027012800": {
+   "data_version": "centre_county-20261129-062d90167b",
+   "files": [
+    "42027012800.json.gz",
+    "42027012800.geom.json.gz"
+   ],
+   "lots": 755,
+   "errors": 0,
+   "built_at": "2026-11-29T19:18:04"
   }
  },
  "lot_tract": "lot_tract.parquet and lot_tract.json (lot id -> tract GEOID)",
@@ -108,6 +340,7 @@
  "assumptions": {
   "steep_slope_min_share": 0.25,
   "landslide_min_share": 0.25,
+  "undermined_min_share": 0.25,
   "flood_min_share": 0.1,
   "historic_min_share": 0.5,
   "garage_min_sqft": 180.0,
@@ -127,8 +360,12 @@
   "flown_from": "2019-03-20",
   "flown_to": "2019-11-23",
   "license": "Public domain (USGS 3D Elevation Program: 'All 3DEP products are public domain')",
-  "version": "0c80bb0b9d",
-  "tracts_done": 3,
+  "version": "6f529ee97d",
+  "tracts_done": 21,
   "backup_before_terrain": "lots-centre_county-pre-terrain-centre_county-20261113-59b65f5d84"
+ },
+ "published": {
+  "lot_tract": "lot_tract.json.gz",
+  "pack": "pack1"
  }
 }
