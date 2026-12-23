@@ -1,0 +1,153 @@
+{
+  "lot_id": "42003-0041F00169000000",
+  "address": "1264 STRAKA ST",
+  "place": "pittsburgh",
+  "rendered": "2026-12-16T10:34:51-05:00",
+  "image": {
+    "web": "pittsburgh/renders/42003-0041F00169000000.webp",
+    "size": [
+      2400,
+      1500
+    ],
+    "master_size": [
+      3600,
+      2250
+    ]
+  },
+  "frame": {
+    "origin_lonlat": [
+      -80.05846811442254,
+      40.449766420768725
+    ],
+    "axes": "local metres, x east, y north, z up; z = 0 at the ground under the origin",
+    "ground_m_above_sea": 329.31,
+    "projection": "web mercator scaled by cos(origin latitude)"
+  },
+  "camera": {
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "location": [
+      -32.073,
+      20.847,
+      34.443
+    ],
+    "distance_m": 51.47,
+    "plan_direction_from_target": [
+      -0.8384,
+      0.545
+    ],
+    "long_side_dir": [
+      -0.3742,
+      0.9273
+    ],
+    "azimuthFromLongSideDeg": 35,
+    "elevationDeg": 42,
+    "vFovDeg": 38,
+    "marginM": 6,
+    "aspect": 1.6
+  },
+  "sun": {
+    "dir": [
+      -0.579,
+      0.574,
+      0.579
+    ],
+    "azimuthDeg": 225,
+    "elevationDeg": 35,
+    "intensity": 4,
+    "skyIntensity": 1,
+    "blender_dir_to_sun": [
+      -0.579,
+      -0.579,
+      0.574
+    ]
+  },
+  "exposure_ev": -0.083,
+  "render": {
+    "engine": "Cycles (Metal GPU)",
+    "samples": 128,
+    "adaptive_threshold": 0.01,
+    "denoiser": "OpenImageDenoise, prefilter accurate, quality high",
+    "view_transform": "Khronos PBR Neutral",
+    "build_s": 5.5,
+    "render_s": 112.7
+  },
+  "adu": {
+    "type": "detached_new",
+    "scenario": "today",
+    "status": "fits",
+    "fits": true,
+    "where": "best",
+    "ring_lonlat": [
+      [
+        -80.05851568480705,
+        40.449775742992315
+      ],
+      [
+        -80.05841553214063,
+        40.449806380795806
+      ],
+      [
+        -80.05844237288314,
+        40.449857190082575
+      ],
+      [
+        -80.05854252554956,
+        40.44982655227909
+      ],
+      [
+        -80.05851568480705,
+        40.449775742992315
+      ]
+    ],
+    "width_ft": 20,
+    "depth_ft": 30,
+    "angle_deg": 21.900000000000006,
+    "stories": 1,
+    "height_ft": 15,
+    "eave_ft": 9,
+    "footprint_m": [
+      9.144,
+      6.096
+    ],
+    "plinth_drop_m": 0.87,
+    "centre_local_m": [
+      -0.92,
+      5.57
+    ],
+    "fields": "app siteData(lot, DEFAULT_UNIT, unitVerdict(lot, unitInput(DEFAULT_UNIT, 'today'))).unit (tools/blender/adu_box.mts); eave from cottage.ts eaveFt",
+    "miss": false
+  },
+  "buildings": 663,
+  "houses": {
+    "houses": 333,
+    "openings": 4844,
+    "porches": 149,
+    "bays": 13,
+    "chimneys": 138,
+    "dormers": 46,
+    "stoops": 65,
+    "lidar": 273,
+    "specs": 335,
+    "tracts": [
+      "42003281400",
+      "42003202200",
+      "42003563000"
+    ],
+    "build_s": 2.5
+  },
+  "design": null,
+  "drawn_as": "kit cottage",
+  "credits": {
+    "aerial": "PEMA 2021-2023 orthoimagery via PASDA (Pennsylvania Spatial Data Access)",
+    "terrain": "USGS 3D Elevation Program (3DEP) 1 m DEM, public domain",
+    "buildings": "City of Pittsburgh / Allegheny County building footprints, Microsoft building footprints (ODbL) where the city has none",
+    "houses": "houses from the app's house generator (houseGen.ts): wall and roof materials, style, storeys and year from Allegheny County property assessments (WPRDC); roof form from USGS 3DEP lidar where measured; windows, porches and details are generated, not surveyed",
+    "cottage": "procedural kit (tools/blender/cottage_kit.py)",
+    "trees": "350 procedural leaf-off trees placed from the tree class of the project's land cover model (0.6 m, NAIP imagery); positions and sizes are approximate. take the tree class inside the square, open it by one pixel, remove the exclusion polygons and a 3 m band\nalong every street centreline, then place trunks greedily at the deepest canopy points (distance to the canopy\nedge), largest first, keeping crowns apart. Crown radius = distance to the edge + 1.5 m (2.5 to 7 m); height\n= about 2.2 x crown radius (8 to 18 m). Positions are approximate: the model maps canopy, not stems."
+  },
+  "aerial_tiles": 198
+}
